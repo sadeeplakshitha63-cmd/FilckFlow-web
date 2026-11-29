@@ -1,87 +1,5 @@
 [
   {
-    "id": 1316427,
-    "title": "7 Dogs",
-    "poster_path": "/qK0l8mzBwiMV6N2lHTFccRVddLN.jpg",
-    "overview": "Interpol agent Khalid Al-Azzazi joins forces with Ghali Abu Dawood from the 7 Dogs crime syndicate to fight drug trafficking.",
-    "vote_average": 5.8,
-    "release_date": "2026-05-27",
-    "genre_ids": [
-      28,
-      35
-    ],
-    "original_language": "ar",
-    "media_type": "movie",
-    "is_local": false,
-    "video_url": "",
-    "subtitle_file": null
-  },
-  {
-    "id": 1709391,
-    "title": "Hanuman Ansh",
-    "poster_path": "/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
-    "overview": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
-    "vote_average": 7.7,
-    "release_date": "2026-08-07",
-    "genre_ids": [
-      10751,
-      18
-    ],
-    "original_language": "hi",
-    "media_type": "movie",
-    "is_local": false,
-    "video_url": "",
-    "subtitle_file": null
-  },
-  {
-    "id": 1506401,
-    "title": "The Child",
-    "poster_path": "/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
-    "overview": "The story of Mariaje and Nicasio, the mother and grandfather of one of the children who died in a gas explosion in a town in the Basque Country in October 1980. On a journey marked by unexpected emotions, Mariaje and Nicasio search for - and find - their own unique way to overcome their loss.",
-    "vote_average": 6,
-    "release_date": "2026-11-13",
-    "genre_ids": [
-      18
-    ],
-    "original_language": "es",
-    "media_type": "movie",
-    "is_local": false,
-    "video_url": "",
-    "subtitle_file": null
-  },
-  {
-    "id": 1269325,
-    "title": "Drishyam: The Conclusion",
-    "poster_path": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-    "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
-    "vote_average": 7.9,
-    "release_date": "2026-10-02",
-    "genre_ids": [
-      53
-    ],
-    "original_language": "hi",
-    "media_type": "movie",
-    "is_local": false,
-    "video_url": "",
-    "subtitle_file": null
-  },
-  {
-    "id": 1480665,
-    "title": "The Hunchback, Soul of Paris",
-    "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
-    "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-    "vote_average": 6.962,
-    "release_date": "2026-11-27",
-    "genre_ids": [
-      18
-    ],
-    "original_language": "fr",
-    "media_type": "movie",
-    "is_local": false,
-    "video_url": "",
-    "subtitle_file": null
-  },
-  {
     "id": "258280",
     "title": "Dashing Youth",
     "overview": "Baili Dongjun, the young master of the Marquis of Zhenxi's mansion, has little interest in practicing martial arts but throws himself into brewing liquor, only because he promised to be the Liquor Deity while his childhood friend Ye Yun becomes the Sword Deity. As fate would have it, he becomes a disciple of the top martial arts master Li Changsheng to start learning martial arts. Later, he meets his confidante Yueyao, reunites with Ye Yun, who has changed his name to Ye Dingzhi, and travels with Sikong Changfeng, a wandering adventurer. Together, these youths embark on their own adventures in the martial world.",
@@ -2048,25 +1966,6 @@
     "is_local": true
   },
   {
-    "id": "107329",
-    "title": "Go Ahead",
-    "overview": "Three school students develop a sibling-like bond. But could the pressures of adulthood deepen – or shatter – their relationships?",
-    "release_date": "2020-08-10",
-    "poster_path": "/i5Gq1jYAx8aHDbKWKMuLiAJF6FF.jpg",
-    "backdrop_path": "/4jLKnw4No3OoFDZw34E6E3bX1NZ.jpg",
-    "vote_average": 8.406,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18,
-      10751,
-      35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "281016",
     "title": "Boyfriend on Demand",
     "overview": "Seo Mi-rae is worn out by work. Love? It's the last thing on her mind. But a virtual dating service sparks feelings — and maybe a real shot at romance.",
@@ -2080,6 +1979,25 @@
       35,
       10765,
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "107329",
+    "title": "Go Ahead",
+    "overview": "Three school students develop a sibling-like bond. But could the pressures of adulthood deepen – or shatter – their relationships?",
+    "release_date": "2020-08-10",
+    "poster_path": "/i5Gq1jYAx8aHDbKWKMuLiAJF6FF.jpg",
+    "backdrop_path": "/4jLKnw4No3OoFDZw34E6E3bX1NZ.jpg",
+    "vote_average": 8.406,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18,
+      10751,
+      35
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2159,6 +2077,24 @@
     "is_local": true
   },
   {
+    "id": "65143",
+    "title": "Descendants of the Sun",
+    "overview": "After a chance meeting in a hospital, an ardent soldier falls for a gifted surgeon. Opposing philosophies tear them apart, but fate has other plans.",
+    "release_date": "2016-02-24",
+    "poster_path": "/xxGomfml0x9iyPBS4StBjbRRu65.jpg",
+    "backdrop_path": "/4ODaZrnKT7iM6sfgDB8ud8FdrVr.jpg",
+    "vote_average": 8.317,
+    "media_type": "tv",
+    "original_language": "ko",
+    "genre_ids": [
+      18,
+      10759
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "274559",
     "title": "The Wicked Game",
     "overview": "An abandoned heir wages war to expose his ruthless father and seize control of the family empire, but treachery—and desire—threaten his plan.",
@@ -2172,24 +2108,6 @@
       18,
       10759,
       9648
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "65143",
-    "title": "Descendants of the Sun",
-    "overview": "After a chance meeting in a hospital, an ardent soldier falls for a gifted surgeon. Opposing philosophies tear them apart, but fate has other plans.",
-    "release_date": "2016-02-24",
-    "poster_path": "/xxGomfml0x9iyPBS4StBjbRRu65.jpg",
-    "backdrop_path": "/4ODaZrnKT7iM6sfgDB8ud8FdrVr.jpg",
-    "vote_average": 8.317,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18,
-      10759
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -3463,7 +3381,7 @@
     "release_date": "2017-09-29",
     "poster_path": "/1Zio9w1tAd3r5Gu4d9AzTSx2hnT.jpg",
     "backdrop_path": "/uM6WJodeCyTp7h7NhE4rgd0RbRZ.jpg",
-    "vote_average": 7.6,
+    "vote_average": 7.584,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
@@ -4043,7 +3961,7 @@
     "release_date": "2025-10-08",
     "poster_path": "/1eOek63acPohNgvXog4uYnJT6fh.jpg",
     "backdrop_path": "/lAJCsUD3f6KhwdtbnevSAI1E9EU.jpg",
-    "vote_average": 9.036,
+    "vote_average": 8.947,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4342,24 +4260,6 @@
     "is_local": true
   },
   {
-    "id": "279246",
-    "title": "The Remarried Empress",
-    "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
-    "release_date": "2026-11-03",
-    "poster_path": "/zn3IXZzGavH3qle3o3g1r32eXDy.jpg",
-    "backdrop_path": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
-    "vote_average": 8.7,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18,
-      10765
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "280100",
     "title": "ABO Desire",
     "overview": "When an arrogant Alpha infiltrates a rival’s company and falls for a seemingly delicate Omega, he’s pulled into a dangerous game that challenges everything he knows.",
@@ -4369,6 +4269,24 @@
     "vote_average": 8.429,
     "media_type": "tv",
     "original_language": "zh",
+    "genre_ids": [
+      18,
+      10765
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "279246",
+    "title": "The Remarried Empress",
+    "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
+    "release_date": "2026-11-03",
+    "poster_path": "/zn3IXZzGavH3qle3o3g1r32eXDy.jpg",
+    "backdrop_path": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
+    "vote_average": 8.747,
+    "media_type": "tv",
+    "original_language": "ko",
     "genre_ids": [
       18,
       10765
@@ -4999,7 +4917,7 @@
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "vote_average": 7.729,
+    "vote_average": 7.7,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5010,6 +4928,88 @@
     "video_url": "",
     "subtitle_file": null,
     "is_local": true
+  },
+  {
+    "id": 1316427,
+    "title": "7 Dogs",
+    "poster_path": "/qK0l8mzBwiMV6N2lHTFccRVddLN.jpg",
+    "overview": "Interpol agent Khalid Al-Azzazi joins forces with Ghali Abu Dawood from the 7 Dogs crime syndicate to fight drug trafficking.",
+    "vote_average": 5.8,
+    "release_date": "2026-05-27",
+    "genre_ids": [
+      28,
+      35
+    ],
+    "original_language": "ar",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 1709391,
+    "title": "Hanuman Ansh",
+    "poster_path": "/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
+    "overview": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
+    "vote_average": 7.7,
+    "release_date": "2026-08-07",
+    "genre_ids": [
+      10751,
+      18
+    ],
+    "original_language": "hi",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 1506401,
+    "title": "The Child",
+    "poster_path": "/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
+    "overview": "The story of Mariaje and Nicasio, the mother and grandfather of one of the children who died in a gas explosion in a town in the Basque Country in October 1980. On a journey marked by unexpected emotions, Mariaje and Nicasio search for - and find - their own unique way to overcome their loss.",
+    "vote_average": 6,
+    "release_date": "2026-11-13",
+    "genre_ids": [
+      18
+    ],
+    "original_language": "es",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 1269325,
+    "title": "Drishyam: The Conclusion",
+    "poster_path": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+    "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+    "vote_average": 7.9,
+    "release_date": "2026-10-02",
+    "genre_ids": [
+      53
+    ],
+    "original_language": "hi",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 1480665,
+    "title": "The Hunchback, Soul of Paris",
+    "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+    "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+    "vote_average": 6.962,
+    "release_date": "2026-11-27",
+    "genre_ids": [
+      18
+    ],
+    "original_language": "fr",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
   },
   {
     "id": 2502,
