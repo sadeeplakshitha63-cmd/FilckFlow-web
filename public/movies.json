@@ -165,7 +165,7 @@
     "release_date": "2002-10-03",
     "poster_path": "/xppeysfvDKVx775MFuH8Z9BlpMk.jpg",
     "backdrop_path": "/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
-    "vote_average": 8.4,
+    "vote_average": 8.359,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -437,7 +437,7 @@
     "release_date": "2015-11-06",
     "poster_path": "/655MownSWwplhvVlXERRJ4OSOG2.jpg",
     "backdrop_path": "/wgmikRStgBbrzjxFVe5rhFlpL2R.jpg",
-    "vote_average": 8.722,
+    "vote_average": 8.7,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -618,7 +618,7 @@
     "release_date": "2026-05-03",
     "poster_path": "/qTNqnHvikP7aqGn5FVSIkFd1vIa.jpg",
     "backdrop_path": "/h1INd1oy5YIkH4aSermOk3xwDsA.jpg",
-    "vote_average": 7.818,
+    "vote_average": 7.8,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -1023,7 +1023,7 @@
     "release_date": "2025-10-03",
     "poster_path": "/opop2u7Jav6lMNL8fSBTzOeFBDz.jpg",
     "backdrop_path": "/2ds9EWX7cwGfZiRjYqhyw7SbzsW.jpg",
-    "vote_average": 7.942,
+    "vote_average": 7.9,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -1515,23 +1515,6 @@
     "is_local": true
   },
   {
-    "id": "83073",
-    "title": "A Hot Night With My Boss in a Capsule Hotel",
-    "overview": "The anime centers on Minori, an office worker, and her boss Hadano, who are constantly arguing with each other. One night, after a company drinking party, Minori and Hadano are having their usual argument, when Minori realizes that she has missed the last train. They decide to spend the night at a nearby capsule hotel, but an incident forces them to share the same unit.  (Source: ANN)",
-    "release_date": "2018-10-08",
-    "poster_path": "/ogANREOg2iRnI9J1hHX6rE19v0P.jpg",
-    "backdrop_path": "/rzQ27gIX8X000xjLEqx7I4cfpMj.jpg",
-    "vote_average": 4.8,
-    "media_type": "tv",
-    "original_language": "ja",
-    "genre_ids": [
-      16
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "238618",
     "title": "Love of the Divine Tree",
     "overview": "Su Yishui, a talented young cultivator, had his destiny changed by his master Mu Qingge eighteen years ago. Mu Qingge, known as the \"female demon,\" was also branded with a bad reputation and presumed dead. Eighteen years later, Mu Qingge transforms into Xue Ranran, and Su Yishui, now the head of the West Mountain Sect, takes the critically ill Ranran as his disciple, vowing to protect her for life. Thus, the roles of master and disciple are swapped, and various amusing and unusual stories unfold between them.",
@@ -1544,6 +1527,23 @@
     "genre_ids": [
       18,
       10765
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "83073",
+    "title": "A Hot Night With My Boss in a Capsule Hotel",
+    "overview": "The anime centers on Minori, an office worker, and her boss Hadano, who are constantly arguing with each other. One night, after a company drinking party, Minori and Hadano are having their usual argument, when Minori realizes that she has missed the last train. They decide to spend the night at a nearby capsule hotel, but an incident forces them to share the same unit.  (Source: ANN)",
+    "release_date": "2018-10-08",
+    "poster_path": "/ogANREOg2iRnI9J1hHX6rE19v0P.jpg",
+    "backdrop_path": "/rzQ27gIX8X000xjLEqx7I4cfpMj.jpg",
+    "vote_average": 4.8,
+    "media_type": "tv",
+    "original_language": "ja",
+    "genre_ids": [
+      16
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2416,7 +2416,7 @@
     "release_date": "2022-04-22",
     "poster_path": "/ghAi885f6298pGW8aCLvl4Xjnc8.jpg",
     "backdrop_path": "/2u9M2WTPM6Olqh3JO0tt0OmmJnB.jpg",
-    "vote_average": 8.1,
+    "vote_average": 8.08,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -2434,7 +2434,7 @@
     "release_date": "2007-02-15",
     "poster_path": "/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
     "backdrop_path": "/z0YhJvomqedHF85bplUJEotkN5l.jpg",
-    "vote_average": 8.5,
+    "vote_average": 8.527,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -2578,7 +2578,7 @@
     "release_date": "2026-02-22",
     "poster_path": "/gKaa3F5dvrkRTq0h94SipCLGK5m.jpg",
     "backdrop_path": "/6640A10Z0aysTCroNQQPK8ZB4FH.jpg",
-    "vote_average": 7,
+    "vote_average": 7.125,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -2950,18 +2950,17 @@
     "is_local": true
   },
   {
-    "id": "218755",
-    "title": "The World Between Us",
-    "overview": "The World Between Us is a romance drama series that proves that true love bridges gaps, regardless of how deep or how wide.\n\nThe series follows the story of Luisito \"Louie\" Asuncion (Alden Richards) and Emilia \"Lia\" Libradilla (Jasmine Curtis Smith). Louie and Lia grew up together at the home of the Libdradillas, they will both feel that they are destined for each other but there are people who are keen on keeping them apart.\n\nJoining Louie and Lia in proving the power of true love is Kapuso versatile actor Tom Rodriguez in an off-beat role, portraying the character of Lia's older brother, Bryan.\n\nUnder the direction of critically acclaimed director, Dominic Zapata, let The World Between Us shows that no matter how deep our divide is, true love can bridge it all.",
-    "release_date": "2021-07-05",
-    "poster_path": "/t4h4o4PjpfGPLxExfZRoWRsIHyS.jpg",
-    "backdrop_path": "/rSMIte1yr1oyxcMEAWsAc6vg24W.jpg",
-    "vote_average": 0,
+    "id": "250670",
+    "title": "Maxton Hall – The World Between Us",
+    "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+    "release_date": "2024-05-09",
+    "poster_path": "/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+    "backdrop_path": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+    "vote_average": 8.3,
     "media_type": "tv",
-    "original_language": "tl",
+    "original_language": "de",
     "genre_ids": [
-      18,
-      80
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -3294,7 +3293,7 @@
     "release_date": "2024-07-02",
     "poster_path": "/bpF8NintrWESmnC62pu0bC4tMPJ.jpg",
     "backdrop_path": "/g2IyljMEp9HcFEUKudIsoVkG0JG.jpg",
-    "vote_average": 8.344,
+    "vote_average": 8.3,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -3328,7 +3327,7 @@
     "release_date": "2023-10-28",
     "poster_path": "/qi8uqg4GcvP1ge7DjkaUsiBnF30.jpg",
     "backdrop_path": "/9ijZyKSdaRR6zUUe7hhEzNE0Yxm.jpg",
-    "vote_average": 8.052,
+    "vote_average": 8.1,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3364,7 +3363,7 @@
     "release_date": "2017-09-29",
     "poster_path": "/1Zio9w1tAd3r5Gu4d9AzTSx2hnT.jpg",
     "backdrop_path": "/uM6WJodeCyTp7h7NhE4rgd0RbRZ.jpg",
-    "vote_average": 7.584,
+    "vote_average": 7.582,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
@@ -3686,7 +3685,7 @@
     "release_date": "2026-10-16",
     "poster_path": "/lneFeeibBiJu7NpPlD3XUUb1pgI.jpg",
     "backdrop_path": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
-    "vote_average": 7.581,
+    "vote_average": 7.6,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4267,7 +4266,7 @@
     "release_date": "2025-08-06",
     "poster_path": "/r1EMXYnqFDk9tzkkoxFwFjxCEvC.jpg",
     "backdrop_path": "/mwiG510fVcOrzWUSDSV7B5tRMrb.jpg",
-    "vote_average": 8.213,
+    "vote_average": 8.2,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4321,7 +4320,7 @@
     "release_date": "2026-11-03",
     "poster_path": "/zn3IXZzGavH3qle3o3g1r32eXDy.jpg",
     "backdrop_path": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
-    "vote_average": 8.799,
+    "vote_average": 8.8,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4502,7 +4501,7 @@
     "release_date": "2025-12-22",
     "poster_path": "/cFBlFzOwh4C8wpuR4sYBIitvNiw.jpg",
     "backdrop_path": "/kiEtIq7Up7vpbAYvPTJPKHiJE1t.jpg",
-    "vote_average": 8.554,
+    "vote_average": 8.6,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4589,7 +4588,7 @@
     "release_date": "2020-12-09",
     "poster_path": "/I9WCyKUbKAiu95tAitaHOx8EVO.jpg",
     "backdrop_path": "/3E1GroTJCRdIYHa5n62GqjmqxQR.jpg",
-    "vote_average": 8.288,
+    "vote_average": 8.289,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4625,7 +4624,7 @@
     "release_date": "2025-02-25",
     "poster_path": "/okQHEWYmmVDLfxAsT8UBJeTMPIi.jpg",
     "backdrop_path": "/rFnuaqPvuELiAdedkxiS8oDMNTQ.jpg",
-    "vote_average": 7.978,
+    "vote_average": 8,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4697,7 +4696,7 @@
     "release_date": "1999-10-20",
     "poster_path": "/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
     "backdrop_path": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
-    "vote_average": 8.757,
+    "vote_average": 8.8,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -4823,7 +4822,7 @@
     "release_date": "2026-07-24",
     "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
     "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-    "vote_average": 8.957,
+    "vote_average": 8.954,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -4843,7 +4842,7 @@
     "release_date": "2025-07-18",
     "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "vote_average": 8.8,
+    "vote_average": 8.798,
     "media_type": "movie",
     "original_language": "ja",
     "genre_ids": [
@@ -4881,7 +4880,7 @@
     "release_date": "2026-08-06",
     "poster_path": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
     "backdrop_path": "/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-    "vote_average": 6.1,
+    "vote_average": 6.123,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -4899,7 +4898,7 @@
     "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop_path": "/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+    "backdrop_path": "/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
     "vote_average": 7.6,
     "media_type": "movie",
     "original_language": "en",
@@ -4913,17 +4912,56 @@
     "is_local": true
   },
   {
-    "id": "250670",
-    "title": "Maxton Hall – The World Between Us",
-    "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-    "release_date": "2024-05-09",
-    "poster_path": "/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-    "backdrop_path": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-    "vote_average": 8.3,
-    "media_type": "tv",
-    "original_language": "de",
+    "id": "1730915",
+    "title": "Oru Vadakkan Velicham - A Northern Light",
+    "overview": "When a young man is taken in for questioning about the disappearance of a woman, a seemingly routine interrogation slowly unravels into something far more personal. As hidden relationships, buried secrets, and long-suppressed truths begin to surface, the lines between justice, guilt, and revenge become increasingly blurred. Set against the backdrop of Canada, Oru Vadakkan Velicham is a Malayalam investigative thriller that explores deception, trauma, and the consequences of the past.",
+    "release_date": "2026-07-12",
+    "poster_path": "/jXHwLavYJVEJ0Ar6GoMoWG4uE7r.jpg",
+    "backdrop_path": "/2Tqc9zsMrHYCFb10KtCuF8YNq0m.jpg",
+    "vote_average": 9.3,
+    "media_type": "movie",
+    "original_language": "ml",
     "genre_ids": [
+      9648,
+      53,
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "1496785",
+    "title": "Aadarsha Kutumbam House No 47",
+    "overview": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
+    "release_date": "2026-10-30",
+    "poster_path": "/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
+    "backdrop_path": "/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
+    "vote_average": 5.3,
+    "media_type": "movie",
+    "original_language": "te",
+    "genre_ids": [
+      10751,
+      35,
+      28
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "218755",
+    "title": "The World Between Us",
+    "overview": "The World Between Us is a romance drama series that proves that true love bridges gaps, regardless of how deep or how wide.\n\nThe series follows the story of Luisito \"Louie\" Asuncion (Alden Richards) and Emilia \"Lia\" Libradilla (Jasmine Curtis Smith). Louie and Lia grew up together at the home of the Libdradillas, they will both feel that they are destined for each other but there are people who are keen on keeping them apart.\n\nJoining Louie and Lia in proving the power of true love is Kapuso versatile actor Tom Rodriguez in an off-beat role, portraying the character of Lia's older brother, Bryan.\n\nUnder the direction of critically acclaimed director, Dominic Zapata, let The World Between Us shows that no matter how deep our divide is, true love can bridge it all.",
+    "release_date": "2021-07-05",
+    "poster_path": "/t4h4o4PjpfGPLxExfZRoWRsIHyS.jpg",
+    "backdrop_path": "/rSMIte1yr1oyxcMEAWsAc6vg24W.jpg",
+    "vote_average": 0,
+    "media_type": "tv",
+    "original_language": "tl",
+    "genre_ids": [
+      18,
+      80
     ],
     "video_url": "",
     "subtitle_file": null,
