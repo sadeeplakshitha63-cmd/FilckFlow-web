@@ -201,7 +201,7 @@
     "release_date": "2002-10-03",
     "poster_path": "/xppeysfvDKVx775MFuH8Z9BlpMk.jpg",
     "backdrop_path": "/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
-    "vote_average": 8.359,
+    "vote_average": 8.36,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -662,23 +662,6 @@
     "is_local": true
   },
   {
-    "id": "305105",
-    "title": "Peach Lover",
-    "overview": "A dedicated fan wins the chance to co-star with his favorite adult content creator, only for their work to turn into a real relationship.",
-    "release_date": "2026-01-20",
-    "poster_path": "/9Oz2MUYYp0iTRlpTKgQCovA7cGp.jpg",
-    "backdrop_path": "/qF8p3X7uIDjrzteXzyDBvKajEJ0.jpg",
-    "vote_average": 7.042,
-    "media_type": "tv",
-    "original_language": "th",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "226186",
     "title": "My Journey to You",
     "overview": "Yun Wei Shan, a spy longing for freedom, infiltrates the palace to complete a mission. Within the eerie and mysterious palace, she encounters love and friendship, embarks on a journey of self-discovery, and finds the determination to move forward. Together with the rebellious nobleman Gong Ziyu, they grow and mature through their shared experiences.",
@@ -688,6 +671,23 @@
     "vote_average": 7.8,
     "media_type": "tv",
     "original_language": "zh",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "305105",
+    "title": "Peach Lover",
+    "overview": "A dedicated fan wins the chance to co-star with his favorite adult content creator, only for their work to turn into a real relationship.",
+    "release_date": "2026-01-20",
+    "poster_path": "/9Oz2MUYYp0iTRlpTKgQCovA7cGp.jpg",
+    "backdrop_path": "/qF8p3X7uIDjrzteXzyDBvKajEJ0.jpg",
+    "vote_average": 6.885,
+    "media_type": "tv",
+    "original_language": "th",
     "genre_ids": [
       18
     ],
@@ -3400,7 +3400,7 @@
     "release_date": "2025-11-15",
     "poster_path": "/w1iU3Ak0HaJfMeIVGVgvOWLuYx3.jpg",
     "backdrop_path": "/AtclgGgnqR7SipnTpd0CvzzK3PH.jpg",
-    "vote_average": 8.318,
+    "vote_average": 8.304,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4533,7 +4533,7 @@
     "release_date": "2010-07-11",
     "poster_path": "/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
     "backdrop_path": "/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
-    "vote_average": 8.2,
+    "vote_average": 8.144,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4696,7 +4696,7 @@
     "release_date": "1999-10-20",
     "poster_path": "/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
     "backdrop_path": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
-    "vote_average": 8.756,
+    "vote_average": 8.755,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -4822,7 +4822,7 @@
     "release_date": "2026-07-24",
     "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
     "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-    "vote_average": 8.948,
+    "vote_average": 8.949,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -4880,7 +4880,7 @@
     "release_date": "2026-08-06",
     "poster_path": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
     "backdrop_path": "/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-    "vote_average": 6.127,
+    "vote_average": 6.129,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -4899,7 +4899,7 @@
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "vote_average": 7.7,
+    "vote_average": 7.647,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
