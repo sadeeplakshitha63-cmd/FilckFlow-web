@@ -1,5 +1,39 @@
 [
   {
+    "id": 1733518,
+    "title": "Bouma",
+    "poster_path": "/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
+    "overview": "A struggling singer returns to an isolated, secret-shrouded estate tied to her own forgotten past. Simultaneously, a police investigation into a series of missing women intersects with the estate, blurring past memories and active crime.",
+    "vote_average": 6.5,
+    "release_date": "2026-11-12",
+    "genre_ids": [
+      9648,
+      53
+    ],
+    "original_language": "ml",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 270596,
+    "title": "The Murder of JonBenét Ramsey",
+    "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+    "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+    "vote_average": 6.8,
+    "release_date": "2026-12-10",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "original_language": "en",
+    "media_type": "tv",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
     "id": "903440",
     "title": "Hank Williams: Kate Smith TV Shows",
     "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
@@ -36,20 +70,19 @@
     "is_local": true
   },
   {
-    "id": "980431",
-    "title": "Avatar Aang: The Last Airbender",
-    "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
-    "release_date": "2026-07-24",
-    "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-    "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-    "vote_average": 8.922,
-    "media_type": "movie",
+    "id": "246",
+    "title": "Avatar: The Last Airbender",
+    "overview": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
+    "release_date": "2005-02-21",
+    "poster_path": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+    "backdrop_path": "/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
+    "vote_average": 8.8,
+    "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
       16,
-      12,
-      14,
-      28
+      10759,
+      10765
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -62,7 +95,7 @@
     "release_date": "2025-07-18",
     "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "vote_average": 8.793,
+    "vote_average": 8.789,
     "media_type": "movie",
     "original_language": "ja",
     "genre_ids": [
@@ -100,7 +133,7 @@
     "release_date": "2026-08-06",
     "poster_path": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
     "backdrop_path": "/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-    "vote_average": 6.143,
+    "vote_average": 6.152,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -163,6 +196,26 @@
     "genre_ids": [
       10751,
       35,
+      28
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "980431",
+    "title": "Avatar Aang: The Last Airbender",
+    "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
+    "release_date": "2026-07-24",
+    "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+    "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+    "vote_average": 8.922,
+    "media_type": "movie",
+    "original_language": "en",
+    "genre_ids": [
+      16,
+      12,
+      14,
       28
     ],
     "video_url": "",
@@ -5071,25 +5124,6 @@
     "is_local": false,
     "video_url": "",
     "subtitle_file": null
-  },
-  {
-    "id": "246",
-    "title": "Avatar: The Last Airbender",
-    "overview": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
-    "release_date": "2005-02-21",
-    "poster_path": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
-    "backdrop_path": "/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
-    "vote_average": 8.788,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      16,
-      10759,
-      10765
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
   },
   {
     "id": 1318413,
