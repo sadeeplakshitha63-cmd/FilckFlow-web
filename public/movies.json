@@ -1,13 +1,64 @@
 [
   {
-    "id": 400928,
-    "title": "Gifted",
-    "poster_path": "/9Ts7Vc4wLlpI9oox9mkVUE1tBHy.jpg",
-    "overview": "Frank, a single man raising his child prodigy niece Mary, is drawn into a custody battle with his mother.",
-    "vote_average": 7.978,
-    "release_date": "2017-04-07",
+    "id": 1641520,
+    "title": "DNK",
+    "poster_path": "/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg",
+    "overview": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions.",
+    "vote_average": 7,
+    "release_date": "2026-11-12",
     "genre_ids": [
-      18,
+      35,
+      80
+    ],
+    "original_language": "te",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 1623160,
+    "title": "Proxies",
+    "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+    "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+    "vote_average": 8.328,
+    "release_date": "2026-12-11",
+    "genre_ids": [
+      9648,
+      53,
+      18
+    ],
+    "original_language": "es",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 1625106,
+    "title": "Permafrost",
+    "poster_path": "/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+    "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+    "vote_average": 6.684,
+    "release_date": "2026-12-10",
+    "genre_ids": [
+      28,
+      35
+    ],
+    "original_language": "sv",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 1515392,
+    "title": "Bad Day",
+    "poster_path": "/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+    "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+    "vote_average": 6.305,
+    "release_date": "2026-12-11",
+    "genre_ids": [
       35
     ],
     "original_language": "en",
@@ -17,34 +68,16 @@
     "subtitle_file": null
   },
   {
-    "id": 336108,
-    "title": "Grifters",
-    "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
-    "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
-    "vote_average": 4,
-    "release_date": "2026-12-09",
+    "id": 256726,
+    "title": "Tantara",
+    "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+    "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+    "vote_average": 7.2,
+    "release_date": "2026-12-11",
     "genre_ids": [
-      18,
-      80
+      18
     ],
-    "original_language": "pt",
-    "media_type": "tv",
-    "is_local": false,
-    "video_url": "",
-    "subtitle_file": null
-  },
-  {
-    "id": 225180,
-    "title": "BLUE EYE SAMURAI",
-    "poster_path": "/fXm3JT4WLQVnwukdvghtAblc1wc.jpg",
-    "overview": "Driven by a dream of revenge against those who made her an outcast in Edo-period Japan, a young warrior cuts a bloody path toward her destiny.",
-    "vote_average": 8.496,
-    "release_date": "2023-11-03",
-    "genre_ids": [
-      10759,
-      16
-    ],
-    "original_language": "en",
+    "original_language": "ko",
     "media_type": "tv",
     "is_local": false,
     "video_url": "",
@@ -93,7 +126,7 @@
     "release_date": "2005-02-21",
     "poster_path": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
     "backdrop_path": "/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
-    "vote_average": 8.8,
+    "vote_average": 8.789,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
@@ -150,7 +183,7 @@
     "release_date": "2026-08-06",
     "poster_path": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
     "backdrop_path": "/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-    "vote_average": 6.153,
+    "vote_average": 6.155,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -169,7 +202,7 @@
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "vote_average": 7.6,
+    "vote_average": 7.632,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -218,6 +251,57 @@
     "video_url": "",
     "subtitle_file": null,
     "is_local": true
+  },
+  {
+    "id": 400928,
+    "title": "Gifted",
+    "poster_path": "/9Ts7Vc4wLlpI9oox9mkVUE1tBHy.jpg",
+    "overview": "Frank, a single man raising his child prodigy niece Mary, is drawn into a custody battle with his mother.",
+    "vote_average": 7.978,
+    "release_date": "2017-04-07",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "original_language": "en",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 336108,
+    "title": "Grifters",
+    "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+    "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+    "vote_average": 4,
+    "release_date": "2026-12-09",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "original_language": "pt",
+    "media_type": "tv",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 225180,
+    "title": "BLUE EYE SAMURAI",
+    "poster_path": "/fXm3JT4WLQVnwukdvghtAblc1wc.jpg",
+    "overview": "Driven by a dream of revenge against those who made her an outcast in Edo-period Japan, a young warrior cuts a bloody path toward her destiny.",
+    "vote_average": 8.496,
+    "release_date": "2023-11-03",
+    "genre_ids": [
+      10759,
+      16
+    ],
+    "original_language": "en",
+    "media_type": "tv",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
   },
   {
     "id": 1733518,
