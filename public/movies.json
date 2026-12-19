@@ -1,19 +1,34 @@
 [
   {
-    "id": 940009,
-    "title": "Ray Gunn",
-    "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-    "vote_average": 8,
-    "release_date": "2026-12-02",
+    "id": 1619544,
+    "title": "Crappy Birthday to You",
+    "poster_path": "/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+    "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
+    "vote_average": 6.8,
+    "release_date": "2026-12-18",
     "genre_ids": [
-      16,
-      878,
-      80,
-      9648
+      35
     ],
-    "original_language": "en",
+    "original_language": "es",
     "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 320759,
+    "title": "Hide and See!",
+    "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+    "overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+    "vote_average": 6,
+    "release_date": "2026-12-17",
+    "genre_ids": [
+      18,
+      9648,
+      80
+    ],
+    "original_language": "tr",
+    "media_type": "tv",
     "is_local": false,
     "video_url": "",
     "subtitle_file": null
@@ -1218,7 +1233,7 @@
     "release_date": "2010-03-18",
     "poster_path": "/8F0r5ng9Fp60OhzQfR5v33fppq.jpg",
     "backdrop_path": "/ppf18IfACeWmkObqyjrhmNiL6G4.jpg",
-    "vote_average": 6.8,
+    "vote_average": 6.838,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -1496,24 +1511,6 @@
     "is_local": true
   },
   {
-    "id": "230448",
-    "title": "Mr. Plankton",
-    "overview": "A man plagued by misfortune and his ex, the unluckiest bride-to-be, are forced to accompany one another on the final journey of his life.",
-    "release_date": "2024-11-08",
-    "poster_path": "/ugWl7rqoJsJSOC410tzctQf2cYN.jpg",
-    "backdrop_path": "/7LmwKWqnd0sYLQvz0VvjdW5J8sN.jpg",
-    "vote_average": 8.146,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      35,
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "228689",
     "title": "Genie, Make a Wish",
     "overview": "After a thousand years, a quirky genie returns to grant wishes to a woman born without feelings. Can his magic bring love and wonder to her world?",
@@ -1525,6 +1522,24 @@
     "original_language": "ko",
     "genre_ids": [
       10765,
+      35,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "230448",
+    "title": "Mr. Plankton",
+    "overview": "A man plagued by misfortune and his ex, the unluckiest bride-to-be, are forced to accompany one another on the final journey of his life.",
+    "release_date": "2024-11-08",
+    "poster_path": "/ugWl7rqoJsJSOC410tzctQf2cYN.jpg",
+    "backdrop_path": "/7LmwKWqnd0sYLQvz0VvjdW5J8sN.jpg",
+    "vote_average": 8.146,
+    "media_type": "tv",
+    "original_language": "ko",
+    "genre_ids": [
       35,
       18
     ],
@@ -2319,24 +2334,6 @@
     "is_local": true
   },
   {
-    "id": "237327",
-    "title": "My Golden Blood",
-    "overview": "Mark is a vampire who hasn't found the meaning of life in centuries until he meets Tong, who gives him a reason to live. However, Tong's rare and powerful blood is irresistible to vampires, and Mark not only has to protect Tong from other vampires, he also has to fight his inner desire, struggling between love and instinct.",
-    "release_date": "2025-03-12",
-    "poster_path": "/620RwvVH5ZAN0k4TsuARAyySQ0y.jpg",
-    "backdrop_path": "/udHJQa6qqfkoufp0u5sddJTkt1M.jpg",
-    "vote_average": 8.4,
-    "media_type": "tv",
-    "original_language": "th",
-    "genre_ids": [
-      18,
-      10765
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "259857",
     "title": "Be Passionately in Love",
     "overview": "After her college entrance examination, Xu Zhi became the greatest winner in Ruijun Middle School, but she didn't expect that she was about to be defeated in love.",
@@ -2349,6 +2346,24 @@
     "genre_ids": [
       18,
       10766
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "237327",
+    "title": "My Golden Blood",
+    "overview": "Mark is a vampire who hasn't found the meaning of life in centuries until he meets Tong, who gives him a reason to live. However, Tong's rare and powerful blood is irresistible to vampires, and Mark not only has to protect Tong from other vampires, he also has to fight his inner desire, struggling between love and instinct.",
+    "release_date": "2025-03-12",
+    "poster_path": "/620RwvVH5ZAN0k4TsuARAyySQ0y.jpg",
+    "backdrop_path": "/udHJQa6qqfkoufp0u5sddJTkt1M.jpg",
+    "vote_average": 8.4,
+    "media_type": "tv",
+    "original_language": "th",
+    "genre_ids": [
+      18,
+      10765
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2949,7 +2964,7 @@
     "release_date": "2026-05-15",
     "poster_path": "/jj7AYkz2OLRDL1wfJmjTXyWQ5I4.jpg",
     "backdrop_path": "/y2u7d8evmnTivi3LaVql01Sfea4.jpg",
-    "vote_average": 8.7,
+    "vote_average": 8.703,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3930,7 +3945,7 @@
     "release_date": "2026-10-16",
     "poster_path": "/lneFeeibBiJu7NpPlD3XUUb1pgI.jpg",
     "backdrop_path": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
-    "vote_average": 7.154,
+    "vote_average": 7.163,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4599,7 +4614,7 @@
     "release_date": "2026-11-03",
     "poster_path": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
     "backdrop_path": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
-    "vote_average": 8.817,
+    "vote_average": 8.822,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4958,13 +4973,15 @@
     "release_date": "2025-07-18",
     "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "vote_average": 8.783,
+    "vote_average": 8.8,
     "media_type": "movie",
     "original_language": "ja",
     "genre_ids": [
       16,
       28,
-      14
+      14,
+      18,
+      27
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -4996,7 +5013,7 @@
     "release_date": "2026-08-06",
     "poster_path": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
     "backdrop_path": "/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-    "vote_average": 6.164,
+    "vote_average": 6.2,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5015,7 +5032,7 @@
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
-    "vote_average": 7.6,
+    "vote_average": 7.574,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5032,7 +5049,7 @@
     "title": "Oru Vadakkan Velicham - A Northern Light",
     "overview": "When a young man is taken in for questioning about the disappearance of a woman, a seemingly routine interrogation slowly unravels into something far more personal. As hidden relationships, buried secrets, and long-suppressed truths begin to surface, the lines between justice, guilt, and revenge become increasingly blurred. Set against the backdrop of Canada, Oru Vadakkan Velicham is a Malayalam investigative thriller that explores deception, trauma, and the consequences of the past.",
     "release_date": "2026-07-12",
-    "poster_path": "/jXHwLavYJVEJ0Ar6GoMoWG4uE7r.jpg",
+    "poster_path": "/1JBNjstvXOLPRoLaylhEZZO6mpE.jpg",
     "backdrop_path": "/liGWIKNJTmOto3FdfkN2c6koKVm.jpg",
     "vote_average": 9.3,
     "media_type": "movie",
@@ -5072,7 +5089,7 @@
     "release_date": "2026-12-15",
     "poster_path": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 8.158,
+    "vote_average": 7.974,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5101,6 +5118,25 @@
     "video_url": "",
     "subtitle_file": null,
     "is_local": true
+  },
+  {
+    "id": 940009,
+    "title": "Ray Gunn",
+    "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+    "vote_average": 8,
+    "release_date": "2026-12-02",
+    "genre_ids": [
+      16,
+      878,
+      80,
+      9648
+    ],
+    "original_language": "en",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
   },
   {
     "id": "1234811",
