@@ -1,22 +1,5 @@
 [
   {
-    "id": 1375156,
-    "title": "Udta Teer",
-    "poster_path": "/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
-    "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
-    "vote_average": 6.4,
-    "release_date": "2026-10-23",
-    "genre_ids": [
-      35,
-      28
-    ],
-    "original_language": "hi",
-    "media_type": "movie",
-    "is_local": false,
-    "video_url": "",
-    "subtitle_file": null
-  },
-  {
     "id": "322051",
     "title": "The Sound of Sugar Cubes",
     "overview": "A high schooler who hears people's hidden memories through sound gets tangled in a dark, obsessive romance with a seemingly perfect idol trainee.",
@@ -1148,7 +1131,7 @@
     "release_date": "2025-04-18",
     "poster_path": "/dstp4G3muuXFVr9x3McedmhMkRi.jpg",
     "backdrop_path": "/dSNOb8E64mGUJJ51VJXlE0cnEtU.jpg",
-    "vote_average": 8.1,
+    "vote_average": 8.149,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -1565,18 +1548,16 @@
     "is_local": true
   },
   {
-    "id": "1234811",
-    "title": "Our Little Secret",
-    "overview": "After discovering their significant others are siblings, two resentful exes must spend Christmas under one roof — while hiding their romantic history.",
-    "release_date": "2024-11-27",
-    "poster_path": "/gkydRYX3VTqMIjJGDT7kXJ6SrfZ.jpg",
-    "backdrop_path": "/aJkOBOdbzUc788VDGJp3nEAlC3I.jpg",
-    "vote_average": 6.192,
-    "media_type": "movie",
-    "original_language": "en",
+    "id": "130822",
+    "title": "Our Secret",
+    "overview": "Zhou Siyue, a rebellious genius, and Ding Xian, a strong-willed and charming “Cinderella,” start off as unlikely seatmates. But through daily interactions, they slowly come to understand and support each other, forming a bond that stands the test of time.",
+    "release_date": "2021-08-10",
+    "poster_path": "/3JF71OaoUMDmd84HTdLpUFGL67h.jpg",
+    "backdrop_path": "/vE8OPTULzuyvgrM0yoFbn2VYisq.jpg",
+    "vote_average": 7.722,
+    "media_type": "tv",
+    "original_language": "zh",
     "genre_ids": [
-      10749,
-      35,
       18
     ],
     "video_url": "",
@@ -2085,6 +2066,23 @@
     "is_local": true
   },
   {
+    "id": "261980",
+    "title": "Our Unwritten Seoul",
+    "overview": "Twin sisters, whose similarities end with their looks, swap identities amid personal struggles — embarking on a journey to rediscover love and life.",
+    "release_date": "2025-05-24",
+    "poster_path": "/4wnCkk4HmIzBuyyFGpcGxPKsyjI.jpg",
+    "backdrop_path": "/m0VuPoWQhbgMjVIwAdZmmHgHQrl.jpg",
+    "vote_average": 8.4,
+    "media_type": "tv",
+    "original_language": "ko",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "258865",
     "title": "Love Beyond the Grave",
     "overview": "The exceptionally gifted Ghost King, He Simu, unexpectedly encounters the young general, Duan Xu, while out on a break, searching for food. This young general, who carries an item belonging to someone from He Simu's past, seems not to be the real Duan Xu. As they test each other through subtle exchanges, He Simu gradually uncovers the dark past and aspirations hidden within Duan Xu’s heart. In turn, Duan Xu discovers the steadfastness and loneliness that He Simu has endured. Despite the fleeting lifespan of a mortal, no more than a hundred years, and the four-hundred-year-old ghost who still retains the appearance of a young girl, they resist the relentless passage of time through their love.",
@@ -2097,23 +2095,6 @@
     "genre_ids": [
       18,
       10765
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "261980",
-    "title": "Our Unwritten Seoul",
-    "overview": "Twin sisters, whose similarities end with their looks, swap identities amid personal struggles — embarking on a journey to rediscover love and life.",
-    "release_date": "2025-05-24",
-    "poster_path": "/4wnCkk4HmIzBuyyFGpcGxPKsyjI.jpg",
-    "backdrop_path": "/m0VuPoWQhbgMjVIwAdZmmHgHQrl.jpg",
-    "vote_average": 8.4,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2173,6 +2154,23 @@
     "is_local": true
   },
   {
+    "id": "273418",
+    "title": "Law and the City",
+    "overview": "Story of a lawyer who is known for his good appearance and straightforward personality and is working with Gyeongmin Law Firm for 9 years.",
+    "release_date": "2025-07-05",
+    "poster_path": "/cVykmkPdo81mLToE2YLeZOLy7yd.jpg",
+    "backdrop_path": "/nZcF5itd412f50krz3WLWDDcB7o.jpg",
+    "vote_average": 7.7,
+    "media_type": "tv",
+    "original_language": "ko",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "67915",
     "title": "Guardian: The Lonely and Great God",
     "overview": "In his quest for a bride to break his immortal curse, a 939-year-old guardian of souls meets a grim reaper and a sprightly student with a tragic past.",
@@ -2186,23 +2184,6 @@
       18,
       10765,
       35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "273418",
-    "title": "Law and the City",
-    "overview": "Story of a lawyer who is known for his good appearance and straightforward personality and is working with Gyeongmin Law Firm for 9 years.",
-    "release_date": "2025-07-05",
-    "poster_path": "/cVykmkPdo81mLToE2YLeZOLy7yd.jpg",
-    "backdrop_path": "/nZcF5itd412f50krz3WLWDDcB7o.jpg",
-    "vote_average": 7.7,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2319,24 +2300,6 @@
     "is_local": true
   },
   {
-    "id": "259857",
-    "title": "Be Passionately in Love",
-    "overview": "After her college entrance examination, Xu Zhi became the greatest winner in Ruijun Middle School, but she didn't expect that she was about to be defeated in love.",
-    "release_date": "2025-05-28",
-    "poster_path": "/g5tirILrUcgHh1RLUDhunIVBLF1.jpg",
-    "backdrop_path": "/9f3AJEarmxgfxe0D8RVB93IJs0j.jpg",
-    "vote_average": 8.9,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18,
-      10766
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "237327",
     "title": "My Golden Blood",
     "overview": "Mark is a vampire who hasn't found the meaning of life in centuries until he meets Tong, who gives him a reason to live. However, Tong's rare and powerful blood is irresistible to vampires, and Mark not only has to protect Tong from other vampires, he also has to fight his inner desire, struggling between love and instinct.",
@@ -2355,18 +2318,18 @@
     "is_local": true
   },
   {
-    "id": "247453",
-    "title": "Everyone Loves Me",
-    "overview": "On the day Yue Qianling resigned, she coincidentally crossed paths with her secret crush, Gu Xun, who had just joined as the head of the 9th Business Unit. She didn't hesitate to return to the company to boldly pursue Gu Xun, but he remained indifferent. He even harshly rejected her confession in front of the entire school. Little did she know, Gu Xun had long fallen for his fearless online friend \"Sticky Dough Twist\". Who would have expected that his online friend turned out to be Yue Qianling herself? Upon discovering the truth, Gu Xun had no choice but to embark on a humorous and heartwarming \"reverse pursuit\" journey.",
-    "release_date": "2024-03-01",
-    "poster_path": "/sgWR52ebu4rRCgJjYxCliCITh7H.jpg",
-    "backdrop_path": "/kVd2xlSYIPbXBVVxvb8f1tjh1aV.jpg",
-    "vote_average": 8.053,
+    "id": "259857",
+    "title": "Be Passionately in Love",
+    "overview": "After her college entrance examination, Xu Zhi became the greatest winner in Ruijun Middle School, but she didn't expect that she was about to be defeated in love.",
+    "release_date": "2025-05-28",
+    "poster_path": "/g5tirILrUcgHh1RLUDhunIVBLF1.jpg",
+    "backdrop_path": "/9f3AJEarmxgfxe0D8RVB93IJs0j.jpg",
+    "vote_average": 8.9,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
-      35,
-      18
+      18,
+      10766
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2385,6 +2348,24 @@
     "genre_ids": [
       16,
       10759
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "247453",
+    "title": "Everyone Loves Me",
+    "overview": "On the day Yue Qianling resigned, she coincidentally crossed paths with her secret crush, Gu Xun, who had just joined as the head of the 9th Business Unit. She didn't hesitate to return to the company to boldly pursue Gu Xun, but he remained indifferent. He even harshly rejected her confession in front of the entire school. Little did she know, Gu Xun had long fallen for his fearless online friend \"Sticky Dough Twist\". Who would have expected that his online friend turned out to be Yue Qianling herself? Upon discovering the truth, Gu Xun had no choice but to embark on a humorous and heartwarming \"reverse pursuit\" journey.",
+    "release_date": "2024-03-01",
+    "poster_path": "/sgWR52ebu4rRCgJjYxCliCITh7H.jpg",
+    "backdrop_path": "/kVd2xlSYIPbXBVVxvb8f1tjh1aV.jpg",
+    "vote_average": 8.053,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      35,
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2835,24 +2816,6 @@
     "is_local": true
   },
   {
-    "id": "239993",
-    "title": "What's Wrong With Secretary Kim",
-    "overview": "A competent secretary and a narcissistic boss fall in love while uncovering a traumatic past that causes them to question whether their feelings are real or the result of a shared trauma.",
-    "release_date": "2024-03-18",
-    "poster_path": "/2NUtA4ODZphAknsXna84Nk9rq6F.jpg",
-    "backdrop_path": "/wvCF59w0fRTmPg3sJUxY3sf5p2C.jpg",
-    "vote_average": 8.3,
-    "media_type": "tv",
-    "original_language": "tl",
-    "genre_ids": [
-      35,
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "136732",
     "title": "Sh**ting Stars",
     "overview": "Frustrations and feelings collide when a dynamic PR executive finds herself working with her irksome nemesis — who happens to be a megastar client.",
@@ -2862,6 +2825,24 @@
     "vote_average": 8.08,
     "media_type": "tv",
     "original_language": "ko",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "239993",
+    "title": "What's Wrong With Secretary Kim",
+    "overview": "A competent secretary and a narcissistic boss fall in love while uncovering a traumatic past that causes them to question whether their feelings are real or the result of a shared trauma.",
+    "release_date": "2024-03-18",
+    "poster_path": "/2NUtA4ODZphAknsXna84Nk9rq6F.jpg",
+    "backdrop_path": "/wvCF59w0fRTmPg3sJUxY3sf5p2C.jpg",
+    "vote_average": 8.3,
+    "media_type": "tv",
+    "original_language": "tl",
     "genre_ids": [
       35,
       18
@@ -3335,24 +3316,6 @@
     "is_local": true
   },
   {
-    "id": "240975",
-    "title": "Knock Out",
-    "overview": "After losing everything, Keen finds refuge in a Muay Thai gym and forms a bond with Than, a silent fighter carrying deep scars.",
-    "release_date": "2025-05-16",
-    "poster_path": "/iDRm2U656Z91DyiD8FnKvQPcBCt.jpg",
-    "backdrop_path": "/iLYLcW5G761ePELtkvxgse8hwRm.jpg",
-    "vote_average": 7.571,
-    "media_type": "tv",
-    "original_language": "th",
-    "genre_ids": [
-      18,
-      10759
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "271309",
     "title": "Buried Hearts",
     "overview": "Seo Dong-ju, who hacked a political slush fund worth two trillion won, risks it all for revenge.",
@@ -3366,6 +3329,24 @@
       80,
       9648,
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "240975",
+    "title": "Knock Out",
+    "overview": "After losing everything, Keen finds refuge in a Muay Thai gym and forms a bond with Than, a silent fighter carrying deep scars.",
+    "release_date": "2025-05-16",
+    "poster_path": "/iDRm2U656Z91DyiD8FnKvQPcBCt.jpg",
+    "backdrop_path": "/iLYLcW5G761ePELtkvxgse8hwRm.jpg",
+    "vote_average": 7.571,
+    "media_type": "tv",
+    "original_language": "th",
+    "genre_ids": [
+      18,
+      10759
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -4383,7 +4364,7 @@
     "release_date": "2025-02-17",
     "poster_path": "/84ZP2lykuGBwG13wgtLzVKtfBS.jpg",
     "backdrop_path": "/4Xer0oaXautbLRfJQOrlmPSCfN1.jpg",
-    "vote_average": 8.194,
+    "vote_average": 8.2,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4915,17 +4896,17 @@
     "is_local": true
   },
   {
-    "id": "903440",
-    "title": "Hank Williams: Kate Smith TV Shows",
-    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
-    "release_date": "1952-01-01",
-    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
-    "backdrop_path": "",
-    "vote_average": 0,
+    "id": "311022",
+    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
+    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
+    "release_date": "2026-01-14",
+    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
+    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
+    "vote_average": 7,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
-      10402
+      99
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -4938,7 +4919,7 @@
     "release_date": "2026-07-24",
     "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
     "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-    "vote_average": 8.901,
+    "vote_average": 8.902,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -4998,7 +4979,7 @@
     "release_date": "2026-08-06",
     "poster_path": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
     "backdrop_path": "/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-    "vote_average": 6.2,
+    "vote_average": 6.165,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5105,17 +5086,53 @@
     "is_local": true
   },
   {
-    "id": "130822",
-    "title": "Our Secret",
-    "overview": "Zhou Siyue, a rebellious genius, and Ding Xian, a strong-willed and charming “Cinderella,” start off as unlikely seatmates. But through daily interactions, they slowly come to understand and support each other, forming a bond that stands the test of time.",
-    "release_date": "2021-08-10",
-    "poster_path": "/3JF71OaoUMDmd84HTdLpUFGL67h.jpg",
-    "backdrop_path": "/vE8OPTULzuyvgrM0yoFbn2VYisq.jpg",
-    "vote_average": 7.722,
-    "media_type": "tv",
-    "original_language": "zh",
+    "id": 1375156,
+    "title": "Udta Teer",
+    "poster_path": "/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+    "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+    "vote_average": 6.4,
+    "release_date": "2026-10-23",
     "genre_ids": [
+      35,
+      28
+    ],
+    "original_language": "hi",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": "1234811",
+    "title": "Our Little Secret",
+    "overview": "After discovering their significant others are siblings, two resentful exes must spend Christmas under one roof — while hiding their romantic history.",
+    "release_date": "2024-11-27",
+    "poster_path": "/gkydRYX3VTqMIjJGDT7kXJ6SrfZ.jpg",
+    "backdrop_path": "/aJkOBOdbzUc788VDGJp3nEAlC3I.jpg",
+    "vote_average": 6.192,
+    "media_type": "movie",
+    "original_language": "en",
+    "genre_ids": [
+      10749,
+      35,
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "903440",
+    "title": "Hank Williams: Kate Smith TV Shows",
+    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
+    "release_date": "1952-01-01",
+    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
+    "backdrop_path": "",
+    "vote_average": 0,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [
+      10402
     ],
     "video_url": "",
     "subtitle_file": null,
