@@ -1,22 +1,5 @@
 [
   {
-    "id": 1505644,
-    "title": "ENE Repeat",
-    "poster_path": "/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
-    "overview": "After their first film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams.",
-    "vote_average": 7,
-    "release_date": "2026-11-18",
-    "genre_ids": [
-      35,
-      18
-    ],
-    "original_language": "te",
-    "media_type": "movie",
-    "is_local": false,
-    "video_url": "",
-    "subtitle_file": null
-  },
-  {
     "id": "322051",
     "title": "The Sound of Sugar Cubes",
     "overview": "A high schooler who hears people's hidden memories through sound gets tangled in a dark, obsessive romance with a seemingly perfect idol trainee.",
@@ -524,7 +507,7 @@
     "release_date": "2004-10-05",
     "poster_path": "/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
     "backdrop_path": "/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
-    "vote_average": 8.345,
+    "vote_average": 8.346,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -4932,20 +4915,19 @@
     "is_local": true
   },
   {
-    "id": "980431",
-    "title": "Avatar Aang: The Last Airbender",
-    "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
-    "release_date": "2026-07-24",
-    "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-    "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-    "vote_average": 8.901,
-    "media_type": "movie",
+    "id": "246",
+    "title": "Avatar: The Last Airbender",
+    "overview": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
+    "release_date": "2005-02-21",
+    "poster_path": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+    "backdrop_path": "/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
+    "vote_average": 8.79,
+    "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
       16,
-      12,
-      14,
-      28
+      10759,
+      10765
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5016,8 +4998,8 @@
     "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop_path": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
-    "vote_average": 7.574,
+    "backdrop_path": "/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+    "vote_average": 7.573,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5099,6 +5081,43 @@
     "genre_ids": [
       80,
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": 1505644,
+    "title": "ENE Repeat",
+    "poster_path": "/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+    "overview": "After their first film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams.",
+    "vote_average": 7,
+    "release_date": "2026-11-18",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "original_language": "te",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": "980431",
+    "title": "Avatar Aang: The Last Airbender",
+    "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
+    "release_date": "2026-07-24",
+    "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+    "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+    "vote_average": 8.901,
+    "media_type": "movie",
+    "original_language": "en",
+    "genre_ids": [
+      16,
+      12,
+      14,
+      28
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5379,25 +5398,6 @@
     "is_local": false,
     "video_url": "",
     "subtitle_file": null
-  },
-  {
-    "id": "246",
-    "title": "Avatar: The Last Airbender",
-    "overview": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
-    "release_date": "2005-02-21",
-    "poster_path": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
-    "backdrop_path": "/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
-    "vote_average": 8.79,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      16,
-      10759,
-      10765
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
   },
   {
     "id": 1295026,
