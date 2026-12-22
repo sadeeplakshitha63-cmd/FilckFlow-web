@@ -1,5 +1,55 @@
 [
   {
+    "id": 43348,
+    "title": "Pablo Escobar: The Drug Lord",
+    "poster_path": "/5u02bo70uzUFpEV9Pd0lFkLA9Es.jpg",
+    "overview": "Pablo is a man with a natural ability for business. Early in his life, Pablo is introduced to the business of cocaine and the power it yields. A young life of crime lands Pablo in and out of jail as he builds his criminal empire. Pablo expands his power through politics but it is not long before his conflicts as a Congressman and a drug lord collide. Pablo has his enemies executed, but not before the United States activates its own war on the Medellin cartel.",
+    "vote_average": 7.655,
+    "release_date": "2012-05-28",
+    "genre_ids": [
+      80,
+      18
+    ],
+    "original_language": "es",
+    "media_type": "tv",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 283220,
+    "title": "Quiztopia",
+    "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+    "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
+    "vote_average": 5.3,
+    "release_date": "2026-12-17",
+    "genre_ids": [
+      18
+    ],
+    "original_language": "ja",
+    "media_type": "tv",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 2304,
+    "title": "Thomas & Friends",
+    "poster_path": "/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
+    "overview": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience.",
+    "vote_average": 6.8,
+    "release_date": "1984-10-09",
+    "genre_ids": [
+      16,
+      10762
+    ],
+    "original_language": "en",
+    "media_type": "tv",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
     "id": "133060",
     "title": "Cute Programmer",
     "overview": "Lu Li admires genius programmer Jiang Yicheng and follows his path, excelling in school. After graduation, she disguises herself as a man to join his company, which doesn’t hire women. Balancing work and her secret, she strikes a deal with Jiang Yicheng to become a \"contract couple\" for a year.",
@@ -36,6 +86,23 @@
     "is_local": true
   },
   {
+    "id": "278927",
+    "title": "The Unclouded Soul",
+    "overview": "For centuries, humans and demons have battled over the legendary Yuli Spring, a symbol of desire. Free-spirited Xiao Yao unexpectedly enters Ten Thousand Demons Valley, disrupting the demon world. There, she meets the powerful Demon King Hong Ye, who grows to admire her pure heart. Together, they face mysterious cases and formidable enemies, uncovering hidden truths along the way.",
+    "release_date": "2025-12-27",
+    "poster_path": "/n1JHWxQdYWApgB9CYKV6h2kO3MM.jpg",
+    "backdrop_path": "/frxtfsyG0eoPUlfq035zgcuZOHq.jpg",
+    "vote_average": 7.8,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "322051",
     "title": "The Sound of Sugar Cubes",
     "overview": "A high schooler who hears people's hidden memories through sound gets tangled in a dark, obsessive romance with a seemingly perfect idol trainee.",
@@ -49,23 +116,6 @@
       18,
       9648,
       35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "278927",
-    "title": "The Unclouded Soul",
-    "overview": "For centuries, humans and demons have battled over the legendary Yuli Spring, a symbol of desire. Free-spirited Xiao Yao unexpectedly enters Ten Thousand Demons Valley, disrupting the demon world. There, she meets the powerful Demon King Hong Ye, who grows to admire her pure heart. Together, they face mysterious cases and formidable enemies, uncovering hidden truths along the way.",
-    "release_date": "2025-12-27",
-    "poster_path": "/n1JHWxQdYWApgB9CYKV6h2kO3MM.jpg",
-    "backdrop_path": "/frxtfsyG0eoPUlfq035zgcuZOHq.jpg",
-    "vote_average": 7.8,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -588,21 +638,19 @@
     "is_local": true
   },
   {
-    "id": "1311031",
-    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-    "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-    "release_date": "2025-07-18",
-    "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
-    "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "vote_average": 8.783,
-    "media_type": "movie",
+    "id": "85937",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
+    "release_date": "2019-04-06",
+    "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
+    "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
+    "vote_average": 8.6,
+    "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
       16,
-      28,
-      14,
-      18,
-      27
+      10759,
+      10765
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -826,7 +874,7 @@
     "release_date": "2002-10-03",
     "poster_path": "/xppeysfvDKVx775MFuH8Z9BlpMk.jpg",
     "backdrop_path": "/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
-    "vote_average": 8.36,
+    "vote_average": 8.359,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -930,6 +978,24 @@
     "is_local": true
   },
   {
+    "id": "217804",
+    "title": "Hidden Agenda",
+    "overview": "University student Zo finally decides to pursue his longtime crush, Nita. To win her over, he seeks help from her ex, Joke, who has his own secret motives.",
+    "release_date": "2023-07-09",
+    "poster_path": "/30ZApQjC28XNAGGiqgHvFp4PyUT.jpg",
+    "backdrop_path": "/aOWeObc5rNh6nPYWJybfyau9gRM.jpg",
+    "vote_average": 7.8,
+    "media_type": "tv",
+    "original_language": "th",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "1429",
     "title": "Attack on Titan",
     "overview": "100 years ago, the last remnants of humanity were forced to retreat behind the towering walls of a fortified city to escape the massive, man-eating Titans that roamed the land outside their fortress. Only the members of the Scouting Legion dared to stray beyond the safety of the walls – but even those brave warriors seldom returned alive. Those within the city clung to the illusion of a peaceful existence until the day that dream was shattered, and their slim chance at survival was reduced to one horrifying choice: kill – or be devoured!",
@@ -943,24 +1009,6 @@
       16,
       10765,
       10759
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "217804",
-    "title": "Hidden Agenda",
-    "overview": "University student Zo finally decides to pursue his longtime crush, Nita. To win her over, he seeks help from her ex, Joke, who has his own secret motives.",
-    "release_date": "2023-07-09",
-    "poster_path": "/30ZApQjC28XNAGGiqgHvFp4PyUT.jpg",
-    "backdrop_path": "/aOWeObc5rNh6nPYWJybfyau9gRM.jpg",
-    "vote_average": 7.8,
-    "media_type": "tv",
-    "original_language": "th",
-    "genre_ids": [
-      18,
-      35
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1027,7 +1075,7 @@
     "release_date": "2024-10-25",
     "poster_path": "/g7lRmkFr2LDpfxoaFaKpfI73305.jpg",
     "backdrop_path": "/6Y6aik8orBzHXIsWnZuX6UXgcrW.jpg",
-    "vote_average": 8.8,
+    "vote_average": 8.769,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -1232,23 +1280,6 @@
     "is_local": true
   },
   {
-    "id": "230250",
-    "title": "Love Me, Love My Voice",
-    "overview": "The story revolves around Gu Sheng, a music-loving senior college student who perseveres in pursuing her dreams while silently maintaining another hidden identity as a low-profile figure in the traditional music circle known as \"Sheng Sheng Man\". She yearns for an opportunity to collaborate with her crush, a renowned figure in the voice-acting community called \"Qiang Qing Ci\". By a stroke of serendipity, she crosses paths with Mo Qingcheng, who is actually \"Qiang Qing Ci\", during an event. With the help of Gu's best friend, their distance gradually closes. Subsequently, Mo Qingcheng uses delectable cuisine and his captivating voice, slowly initiating a plan to win her heart. By the time Gu Sheng realizes it, she has already fallen into the sweet trap set by Mo Qingcheng.",
-    "release_date": "2023-11-30",
-    "poster_path": "/xhL22LrmlKQXUvBH7dTEAghcDbI.jpg",
-    "backdrop_path": "/1bKX5u5J038G9WUUiFyHOiFvR9R.jpg",
-    "vote_average": 7.839,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "305105",
     "title": "Peach Lover",
     "overview": "A dedicated fan wins the chance to co-star with his favorite adult content creator, only for their work to turn into a real relationship.",
@@ -1280,6 +1311,23 @@
       10759,
       35,
       9648
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "230250",
+    "title": "Love Me, Love My Voice",
+    "overview": "The story revolves around Gu Sheng, a music-loving senior college student who perseveres in pursuing her dreams while silently maintaining another hidden identity as a low-profile figure in the traditional music circle known as \"Sheng Sheng Man\". She yearns for an opportunity to collaborate with her crush, a renowned figure in the voice-acting community called \"Qiang Qing Ci\". By a stroke of serendipity, she crosses paths with Mo Qingcheng, who is actually \"Qiang Qing Ci\", during an event. With the help of Gu's best friend, their distance gradually closes. Subsequently, Mo Qingcheng uses delectable cuisine and his captivating voice, slowly initiating a plan to win her heart. By the time Gu Sheng realizes it, she has already fallen into the sweet trap set by Mo Qingcheng.",
+    "release_date": "2023-11-30",
+    "poster_path": "/xhL22LrmlKQXUvBH7dTEAghcDbI.jpg",
+    "backdrop_path": "/1bKX5u5J038G9WUUiFyHOiFvR9R.jpg",
+    "vote_average": 7.879,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1362,7 +1410,7 @@
     "release_date": "2019-06-27",
     "poster_path": "/8TZbpPpLQVS2i7P7yUVhrFlFsmW.jpg",
     "backdrop_path": "/ampkwvfwO7o5YMwYAVPKx1PLDaB.jpg",
-    "vote_average": 8.459,
+    "vote_average": 8.462,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -1398,7 +1446,7 @@
     "release_date": "2026-06-15",
     "poster_path": "/6CgxIE21h2EofyrbTja1Jscgx35.jpg",
     "backdrop_path": "/xEUcPKH4Nfm6XSuyzgkox6mh775.jpg",
-    "vote_average": 7.8,
+    "vote_average": 7.143,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -1550,16 +1598,18 @@
     "is_local": true
   },
   {
-    "id": "130822",
-    "title": "Our Secret",
-    "overview": "Zhou Siyue, a rebellious genius, and Ding Xian, a strong-willed and charming “Cinderella,” start off as unlikely seatmates. But through daily interactions, they slowly come to understand and support each other, forming a bond that stands the test of time.",
-    "release_date": "2021-08-10",
-    "poster_path": "/3JF71OaoUMDmd84HTdLpUFGL67h.jpg",
-    "backdrop_path": "/vE8OPTULzuyvgrM0yoFbn2VYisq.jpg",
-    "vote_average": 7.722,
-    "media_type": "tv",
-    "original_language": "zh",
+    "id": "1234811",
+    "title": "Our Little Secret",
+    "overview": "After discovering their significant others are siblings, two resentful exes must spend Christmas under one roof — while hiding their romantic history.",
+    "release_date": "2024-11-27",
+    "poster_path": "/gkydRYX3VTqMIjJGDT7kXJ6SrfZ.jpg",
+    "backdrop_path": "/aJkOBOdbzUc788VDGJp3nEAlC3I.jpg",
+    "vote_average": 6.192,
+    "media_type": "movie",
+    "original_language": "en",
     "genre_ids": [
+      10749,
+      35,
       18
     ],
     "video_url": "",
@@ -1871,13 +1921,13 @@
     "is_local": true
   },
   {
-    "id": "295558",
-    "title": "Key to the Phoenix Heart",
-    "overview": "The evil general forcefully marries the money-grubbing fake heiress who is obsessed with mechanical arts. From a contractual couple to exposing each other's true identities in a life-and-death situation, their mutual love and hatred intensify. They uncover court conspiracies, shatter deadly chaos, and safeguard the peace of the nation.",
-    "release_date": "2026-07-11",
-    "poster_path": "/hgxhWV6xPdo3bQBX8Gdy0E0tiJq.jpg",
-    "backdrop_path": "/eZTq2kkhZ9AQtQ1H5SD7h1Q0PIc.jpg",
-    "vote_average": 6.538,
+    "id": "232441",
+    "title": "You Are Desire",
+    "overview": "After her parents' divorce, Lin Yujing moves to a new city and becomes seatmates with Shen Juan, a withdrawn student repeating a year. As they grow closer, her presence begins to change his life. Just as things start to improve, she’s forced to return to her hometown. A year later, they reunite at university, where Lin Yujing helps Shen Juan confront his past and heal, while also discovering her own path in life.",
+    "release_date": "2023-08-12",
+    "poster_path": "/rZitZNGABZ221cXzxhcRK7IgAvn.jpg",
+    "backdrop_path": "/lHQLSn49qq8QsPZcH4i0YFWvSlK.jpg",
+    "vote_average": 7.7,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -1888,13 +1938,13 @@
     "is_local": true
   },
   {
-    "id": "232441",
-    "title": "You Are Desire",
-    "overview": "After her parents' divorce, Lin Yujing moves to a new city and becomes seatmates with Shen Juan, a withdrawn student repeating a year. As they grow closer, her presence begins to change his life. Just as things start to improve, she’s forced to return to her hometown. A year later, they reunite at university, where Lin Yujing helps Shen Juan confront his past and heal, while also discovering her own path in life.",
-    "release_date": "2023-08-12",
-    "poster_path": "/rZitZNGABZ221cXzxhcRK7IgAvn.jpg",
-    "backdrop_path": "/lHQLSn49qq8QsPZcH4i0YFWvSlK.jpg",
-    "vote_average": 7.7,
+    "id": "295558",
+    "title": "Key to the Phoenix Heart",
+    "overview": "The evil general forcefully marries the money-grubbing fake heiress who is obsessed with mechanical arts. From a contractual couple to exposing each other's true identities in a life-and-death situation, their mutual love and hatred intensify. They uncover court conspiracies, shatter deadly chaos, and safeguard the peace of the nation.",
+    "release_date": "2026-07-11",
+    "poster_path": "/hgxhWV6xPdo3bQBX8Gdy0E0tiJq.jpg",
+    "backdrop_path": "/eZTq2kkhZ9AQtQ1H5SD7h1Q0PIc.jpg",
+    "vote_average": 6.538,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -2068,23 +2118,6 @@
     "is_local": true
   },
   {
-    "id": "261980",
-    "title": "Our Unwritten Seoul",
-    "overview": "Twin sisters, whose similarities end with their looks, swap identities amid personal struggles — embarking on a journey to rediscover love and life.",
-    "release_date": "2025-05-24",
-    "poster_path": "/4wnCkk4HmIzBuyyFGpcGxPKsyjI.jpg",
-    "backdrop_path": "/m0VuPoWQhbgMjVIwAdZmmHgHQrl.jpg",
-    "vote_average": 8.4,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "258865",
     "title": "Love Beyond the Grave",
     "overview": "The exceptionally gifted Ghost King, He Simu, unexpectedly encounters the young general, Duan Xu, while out on a break, searching for food. This young general, who carries an item belonging to someone from He Simu's past, seems not to be the real Duan Xu. As they test each other through subtle exchanges, He Simu gradually uncovers the dark past and aspirations hidden within Duan Xu’s heart. In turn, Duan Xu discovers the steadfastness and loneliness that He Simu has endured. Despite the fleeting lifespan of a mortal, no more than a hundred years, and the four-hundred-year-old ghost who still retains the appearance of a young girl, they resist the relentless passage of time through their love.",
@@ -2103,17 +2136,17 @@
     "is_local": true
   },
   {
-    "id": "83073",
-    "title": "A Hot Night With My Boss in a Capsule Hotel",
-    "overview": "The anime centers on Minori, an office worker, and her boss Hadano, who are constantly arguing with each other. One night, after a company drinking party, Minori and Hadano are having their usual argument, when Minori realizes that she has missed the last train. They decide to spend the night at a nearby capsule hotel, but an incident forces them to share the same unit.  (Source: ANN)",
-    "release_date": "2018-10-08",
-    "poster_path": "/ogANREOg2iRnI9J1hHX6rE19v0P.jpg",
-    "backdrop_path": "/rzQ27gIX8X000xjLEqx7I4cfpMj.jpg",
-    "vote_average": 4.8,
+    "id": "261980",
+    "title": "Our Unwritten Seoul",
+    "overview": "Twin sisters, whose similarities end with their looks, swap identities amid personal struggles — embarking on a journey to rediscover love and life.",
+    "release_date": "2025-05-24",
+    "poster_path": "/4wnCkk4HmIzBuyyFGpcGxPKsyjI.jpg",
+    "backdrop_path": "/m0VuPoWQhbgMjVIwAdZmmHgHQrl.jpg",
+    "vote_average": 8.4,
     "media_type": "tv",
-    "original_language": "ja",
+    "original_language": "ko",
     "genre_ids": [
-      16
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2132,6 +2165,23 @@
     "genre_ids": [
       18,
       9648
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "83073",
+    "title": "A Hot Night With My Boss in a Capsule Hotel",
+    "overview": "The anime centers on Minori, an office worker, and her boss Hadano, who are constantly arguing with each other. One night, after a company drinking party, Minori and Hadano are having their usual argument, when Minori realizes that she has missed the last train. They decide to spend the night at a nearby capsule hotel, but an incident forces them to share the same unit.  (Source: ANN)",
+    "release_date": "2018-10-08",
+    "poster_path": "/ogANREOg2iRnI9J1hHX6rE19v0P.jpg",
+    "backdrop_path": "/rzQ27gIX8X000xjLEqx7I4cfpMj.jpg",
+    "vote_average": 4.8,
+    "media_type": "tv",
+    "original_language": "ja",
+    "genre_ids": [
+      16
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2179,13 +2229,30 @@
     "release_date": "2016-12-02",
     "poster_path": "/sPkxHNw5BFvuCFGWw825TS7n6X3.jpg",
     "backdrop_path": "/smSbK5cd8T9XHcxEUcems23BDEF.jpg",
-    "vote_average": 8.6,
+    "vote_average": 8.618,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
       18,
       10765,
       35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "262741",
+    "title": "Youthful Glory",
+    "overview": "When General Jiang Xu returns to the capital after eight years to investigate military corruption, he enters a strategic marriage with a strong-willed noblewoman, Ming Tan. As they navigate political intrigue and work to protect their families, an unexpected romance gradually blossoms between them.",
+    "release_date": "2025-05-19",
+    "poster_path": "/qnvUc7dlsvRj807HbmkReWYJ77t.jpg",
+    "backdrop_path": "/tLewxYU1m43DS2Man8GRtHYQExI.jpg",
+    "vote_average": 9,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2204,23 +2271,6 @@
     "genre_ids": [
       10765,
       35,
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "262741",
-    "title": "Youthful Glory",
-    "overview": "When General Jiang Xu returns to the capital after eight years to investigate military corruption, he enters a strategic marriage with a strong-willed noblewoman, Ming Tan. As they navigate political intrigue and work to protect their families, an unexpected romance gradually blossoms between them.",
-    "release_date": "2025-05-19",
-    "poster_path": "/qnvUc7dlsvRj807HbmkReWYJ77t.jpg",
-    "backdrop_path": "/tLewxYU1m43DS2Man8GRtHYQExI.jpg",
-    "vote_average": 9,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
       18
     ],
     "video_url": "",
@@ -2818,24 +2868,6 @@
     "is_local": true
   },
   {
-    "id": "136732",
-    "title": "Sh**ting Stars",
-    "overview": "Frustrations and feelings collide when a dynamic PR executive finds herself working with her irksome nemesis — who happens to be a megastar client.",
-    "release_date": "2022-04-22",
-    "poster_path": "/ghAi885f6298pGW8aCLvl4Xjnc8.jpg",
-    "backdrop_path": "/2u9M2WTPM6Olqh3JO0tt0OmmJnB.jpg",
-    "vote_average": 8.08,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      35,
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "239993",
     "title": "What's Wrong With Secretary Kim",
     "overview": "A competent secretary and a narcissistic boss fall in love while uncovering a traumatic past that causes them to question whether their feelings are real or the result of a shared trauma.",
@@ -2845,6 +2877,24 @@
     "vote_average": 8.3,
     "media_type": "tv",
     "original_language": "tl",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "136732",
+    "title": "Sh**ting Stars",
+    "overview": "Frustrations and feelings collide when a dynamic PR executive finds herself working with her irksome nemesis — who happens to be a megastar client.",
+    "release_date": "2022-04-22",
+    "poster_path": "/ghAi885f6298pGW8aCLvl4Xjnc8.jpg",
+    "backdrop_path": "/2u9M2WTPM6Olqh3JO0tt0OmmJnB.jpg",
+    "vote_average": 8.08,
+    "media_type": "tv",
+    "original_language": "ko",
     "genre_ids": [
       35,
       18
@@ -3300,24 +3350,6 @@
     "is_local": true
   },
   {
-    "id": "240975",
-    "title": "Knock Out",
-    "overview": "After losing everything, Keen finds refuge in a Muay Thai gym and forms a bond with Than, a silent fighter carrying deep scars.",
-    "release_date": "2025-05-16",
-    "poster_path": "/iDRm2U656Z91DyiD8FnKvQPcBCt.jpg",
-    "backdrop_path": "/iLYLcW5G761ePELtkvxgse8hwRm.jpg",
-    "vote_average": 7.571,
-    "media_type": "tv",
-    "original_language": "th",
-    "genre_ids": [
-      18,
-      10759
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "271309",
     "title": "Buried Hearts",
     "overview": "Seo Dong-ju, who hacked a political slush fund worth two trillion won, risks it all for revenge.",
@@ -3331,6 +3363,24 @@
       80,
       9648,
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "240975",
+    "title": "Knock Out",
+    "overview": "After losing everything, Keen finds refuge in a Muay Thai gym and forms a bond with Than, a silent fighter carrying deep scars.",
+    "release_date": "2025-05-16",
+    "poster_path": "/iDRm2U656Z91DyiD8FnKvQPcBCt.jpg",
+    "backdrop_path": "/iLYLcW5G761ePELtkvxgse8hwRm.jpg",
+    "vote_average": 7.571,
+    "media_type": "tv",
+    "original_language": "th",
+    "genre_ids": [
+      18,
+      10759
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -3452,7 +3502,7 @@
     "release_date": "2025-11-05",
     "poster_path": "/nOj4nsomFyAVJgpp68L0xq3cREc.jpg",
     "backdrop_path": "/ngP3rIU1KY7ek0r6hSJFnVsrh9g.jpg",
-    "vote_average": 8.431,
+    "vote_average": 8.4,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3752,7 +3802,7 @@
     "release_date": "2022-06-18",
     "poster_path": "/gvOZN1NlAoL8iz9ghpES1zWA3w3.jpg",
     "backdrop_path": "/iKIyTYNYsQB05EspmjrX468UTmL.jpg",
-    "vote_average": 8.6,
+    "vote_average": 8.584,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4001,7 +4051,7 @@
     "release_date": "2025-10-02",
     "poster_path": "/8F97uO5i7mZ29n447TK2cj24B4L.jpg",
     "backdrop_path": "/xk1FjT0j5YraC0CQgtq7AGQxT0j.jpg",
-    "vote_average": 9,
+    "vote_average": 9.068,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4296,7 +4346,7 @@
     "release_date": "2025-03-07",
     "poster_path": "/1VC3sEFxYXYDqQUCAnvWfUsYg1s.jpg",
     "backdrop_path": "/a9qlroMOHewiDsUR93PYMVfpbF5.jpg",
-    "vote_average": 8.809,
+    "vote_average": 8.811,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4706,7 +4756,7 @@
     "release_date": "2020-12-09",
     "poster_path": "/I9WCyKUbKAiu95tAitaHOx8EVO.jpg",
     "backdrop_path": "/3E1GroTJCRdIYHa5n62GqjmqxQR.jpg",
-    "vote_average": 8.289,
+    "vote_average": 8.3,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4898,17 +4948,17 @@
     "is_local": true
   },
   {
-    "id": "903440",
-    "title": "Hank Williams: Kate Smith TV Shows",
-    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
-    "release_date": "1952-01-01",
-    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
-    "backdrop_path": "",
-    "vote_average": 0,
+    "id": "311022",
+    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
+    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
+    "release_date": "2026-01-14",
+    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
+    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
+    "vote_average": 7,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
-      10402
+      99
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -4928,6 +4978,27 @@
       16,
       10759,
       10765
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "1311031",
+    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
+    "release_date": "2025-07-18",
+    "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+    "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+    "vote_average": 8.783,
+    "media_type": "movie",
+    "original_language": "ja",
+    "genre_ids": [
+      16,
+      28,
+      14,
+      18,
+      27
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -4978,7 +5049,7 @@
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "vote_average": 7.57,
+    "vote_average": 7.571,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5066,55 +5137,34 @@
     "is_local": true
   },
   {
-    "id": "85937",
-    "title": "Demon Slayer: Kimetsu no Yaiba",
-    "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
-    "release_date": "2019-04-06",
-    "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
-    "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
-    "vote_average": 8.63,
+    "id": "130822",
+    "title": "Our Secret",
+    "overview": "Zhou Siyue, a rebellious genius, and Ding Xian, a strong-willed and charming “Cinderella,” start off as unlikely seatmates. But through daily interactions, they slowly come to understand and support each other, forming a bond that stands the test of time.",
+    "release_date": "2021-08-10",
+    "poster_path": "/3JF71OaoUMDmd84HTdLpUFGL67h.jpg",
+    "backdrop_path": "/vE8OPTULzuyvgrM0yoFbn2VYisq.jpg",
+    "vote_average": 7.722,
     "media_type": "tv",
-    "original_language": "ja",
+    "original_language": "zh",
     "genre_ids": [
-      16,
-      10759,
-      10765
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "311022",
-    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
-    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
-    "release_date": "2026-01-14",
-    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
-    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
-    "vote_average": 7,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      99
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "1234811",
-    "title": "Our Little Secret",
-    "overview": "After discovering their significant others are siblings, two resentful exes must spend Christmas under one roof — while hiding their romantic history.",
-    "release_date": "2024-11-27",
-    "poster_path": "/gkydRYX3VTqMIjJGDT7kXJ6SrfZ.jpg",
-    "backdrop_path": "/aJkOBOdbzUc788VDGJp3nEAlC3I.jpg",
-    "vote_average": 6.192,
-    "media_type": "movie",
-    "original_language": "en",
-    "genre_ids": [
-      10749,
-      35,
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "903440",
+    "title": "Hank Williams: Kate Smith TV Shows",
+    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
+    "release_date": "1952-01-01",
+    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
+    "backdrop_path": "",
+    "vote_average": 0,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [
+      10402
     ],
     "video_url": "",
     "subtitle_file": null,
