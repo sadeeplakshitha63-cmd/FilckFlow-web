@@ -1,23 +1,5 @@
 [
   {
-    "id": 1860352,
-    "title": "Jagun Jagun 2 (War of Warriors)",
-    "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
-    "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
-    "vote_average": 7,
-    "release_date": "2026-12-04",
-    "genre_ids": [
-      28,
-      18,
-      36
-    ],
-    "original_language": "yo",
-    "media_type": "movie",
-    "is_local": false,
-    "video_url": "",
-    "subtitle_file": null
-  },
-  {
     "id": "133060",
     "title": "Cute Programmer",
     "overview": "Lu Li admires genius programmer Jiang Yicheng and follows his path, excelling in school. After graduation, she disguises herself as a man to join his company, which doesn’t hire women. Balancing work and her secret, she strikes a deal with Jiang Yicheng to become a \"contract couple\" for a year.",
@@ -126,23 +108,6 @@
     "is_local": true
   },
   {
-    "id": "263048",
-    "title": "Sniper Butterfly",
-    "overview": "A captivating romance unfolds between a confident, cat-like woman and a bold, loyal younger man. As they navigate their differences, they find mutual healing and redemption, leading to a passionate, fate-driven love story full of tension and desire.",
-    "release_date": "2025-12-04",
-    "poster_path": "/zTipHjHW9iAstGCL6RsSSfSrUUx.jpg",
-    "backdrop_path": "/cAJDWfx0V82FzDwQl6y3QlGOuQY.jpg",
-    "vote_average": 7,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "217553",
     "title": "The Trauma Code: Heroes on Call",
     "overview": "To create a top-tier trauma center, a war-seasoned doctor arrives — bringing his blunt but skilled ways to transform his team into life-saving mavericks.",
@@ -155,6 +120,23 @@
     "genre_ids": [
       18,
       35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "263048",
+    "title": "Sniper Butterfly",
+    "overview": "A captivating romance unfolds between a confident, cat-like woman and a bold, loyal younger man. As they navigate their differences, they find mutual healing and redemption, leading to a passionate, fate-driven love story full of tension and desire.",
+    "release_date": "2025-12-04",
+    "poster_path": "/zTipHjHW9iAstGCL6RsSSfSrUUx.jpg",
+    "backdrop_path": "/cAJDWfx0V82FzDwQl6y3QlGOuQY.jpg",
+    "vote_average": 7,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -537,21 +519,6 @@
     "is_local": true
   },
   {
-    "id": "337252",
-    "title": "Ash 2026",
-    "overview": "Crime bl series",
-    "release_date": "",
-    "poster_path": "",
-    "backdrop_path": "",
-    "vote_average": 0,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "30984",
     "title": "Bleach",
     "overview": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
@@ -566,6 +533,21 @@
       16,
       10765
     ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "337252",
+    "title": "Ash 2026",
+    "overview": "Crime bl series",
+    "release_date": "",
+    "poster_path": "",
+    "backdrop_path": "",
+    "vote_average": 0,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [],
     "video_url": "",
     "subtitle_file": null,
     "is_local": true
@@ -606,21 +588,19 @@
     "is_local": true
   },
   {
-    "id": "1311031",
-    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-    "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-    "release_date": "2025-07-18",
-    "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
-    "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "vote_average": 8.783,
-    "media_type": "movie",
+    "id": "85937",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
+    "release_date": "2019-04-06",
+    "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
+    "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
+    "vote_average": 8.6,
+    "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
       16,
-      28,
-      14,
-      18,
-      27
+      10759,
+      10765
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -972,13 +952,30 @@
     "release_date": "2013-04-07",
     "poster_path": "/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
     "backdrop_path": "/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg",
-    "vote_average": 8.7,
+    "vote_average": 8.691,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
       16,
       10765,
       10759
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "255095",
+    "title": "Eat Run Love",
+    "overview": "Campus golden boy Gan Yang falls for the hardworking Ding Zhitong, who has no time for love until his warmth wins her over. Despite their different backgrounds, their romance flourishes—until Gan Yang secretly shoulders his family’s financial downfall and breaks up with her. Heartbroken and feeling betrayed, Ding Zhitong’s life takes a drastic turn, leaving her with deep resentment. Six years later, their paths cross again in the business world, where she must secure investment from his company. With love and resentment intertwined, can they overcome the past and find their way back to each other?",
+    "release_date": "2025-04-08",
+    "poster_path": "/cIkDWsUtnDYp71CcMMwdsaygApY.jpg",
+    "backdrop_path": "/33Bg4EM7Oqpran2WjE8y4dv2Syr.jpg",
+    "vote_average": 8,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -998,23 +995,6 @@
       10759,
       18,
       80
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "255095",
-    "title": "Eat Run Love",
-    "overview": "Campus golden boy Gan Yang falls for the hardworking Ding Zhitong, who has no time for love until his warmth wins her over. Despite their different backgrounds, their romance flourishes—until Gan Yang secretly shoulders his family’s financial downfall and breaks up with her. Heartbroken and feeling betrayed, Ding Zhitong’s life takes a drastic turn, leaving her with deep resentment. Six years later, their paths cross again in the business world, where she must secure investment from his company. With love and resentment intertwined, can they overcome the past and find their way back to each other?",
-    "release_date": "2025-04-08",
-    "poster_path": "/cIkDWsUtnDYp71CcMMwdsaygApY.jpg",
-    "backdrop_path": "/33Bg4EM7Oqpran2WjE8y4dv2Syr.jpg",
-    "vote_average": 8,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1782,23 +1762,6 @@
     "is_local": true
   },
   {
-    "id": "289116",
-    "title": "Genius Girlfriend",
-    "overview": "A genius girl and her childhood sweetheart navigate life's challenges from campus to marriage in this heartwarming coming-of-age story filled with wit, warmth and youthful passion.",
-    "release_date": "2026-08-02",
-    "poster_path": "/a8OJNu3bZZ9ui8ekbi57G4Vvjvu.jpg",
-    "backdrop_path": "/ZiVWUV475nFPZSGO8BbIWxEVGq.jpg",
-    "vote_average": 5.958,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "128883",
     "title": "Hometown Cha-Cha-Cha",
     "overview": "A big-city dentist opens up a practice in a close-knit seaside village, home to a charming jack-of-all-trades who is her polar opposite in every way.",
@@ -1810,6 +1773,23 @@
     "original_language": "ko",
     "genre_ids": [
       35,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "289116",
+    "title": "Genius Girlfriend",
+    "overview": "A genius girl and her childhood sweetheart navigate life's challenges from campus to marriage in this heartwarming coming-of-age story filled with wit, warmth and youthful passion.",
+    "release_date": "2026-08-02",
+    "poster_path": "/a8OJNu3bZZ9ui8ekbi57G4Vvjvu.jpg",
+    "backdrop_path": "/ZiVWUV475nFPZSGO8BbIWxEVGq.jpg",
+    "vote_average": 5.958,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
       18
     ],
     "video_url": "",
@@ -2860,7 +2840,7 @@
     "release_date": "2018-06-06",
     "poster_path": "/w6muIYgrx1XZFombs3N8owfgLwf.jpg",
     "backdrop_path": "/kKlzA0owtx63wxpiYxgzSXrx6yz.jpg",
-    "vote_average": 8.32,
+    "vote_average": 8.3,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3123,23 +3103,6 @@
     "is_local": true
   },
   {
-    "id": "298567",
-    "title": "Thundercloud Rainstorm",
-    "overview": "Bound by a debt, an illegitimate son moves in with his aloof cousin, unaware that their uneasy deal will spiral into a deep and dangerous obsession.",
-    "release_date": "2025-11-28",
-    "poster_path": "/fskuKS2wG3IlynvxPHTudpgcUam.jpg",
-    "backdrop_path": "/a4iuWhgZhvtHlBzozkNggciOjV8.jpg",
-    "vote_average": 7.182,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "232402",
     "title": "S Line",
     "overview": "A young woman with the ability to see mysterious red connections between lovers discovers her secret gift is no longer unique when special glasses granting similar powers appear on the black market.",
@@ -3153,6 +3116,23 @@
       10765,
       18,
       9648
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "298567",
+    "title": "Thundercloud Rainstorm",
+    "overview": "Bound by a debt, an illegitimate son moves in with his aloof cousin, unaware that their uneasy deal will spiral into a deep and dangerous obsession.",
+    "release_date": "2025-11-28",
+    "poster_path": "/fskuKS2wG3IlynvxPHTudpgcUam.jpg",
+    "backdrop_path": "/a4iuWhgZhvtHlBzozkNggciOjV8.jpg",
+    "vote_average": 7.182,
+    "media_type": "tv",
+    "original_language": "ko",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -3177,25 +3157,6 @@
     "is_local": true
   },
   {
-    "id": "4545",
-    "title": "Blossom",
-    "overview": "Blossom Russo is a highly intelligent and spunky teenager. The youngest of three, she lives with her divorced musician father, Nick, eldest brother and recovering substance abuser Anthony, and decidedly not-so-bright middle brother Joey. Along for the ride is Blossom's ditzy best friend, Six, who sometimes shows flashes of great perception.",
-    "release_date": "1990-07-05",
-    "poster_path": "/qZVQ73nf4N43LLvKzs0cSkXRne5.jpg",
-    "backdrop_path": "/eDnrGNNMD8IyitmRojrRomY9vtW.jpg",
-    "vote_average": 6.189,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      18,
-      35,
-      10751
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "235355",
     "title": "Resident Playbook",
     "overview": "First-year OBGYN residents at Yulje Medical Center navigate the chaos of their work and personal lives, all in their quest to become exceptional doctors.",
@@ -3207,6 +3168,25 @@
     "original_language": "ko",
     "genre_ids": [
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "4545",
+    "title": "Blossom",
+    "overview": "Blossom Russo is a highly intelligent and spunky teenager. The youngest of three, she lives with her divorced musician father, Nick, eldest brother and recovering substance abuser Anthony, and decidedly not-so-bright middle brother Joey. Along for the ride is Blossom's ditzy best friend, Six, who sometimes shows flashes of great perception.",
+    "release_date": "1990-07-05",
+    "poster_path": "/qZVQ73nf4N43LLvKzs0cSkXRne5.jpg",
+    "backdrop_path": "/eDnrGNNMD8IyitmRojrRomY9vtW.jpg",
+    "vote_average": 6.188,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [
+      18,
+      35,
+      10751
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -3290,7 +3270,7 @@
     "release_date": "2026-06-22",
     "poster_path": "/gTP1MKGz5kIrXCpb3HTgzVyIW6l.jpg",
     "backdrop_path": "/zftF4KDGuhAGIA50bywcCXPjz5f.jpg",
-    "vote_average": 8.799,
+    "vote_average": 8.8,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3430,23 +3410,6 @@
     "is_local": true
   },
   {
-    "id": "261600",
-    "title": "Always Home",
-    "overview": "Chen Huan’er, along with her friends Jing Xichi and Song Cong, navigates the journey from high school to adulthood. Together, they experience love, loss, family struggles, and personal growth. As life takes them in unexpected directions, their enduring friendship remains a constant through every challenge.",
-    "release_date": "2025-02-15",
-    "poster_path": "/l4Fihq74U4kRODxaTzcGs82hYKp.jpg",
-    "backdrop_path": "/1PSqUcQaVVLWwkLhuXewg7EVONv.jpg",
-    "vote_average": 8.2,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "252739",
     "title": "Goddess Bless You from Death",
     "overview": "A gifted young man and a rational detective investigate brutal forest murders, uncovering ancient beliefs and dangers that defy all logic.",
@@ -3460,6 +3423,23 @@
       18,
       9648,
       10759
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "261600",
+    "title": "Always Home",
+    "overview": "Chen Huan’er, along with her friends Jing Xichi and Song Cong, navigates the journey from high school to adulthood. Together, they experience love, loss, family struggles, and personal growth. As life takes them in unexpected directions, their enduring friendship remains a constant through every challenge.",
+    "release_date": "2025-02-15",
+    "poster_path": "/l4Fihq74U4kRODxaTzcGs82hYKp.jpg",
+    "backdrop_path": "/1PSqUcQaVVLWwkLhuXewg7EVONv.jpg",
+    "vote_average": 8.2,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -3664,7 +3644,7 @@
     "release_date": "2017-09-29",
     "poster_path": "/1Zio9w1tAd3r5Gu4d9AzTSx2hnT.jpg",
     "backdrop_path": "/uM6WJodeCyTp7h7NhE4rgd0RbRZ.jpg",
-    "vote_average": 7.58,
+    "vote_average": 7.576,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
@@ -3755,7 +3735,7 @@
     "release_date": "2025-10-19",
     "poster_path": "/hlgLNj2vg7XHixFpg2EJRf9JIsZ.jpg",
     "backdrop_path": "/3YXRu9tLvpAfaNYuNswaBDpSALU.jpg",
-    "vote_average": 8.5,
+    "vote_average": 8.542,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -4136,7 +4116,7 @@
     "release_date": "2024-03-09",
     "poster_path": "/7ZXLZ3KYL3IVvsSHBZaHjcNQzNU.jpg",
     "backdrop_path": "/wcP3FsRLog4GNEs9PFrDKKQdcof.jpg",
-    "vote_average": 8.418,
+    "vote_average": 8.4,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4935,20 +4915,40 @@
     "is_local": true
   },
   {
-    "id": "980431",
-    "title": "Avatar Aang: The Last Airbender",
-    "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
-    "release_date": "2026-07-24",
-    "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-    "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-    "vote_average": 8.89,
-    "media_type": "movie",
+    "id": "246",
+    "title": "Avatar: The Last Airbender",
+    "overview": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
+    "release_date": "2005-02-21",
+    "poster_path": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+    "backdrop_path": "/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
+    "vote_average": 8.79,
+    "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
       16,
-      12,
+      10759,
+      10765
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "1311031",
+    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
+    "release_date": "2025-07-18",
+    "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+    "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+    "vote_average": 8.783,
+    "media_type": "movie",
+    "original_language": "ja",
+    "genre_ids": [
+      16,
+      28,
       14,
-      28
+      18,
+      27
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5087,19 +5087,38 @@
     "is_local": true
   },
   {
-    "id": "85937",
-    "title": "Demon Slayer: Kimetsu no Yaiba",
-    "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
-    "release_date": "2019-04-06",
-    "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
-    "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
-    "vote_average": 8.6,
-    "media_type": "tv",
-    "original_language": "ja",
+    "id": 1860352,
+    "title": "Jagun Jagun 2 (War of Warriors)",
+    "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+    "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+    "vote_average": 7,
+    "release_date": "2026-12-04",
+    "genre_ids": [
+      28,
+      18,
+      36
+    ],
+    "original_language": "yo",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": "980431",
+    "title": "Avatar Aang: The Last Airbender",
+    "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
+    "release_date": "2026-07-24",
+    "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+    "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+    "vote_average": 8.89,
+    "media_type": "movie",
+    "original_language": "en",
     "genre_ids": [
       16,
-      10759,
-      10765
+      12,
+      14,
+      28
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5154,25 +5173,6 @@
     "original_language": "en",
     "genre_ids": [
       10402
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "246",
-    "title": "Avatar: The Last Airbender",
-    "overview": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
-    "release_date": "2005-02-21",
-    "poster_path": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
-    "backdrop_path": "/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
-    "vote_average": 8.79,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      16,
-      10759,
-      10765
     ],
     "video_url": "",
     "subtitle_file": null,
