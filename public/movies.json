@@ -1,17 +1,18 @@
 [
   {
-    "id": 1772549,
-    "title": "Pehla Pyaar Doosri Baar",
-    "poster_path": "/npSoRDwI5OU66T5IHksEzACx3pC.jpg",
-    "overview": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
-    "vote_average": 7.3,
-    "release_date": "2026-10-23",
+    "id": 224021,
+    "title": "The Åre Murders",
+    "poster_path": "/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
+    "overview": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+    "vote_average": 6.663,
+    "release_date": "2025-02-06",
     "genre_ids": [
-      10749,
-      35
+      18,
+      80,
+      9648
     ],
-    "original_language": "hi",
-    "media_type": "movie",
+    "original_language": "sv",
+    "media_type": "tv",
     "is_local": false,
     "video_url": "",
     "subtitle_file": null
@@ -131,7 +132,7 @@
     "release_date": "2025-01-24",
     "poster_path": "/y8h2RwUZM5chv9tuaKVwSPoo3KE.jpg",
     "backdrop_path": "/58XBnfKhP569SuZuXks3fNYpLBm.jpg",
-    "vote_average": 8.467,
+    "vote_average": 8.475,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -542,7 +543,7 @@
     "release_date": "2004-10-05",
     "poster_path": "/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
     "backdrop_path": "/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
-    "vote_average": 8.3,
+    "vote_average": 8.346,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -933,7 +934,7 @@
     "release_date": "2023-12-02",
     "poster_path": "/98IvA2i0PsTY8CThoHByCKOEAjz.jpg",
     "backdrop_path": "/jPTwLNzWGvJzbxjVbpqGaF5kB1k.jpg",
-    "vote_average": 8.1,
+    "vote_average": 8.144,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -1023,7 +1024,7 @@
     "release_date": "2016-09-23",
     "poster_path": "/oPaN9oWUMsibFfoaXMpv5kG5GsK.jpg",
     "backdrop_path": "/jagS23izp1oU48fbKxJFI8KGVv5.jpg",
-    "vote_average": 7.912,
+    "vote_average": 7.9,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -1500,7 +1501,7 @@
     "release_date": "2025-10-03",
     "poster_path": "/opop2u7Jav6lMNL8fSBTzOeFBDz.jpg",
     "backdrop_path": "/2ds9EWX7cwGfZiRjYqhyw7SbzsW.jpg",
-    "vote_average": 7.9,
+    "vote_average": 7.943,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -1781,23 +1782,6 @@
     "is_local": true
   },
   {
-    "id": "289116",
-    "title": "Genius Girlfriend",
-    "overview": "A genius girl and her childhood sweetheart navigate life's challenges from campus to marriage in this heartwarming coming-of-age story filled with wit, warmth and youthful passion.",
-    "release_date": "2026-08-02",
-    "poster_path": "/a8OJNu3bZZ9ui8ekbi57G4Vvjvu.jpg",
-    "backdrop_path": "/ZiVWUV475nFPZSGO8BbIWxEVGq.jpg",
-    "vote_average": 6,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "278331",
     "title": "The First Night with the Duke",
     "overview": "Reincarnated as a minor character in a novel, Cha Seon-taek unexpectedly spends a night with Prince Kyungsung, sparking an intense and unexpected romance.",
@@ -1810,6 +1794,23 @@
     "genre_ids": [
       10765,
       35,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "289116",
+    "title": "Genius Girlfriend",
+    "overview": "A genius girl and her childhood sweetheart navigate life's challenges from campus to marriage in this heartwarming coming-of-age story filled with wit, warmth and youthful passion.",
+    "release_date": "2026-08-02",
+    "poster_path": "/a8OJNu3bZZ9ui8ekbi57G4Vvjvu.jpg",
+    "backdrop_path": "/ZiVWUV475nFPZSGO8BbIWxEVGq.jpg",
+    "vote_average": 6,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
       18
     ],
     "video_url": "",
@@ -2162,7 +2163,7 @@
     "release_date": "2018-10-08",
     "poster_path": "/ogANREOg2iRnI9J1hHX6rE19v0P.jpg",
     "backdrop_path": "/rzQ27gIX8X000xjLEqx7I4cfpMj.jpg",
-    "vote_average": 4.8,
+    "vote_average": 4.733,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -2483,24 +2484,6 @@
     "is_local": true
   },
   {
-    "id": "457832",
-    "title": "Reset",
-    "overview": "In 2025, a scientist on the verge of making a major discovery related to time travel is suddenly put in peril when a rival kidnaps her young son and demands a hefty ransom: her entire research.",
-    "release_date": "2017-06-28",
-    "poster_path": "/zwTonDtQstoMQHYEBCz8x8RvBJJ.jpg",
-    "backdrop_path": "/f2fWG89GPSe31ymp6pqJANfjbit.jpg",
-    "vote_average": 6.9,
-    "media_type": "movie",
-    "original_language": "zh",
-    "genre_ids": [
-      28,
-      878
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "285838",
     "title": "If Wishes Could Kill",
     "overview": "A mysterious app promises wishes — then starts a countdown to death. As a group of teens becomes entangled, they must break the deadly chain to survive.",
@@ -2513,6 +2496,24 @@
     "genre_ids": [
       18,
       9648
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "457832",
+    "title": "Reset",
+    "overview": "In 2025, a scientist on the verge of making a major discovery related to time travel is suddenly put in peril when a rival kidnaps her young son and demands a hefty ransom: her entire research.",
+    "release_date": "2017-06-28",
+    "poster_path": "/zwTonDtQstoMQHYEBCz8x8RvBJJ.jpg",
+    "backdrop_path": "/f2fWG89GPSe31ymp6pqJANfjbit.jpg",
+    "vote_average": 6.9,
+    "media_type": "movie",
+    "original_language": "zh",
+    "genre_ids": [
+      28,
+      878
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2729,7 +2730,7 @@
     "release_date": "2022-08-07",
     "poster_path": "/mNgUuTGkOj19Z09zKa76bE6J5Di.jpg",
     "backdrop_path": "/pECcUE53TjkrR2VsAgF7JICzH7k.jpg",
-    "vote_average": 8.233,
+    "vote_average": 8.2,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -3362,7 +3363,7 @@
     "release_date": "2024-05-09",
     "poster_path": "/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
     "backdrop_path": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-    "vote_average": 8.275,
+    "vote_average": 8.276,
     "media_type": "tv",
     "original_language": "de",
     "genre_ids": [
@@ -4315,7 +4316,7 @@
     "release_date": "2025-03-07",
     "poster_path": "/1VC3sEFxYXYDqQUCAnvWfUsYg1s.jpg",
     "backdrop_path": "/a9qlroMOHewiDsUR93PYMVfpbF5.jpg",
-    "vote_average": 8.798,
+    "vote_average": 8.796,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4511,7 +4512,7 @@
     "release_date": "2024-01-01",
     "poster_path": "/899KcBqooj8nEyPcAEU3h7AdfUo.jpg",
     "backdrop_path": "/bd1uYBQnd9HRex77LTiMughdKKK.jpg",
-    "vote_average": 8.497,
+    "vote_average": 8.5,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4583,7 +4584,7 @@
     "release_date": "2023-06-13",
     "poster_path": "/mjCChwZcEZ9902tUAG1hWZlfOHm.jpg",
     "backdrop_path": "/3nWfjIBUyYUCABI7Fsl1AhNhDAr.jpg",
-    "vote_average": 8.8,
+    "vote_average": 8.828,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4870,7 +4871,7 @@
     "release_date": "2025-02-18",
     "poster_path": "/ywkwBd65CMvC33DDVFOQqr4mrVQ.jpg",
     "backdrop_path": "/lO2CqipALTHkRblLIRDKgtMgwxX.jpg",
-    "vote_average": 8,
+    "vote_average": 8.035,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4917,17 +4918,17 @@
     "is_local": true
   },
   {
-    "id": "903440",
-    "title": "Hank Williams: Kate Smith TV Shows",
-    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
-    "release_date": "1952-01-01",
-    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
-    "backdrop_path": "",
-    "vote_average": 0,
+    "id": "311022",
+    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
+    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
+    "release_date": "2026-01-14",
+    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
+    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
+    "vote_average": 7,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
-      10402
+      99
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5000,7 +5001,7 @@
     "release_date": "2026-08-06",
     "poster_path": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
     "backdrop_path": "/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-    "vote_average": 6.179,
+    "vote_average": 6.187,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5019,7 +5020,7 @@
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "vote_average": 7.598,
+    "vote_average": 7.596,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5076,7 +5077,7 @@
     "release_date": "2026-12-15",
     "poster_path": "/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 7.8,
+    "vote_average": 7.794,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5101,6 +5102,40 @@
     "genre_ids": [
       80,
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": 1772549,
+    "title": "Pehla Pyaar Doosri Baar",
+    "poster_path": "/npSoRDwI5OU66T5IHksEzACx3pC.jpg",
+    "overview": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
+    "vote_average": 7.3,
+    "release_date": "2026-10-23",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "original_language": "hi",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": "903440",
+    "title": "Hank Williams: Kate Smith TV Shows",
+    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
+    "release_date": "1952-01-01",
+    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
+    "backdrop_path": "",
+    "vote_average": 0,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [
+      10402
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5135,23 +5170,6 @@
     "original_language": "zh",
     "genre_ids": [
       18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "311022",
-    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
-    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
-    "release_date": "2026-01-14",
-    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
-    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
-    "vote_average": 7,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      99
     ],
     "video_url": "",
     "subtitle_file": null,
