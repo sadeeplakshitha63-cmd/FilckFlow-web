@@ -285,23 +285,6 @@
     "is_local": true
   },
   {
-    "id": "157208",
-    "title": "Semantic Error",
-    "overview": "Chu Sang U, a strict computer science student, clashes with design major Jang Jae Yeong after removing his name from a project, leading to unexpected sparks.",
-    "release_date": "2022-02-16",
-    "poster_path": "/pe3w2PnXAdGyilHNuyLHNFVASnp.jpg",
-    "backdrop_path": "/n9WXAeHkkQ1f3ZaXXpneVcXRX1j.jpg",
-    "vote_average": 8.514,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "253946",
     "title": "Bad Guy My Boss",
     "overview": "When his rivals set eyes on his devoted assistant, a powerful CEO must shed his bad-boy facade to prove his love is real.",
@@ -311,6 +294,23 @@
     "vote_average": 7.1,
     "media_type": "tv",
     "original_language": "th",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "157208",
+    "title": "Semantic Error",
+    "overview": "Chu Sang U, a strict computer science student, clashes with design major Jang Jae Yeong after removing his name from a project, leading to unexpected sparks.",
+    "release_date": "2022-02-16",
+    "poster_path": "/pe3w2PnXAdGyilHNuyLHNFVASnp.jpg",
+    "backdrop_path": "/n9WXAeHkkQ1f3ZaXXpneVcXRX1j.jpg",
+    "vote_average": 8.514,
+    "media_type": "tv",
+    "original_language": "ko",
     "genre_ids": [
       18
     ],
@@ -622,23 +622,6 @@
     "is_local": true
   },
   {
-    "id": "247207",
-    "title": "Ski into Love",
-    "overview": "After a scandal threatens her career, manga artist Wei Zhi escapes to a ski resort, where she meets instructor Shan Chong and begins to heal.",
-    "release_date": "2025-03-11",
-    "poster_path": "/t8OKl6AmOe9DkNe3dIIVPK2HJVP.jpg",
-    "backdrop_path": "/iZLtHdy8supE79NsAXERN5Vju1K.jpg",
-    "vote_average": 7.154,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "85937",
     "title": "Demon Slayer: Kimetsu no Yaiba",
     "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
@@ -652,6 +635,23 @@
       16,
       10759,
       10765
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "247207",
+    "title": "Ski into Love",
+    "overview": "After a scandal threatens her career, manga artist Wei Zhi escapes to a ski resort, where she meets instructor Shan Chong and begins to heal.",
+    "release_date": "2025-03-11",
+    "poster_path": "/t8OKl6AmOe9DkNe3dIIVPK2HJVP.jpg",
+    "backdrop_path": "/iZLtHdy8supE79NsAXERN5Vju1K.jpg",
+    "vote_average": 7.154,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -980,6 +980,25 @@
     "is_local": true
   },
   {
+    "id": "239389",
+    "title": "Fangs of Fortune",
+    "overview": "During the Zhenyuan era, the accidental death of the Bai Ze goddess, who governed both human and demon realms, leads to chaos as demon beasts run rampant. Disguised as Zhao Yuanzhou, the demon leader Zhu Yan offers to form a demon-hunting bureau to help restore order. Wen Xiao, suspicious of Zhao Yuanzhou, joins the bureau along with her childhood friend Zhuo Yichen, skilled archer Pei Sijing, and the talented but timid doctor Bai Jiu. Together, they confront the creatures from \"The Classic of Mountains and Seas\" and uncover the darker truths behind the chaos.",
+    "release_date": "2024-10-25",
+    "poster_path": "/g7lRmkFr2LDpfxoaFaKpfI73305.jpg",
+    "backdrop_path": "/6Y6aik8orBzHXIsWnZuX6UXgcrW.jpg",
+    "vote_average": 8.8,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18,
+      10765,
+      9648
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "67391",
     "title": "The K2",
     "overview": "A patriotic bodyguard who was abandoned by his country and colleagues, a hidden daughter of leading Presidential candidate who regards love as a tool for revenge, and the First Lady contender who hides her ambition and charisma behind a kind and friendly personality.",
@@ -1012,25 +1031,6 @@
       16,
       10765,
       10759
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "239389",
-    "title": "Fangs of Fortune",
-    "overview": "During the Zhenyuan era, the accidental death of the Bai Ze goddess, who governed both human and demon realms, leads to chaos as demon beasts run rampant. Disguised as Zhao Yuanzhou, the demon leader Zhu Yan offers to form a demon-hunting bureau to help restore order. Wen Xiao, suspicious of Zhao Yuanzhou, joins the bureau along with her childhood friend Zhuo Yichen, skilled archer Pei Sijing, and the talented but timid doctor Bai Jiu. Together, they confront the creatures from \"The Classic of Mountains and Seas\" and uncover the darker truths behind the chaos.",
-    "release_date": "2024-10-25",
-    "poster_path": "/g7lRmkFr2LDpfxoaFaKpfI73305.jpg",
-    "backdrop_path": "/6Y6aik8orBzHXIsWnZuX6UXgcrW.jpg",
-    "vote_average": 8.8,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18,
-      10765,
-      9648
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1198,7 +1198,7 @@
     "release_date": "2010-03-18",
     "poster_path": "/8F0r5ng9Fp60OhzQfR5v33fppq.jpg",
     "backdrop_path": "/ppf18IfACeWmkObqyjrhmNiL6G4.jpg",
-    "vote_average": 6.834,
+    "vote_average": 6.835,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -1229,6 +1229,23 @@
     "is_local": true
   },
   {
+    "id": "230250",
+    "title": "Love Me, Love My Voice",
+    "overview": "The story revolves around Gu Sheng, a music-loving senior college student who perseveres in pursuing her dreams while silently maintaining another hidden identity as a low-profile figure in the traditional music circle known as \"Sheng Sheng Man\". She yearns for an opportunity to collaborate with her crush, a renowned figure in the voice-acting community called \"Qiang Qing Ci\". By a stroke of serendipity, she crosses paths with Mo Qingcheng, who is actually \"Qiang Qing Ci\", during an event. With the help of Gu's best friend, their distance gradually closes. Subsequently, Mo Qingcheng uses delectable cuisine and his captivating voice, slowly initiating a plan to win her heart. By the time Gu Sheng realizes it, she has already fallen into the sweet trap set by Mo Qingcheng.",
+    "release_date": "2023-11-30",
+    "poster_path": "/xhL22LrmlKQXUvBH7dTEAghcDbI.jpg",
+    "backdrop_path": "/1bKX5u5J038G9WUUiFyHOiFvR9R.jpg",
+    "vote_average": 7.879,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "233912",
     "title": "Guardians of the Dafeng",
     "overview": "Xu Qi’an, a recent police academy graduate, awakens in a strange world filled with Confucians, Taoists, Buddhists, demons, and warlocks. Facing imminent exile to a remote frontier town, he seizes the chance to change his fate by joining a powerful organization of guardians.",
@@ -1243,23 +1260,6 @@
       10759,
       35,
       9648
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "230250",
-    "title": "Love Me, Love My Voice",
-    "overview": "The story revolves around Gu Sheng, a music-loving senior college student who perseveres in pursuing her dreams while silently maintaining another hidden identity as a low-profile figure in the traditional music circle known as \"Sheng Sheng Man\". She yearns for an opportunity to collaborate with her crush, a renowned figure in the voice-acting community called \"Qiang Qing Ci\". By a stroke of serendipity, she crosses paths with Mo Qingcheng, who is actually \"Qiang Qing Ci\", during an event. With the help of Gu's best friend, their distance gradually closes. Subsequently, Mo Qingcheng uses delectable cuisine and his captivating voice, slowly initiating a plan to win her heart. By the time Gu Sheng realizes it, she has already fallen into the sweet trap set by Mo Qingcheng.",
-    "release_date": "2023-11-30",
-    "poster_path": "/xhL22LrmlKQXUvBH7dTEAghcDbI.jpg",
-    "backdrop_path": "/1bKX5u5J038G9WUUiFyHOiFvR9R.jpg",
-    "vote_average": 7.879,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1547,25 +1547,6 @@
     "is_local": true
   },
   {
-    "id": "1234811",
-    "title": "Our Little Secret",
-    "overview": "After discovering their significant others are siblings, two resentful exes must spend Christmas under one roof — while hiding their romantic history.",
-    "release_date": "2024-11-27",
-    "poster_path": "/gkydRYX3VTqMIjJGDT7kXJ6SrfZ.jpg",
-    "backdrop_path": "/aJkOBOdbzUc788VDGJp3nEAlC3I.jpg",
-    "vote_average": 6.192,
-    "media_type": "movie",
-    "original_language": "en",
-    "genre_ids": [
-      10749,
-      35,
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "281010",
     "title": "Phantom Lawyer",
     "overview": "A timid lawyer who suddenly gains the ability to see ghosts teams up with a cold, elite attorney, and together they take on supernatural clients whose unfinished business reveals buried truths.",
@@ -1580,6 +1561,25 @@
       10765,
       9648,
       35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "1234811",
+    "title": "Our Little Secret",
+    "overview": "After discovering their significant others are siblings, two resentful exes must spend Christmas under one roof — while hiding their romantic history.",
+    "release_date": "2024-11-27",
+    "poster_path": "/gkydRYX3VTqMIjJGDT7kXJ6SrfZ.jpg",
+    "backdrop_path": "/aJkOBOdbzUc788VDGJp3nEAlC3I.jpg",
+    "vote_average": 6.192,
+    "media_type": "movie",
+    "original_language": "en",
+    "genre_ids": [
+      10749,
+      35,
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1604,24 +1604,6 @@
     "is_local": true
   },
   {
-    "id": "135897",
-    "title": "Our Beloved Summer",
-    "overview": "Years after filming a viral documentary in high school, two bickering ex-lovers get pulled back in front of the camera — and into each other's lives.",
-    "release_date": "2021-12-06",
-    "poster_path": "/bA15g6OLmhQ2HkURRaCztA2jwqI.jpg",
-    "backdrop_path": "/A4WAgjXnuCHWdY5TYyLf2wvAIPD.jpg",
-    "vote_average": 8.3,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      35,
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "224030",
     "title": "High School Return of a Gangster",
     "overview": "A spirit of a middle school dropout gangster who accidentally possesses an 18-year-old boy’s body who killed himself, goes back to high school to take a revenge against the bullies with his gangster skills and encounters unexpected relationship.",
@@ -1633,6 +1615,24 @@
     "original_language": "ko",
     "genre_ids": [
       10765,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "135897",
+    "title": "Our Beloved Summer",
+    "overview": "Years after filming a viral documentary in high school, two bickering ex-lovers get pulled back in front of the camera — and into each other's lives.",
+    "release_date": "2021-12-06",
+    "poster_path": "/bA15g6OLmhQ2HkURRaCztA2jwqI.jpg",
+    "backdrop_path": "/A4WAgjXnuCHWdY5TYyLf2wvAIPD.jpg",
+    "vote_average": 8.3,
+    "media_type": "tv",
+    "original_language": "ko",
+    "genre_ids": [
+      35,
       18
     ],
     "video_url": "",
@@ -1676,16 +1676,17 @@
     "is_local": true
   },
   {
-    "id": "104925",
+    "id": "99631",
     "title": "2gether: The Series",
-    "overview": "The fictional boy band goes behind the scenes of the world of pop music.",
-    "release_date": "2000-08-15",
-    "poster_path": "/ag8sOpxOJXKPGKtMnmSGPm76h0g.jpg",
-    "backdrop_path": "",
-    "vote_average": 9,
+    "overview": "To evade an admirer, a college student plays up a relationship with a pretend boyfriend until the act turns to reality.",
+    "release_date": "2020-02-21",
+    "poster_path": "/akc09R4tIDHclb8vvLqX6wNWLXt.jpg",
+    "backdrop_path": "/3HtMvQbI9VFjiuAkTeXkyGXY1o1.jpg",
+    "vote_average": 7.9,
     "media_type": "tv",
-    "original_language": "en",
+    "original_language": "th",
     "genre_ids": [
+      18,
       35
     ],
     "video_url": "",
@@ -2768,7 +2769,7 @@
     "release_date": "2025-10-26",
     "poster_path": "/lgY5E0Gc5LQMy4SD9vPk6EBOei1.jpg",
     "backdrop_path": "/5i7rjtU016yD1ooGLva8LYaoWF0.jpg",
-    "vote_average": 7.184,
+    "vote_average": 7.275,
     "media_type": "tv",
     "original_language": "th",
     "genre_ids": [
@@ -2877,7 +2878,7 @@
     "release_date": "2023-08-12",
     "poster_path": "/9RgM3uOPOmQ9ipzyom25WLC3hpk.jpg",
     "backdrop_path": "/iu5MMNbA5HHG36tejnmzqZGgJ7Q.jpg",
-    "vote_average": 8.221,
+    "vote_average": 8.198,
     "media_type": "tv",
     "original_language": "th",
     "genre_ids": [
@@ -2913,7 +2914,7 @@
     "release_date": "2007-02-15",
     "poster_path": "/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
     "backdrop_path": "/z0YhJvomqedHF85bplUJEotkN5l.jpg",
-    "vote_average": 8.528,
+    "vote_average": 8.5,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -3345,7 +3346,7 @@
     "release_date": "2024-05-09",
     "poster_path": "/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
     "backdrop_path": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-    "vote_average": 8.27,
+    "vote_average": 8.3,
     "media_type": "tv",
     "original_language": "de",
     "genre_ids": [
@@ -3501,16 +3502,17 @@
     "is_local": true
   },
   {
-    "id": "275947",
-    "title": "Buy My Boss",
-    "overview": "Recent graduate Manfan is facing numerous problems: her family's bankrupt; she's been dumped; everything's gone downhill, dragged down to the abyss. Wanting nothing more than some release, she hires an enchanting escort named Araya who reassures her that good things are coming. Who would've have thought that later, when she would take on and important job and meet her boss Issara, she would come to learn that Araya and Issara are one and the same?",
-    "release_date": "2026-12-02",
-    "poster_path": "/ih5v808bkU9nKMwmLbmyZXwSMso.jpg",
-    "backdrop_path": "/9AEEob6S9U1MwnEOCahtRoAYXHp.jpg",
-    "vote_average": 10,
+    "id": "240437",
+    "title": "My Boss",
+    "overview": "Cheng Yao, aspiring to be a lawyer, joins a top law firm and moves into an apartment near work—only to discover her housemate is her new boss, Qian Heng. Initially harsh and suspicious, Qian Heng puts her through rigorous training, believing she got the job through connections. As Cheng Yao proves her talent and determination, she changes his impression, and a reluctant admiration slowly turns into romance.",
+    "release_date": "2024-01-04",
+    "poster_path": "/uqHgWQZ0WAAsJZxzlOctvp5rH2O.jpg",
+    "backdrop_path": "/1uMwBdVOP4w6DxPx3mN3IZyZGO5.jpg",
+    "vote_average": 7.4,
     "media_type": "tv",
-    "original_language": "th",
+    "original_language": "zh",
     "genre_ids": [
+      35,
       18
     ],
     "video_url": "",
@@ -3646,7 +3648,7 @@
     "release_date": "2026-05-11",
     "poster_path": "/nmYgPJiZebWUtL6D72D0Qp9ce0H.jpg",
     "backdrop_path": "/9lQZ18CYk5n3YNbOfmSjkiBrfrk.jpg",
-    "vote_average": 8.552,
+    "vote_average": 8.6,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3910,13 +3912,13 @@
     "is_local": true
   },
   {
-    "id": "300146",
-    "title": "Where the Mask Ends",
-    "overview": "An ambitious street urchin seizes the chance to impersonate a noblewoman, and becomes the bride of a wounded war hero who seems sure to die.  But when her comatose husband awakens, she must navigate deadly schemes, win his heart through cunning, and uncover her royal heritage to triumph over rivals and rise from gutter to glory.",
-    "release_date": "2026-10-16",
-    "poster_path": "/lneFeeibBiJu7NpPlD3XUUb1pgI.jpg",
-    "backdrop_path": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
-    "vote_average": 7.107,
+    "id": "286506",
+    "title": "Blossoms of Power",
+    "overview": "The sole survivor of a bloodshed, Gu Qingzhi awakens under a new identity — Shen Xihe, the Princess of the Northwest. Once a proud and spirited rose of the frontier, she has now transformed into a cold, calculating figure, determined to seize control of her destiny and dominate the game of power. Crown Prince Xiao Huayong, frail in body but razor-sharp in mind, sees through the treacherous currents of the court. As their fates intertwine, they grow closer, joining forces to command the winds of destiny.",
+    "release_date": "2026-07-09",
+    "poster_path": "/x7ENbberEtM1sOrTJbfK8RubvB.jpg",
+    "backdrop_path": "/q7aDczLPQxb8rDAz5FzPwmFzDFo.jpg",
+    "vote_average": 8.6,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -3927,13 +3929,13 @@
     "is_local": true
   },
   {
-    "id": "286506",
-    "title": "Blossoms of Power",
-    "overview": "The sole survivor of a bloodshed, Gu Qingzhi awakens under a new identity — Shen Xihe, the Princess of the Northwest. Once a proud and spirited rose of the frontier, she has now transformed into a cold, calculating figure, determined to seize control of her destiny and dominate the game of power. Crown Prince Xiao Huayong, frail in body but razor-sharp in mind, sees through the treacherous currents of the court. As their fates intertwine, they grow closer, joining forces to command the winds of destiny.",
-    "release_date": "2026-07-09",
-    "poster_path": "/x7ENbberEtM1sOrTJbfK8RubvB.jpg",
-    "backdrop_path": "/q7aDczLPQxb8rDAz5FzPwmFzDFo.jpg",
-    "vote_average": 8.6,
+    "id": "300146",
+    "title": "Where the Mask Ends",
+    "overview": "An ambitious street urchin seizes the chance to impersonate a noblewoman, and becomes the bride of a wounded war hero who seems sure to die.  But when her comatose husband awakens, she must navigate deadly schemes, win his heart through cunning, and uncover her royal heritage to triumph over rivals and rise from gutter to glory.",
+    "release_date": "2026-10-16",
+    "poster_path": "/lneFeeibBiJu7NpPlD3XUUb1pgI.jpg",
+    "backdrop_path": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
+    "vote_average": 7.107,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4083,7 +4085,7 @@
     "release_date": "2025-10-10",
     "poster_path": "/pfN6Ln8a6Xw23LQw0vL1YL8Kwqh.jpg",
     "backdrop_path": "/gwbw9uaUyO1mUJMuhhWCttBWdVX.jpg",
-    "vote_average": 8.3,
+    "vote_average": 8.239,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4281,7 +4283,7 @@
     "release_date": "2025-03-07",
     "poster_path": "/1VC3sEFxYXYDqQUCAnvWfUsYg1s.jpg",
     "backdrop_path": "/a9qlroMOHewiDsUR93PYMVfpbF5.jpg",
-    "vote_average": 8.796,
+    "vote_average": 8.798,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4906,7 +4908,7 @@
     "release_date": "2025-07-18",
     "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "vote_average": 8.782,
+    "vote_average": 8.78,
     "media_type": "movie",
     "original_language": "ja",
     "genre_ids": [
@@ -4961,11 +4963,11 @@
   {
     "id": "1300968",
     "title": "The Hunger Games: Sunrise on the Reaping",
-    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "vote_average": 7.608,
+    "vote_average": 7.6,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5022,7 +5024,7 @@
     "release_date": "2026-12-15",
     "poster_path": "/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 7.866,
+    "vote_average": 7.853,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5059,7 +5061,7 @@
     "release_date": "2026-11-24",
     "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
     "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-    "vote_average": 7.338,
+    "vote_average": 7.335,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5090,18 +5092,34 @@
     "is_local": true
   },
   {
-    "id": "99631",
+    "id": "104925",
     "title": "2gether: The Series",
-    "overview": "To evade an admirer, a college student plays up a relationship with a pretend boyfriend until the act turns to reality.",
-    "release_date": "2020-02-21",
-    "poster_path": "/akc09R4tIDHclb8vvLqX6wNWLXt.jpg",
-    "backdrop_path": "/3HtMvQbI9VFjiuAkTeXkyGXY1o1.jpg",
-    "vote_average": 7.9,
+    "overview": "The fictional boy band goes behind the scenes of the world of pop music.",
+    "release_date": "2000-08-15",
+    "poster_path": "/ag8sOpxOJXKPGKtMnmSGPm76h0g.jpg",
+    "backdrop_path": "",
+    "vote_average": 9,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [
+      35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "275947",
+    "title": "Buy My Boss",
+    "overview": "Recent graduate Manfan is facing numerous problems: her family's bankrupt; she's been dumped; everything's gone downhill, dragged down to the abyss. Wanting nothing more than some release, she hires an enchanting escort named Araya who reassures her that good things are coming. Who would've have thought that later, when she would take on and important job and meet her boss Issara, she would come to learn that Araya and Issara are one and the same?",
+    "release_date": "2026-12-02",
+    "poster_path": "/ih5v808bkU9nKMwmLbmyZXwSMso.jpg",
+    "backdrop_path": "/9AEEob6S9U1MwnEOCahtRoAYXHp.jpg",
+    "vote_average": 10,
     "media_type": "tv",
     "original_language": "th",
     "genre_ids": [
-      18,
-      35
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -9813,24 +9831,6 @@
     "original_language": "en",
     "genre_ids": [
       27
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "240437",
-    "title": "My Boss",
-    "overview": "Cheng Yao, aspiring to be a lawyer, joins a top law firm and moves into an apartment near work—only to discover her housemate is her new boss, Qian Heng. Initially harsh and suspicious, Qian Heng puts her through rigorous training, believing she got the job through connections. As Cheng Yao proves her talent and determination, she changes his impression, and a reluctant admiration slowly turns into romance.",
-    "release_date": "2024-01-04",
-    "poster_path": "/uqHgWQZ0WAAsJZxzlOctvp5rH2O.jpg",
-    "backdrop_path": "/1uMwBdVOP4w6DxPx3mN3IZyZGO5.jpg",
-    "vote_average": 7.3,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      35,
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
