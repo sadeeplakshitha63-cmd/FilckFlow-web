@@ -35,23 +35,6 @@
     "is_local": true
   },
   {
-    "id": "297710",
-    "title": "School Trip: Joined a Group I'm Not Close To",
-    "overview": "An awkward teen joins a group of popular classmates on a school trip, sparking an unexpected romance with the most popular and charming boy in school.",
-    "release_date": "2025-10-19",
-    "poster_path": "/hlgLNj2vg7XHixFpg2EJRf9JIsZ.jpg",
-    "backdrop_path": "/3YXRu9tLvpAfaNYuNswaBDpSALU.jpg",
-    "vote_average": 8.542,
-    "media_type": "tv",
-    "original_language": "ja",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "237338",
     "title": "High School Frenemy",
     "overview": "When two rival school campuses merge, former best friends Saint and Shin's lingering feud ignites a classroom war, forcing teachers to reconcile the stubborn pair and end the fighting.",
@@ -61,6 +44,23 @@
     "vote_average": 8.7,
     "media_type": "tv",
     "original_language": "th",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "297710",
+    "title": "School Trip: Joined a Group I'm Not Close To",
+    "overview": "An awkward teen joins a group of popular classmates on a school trip, sparking an unexpected romance with the most popular and charming boy in school.",
+    "release_date": "2025-10-19",
+    "poster_path": "/hlgLNj2vg7XHixFpg2EJRf9JIsZ.jpg",
+    "backdrop_path": "/3YXRu9tLvpAfaNYuNswaBDpSALU.jpg",
+    "vote_average": 8.542,
+    "media_type": "tv",
+    "original_language": "ja",
     "genre_ids": [
       18
     ],
@@ -88,23 +88,6 @@
     "is_local": true
   },
   {
-    "id": "263048",
-    "title": "Sniper Butterfly",
-    "overview": "A captivating romance unfolds between a confident, cat-like woman and a bold, loyal younger man. As they navigate their differences, they find mutual healing and redemption, leading to a passionate, fate-driven love story full of tension and desire.",
-    "release_date": "2025-12-04",
-    "poster_path": "/zTipHjHW9iAstGCL6RsSSfSrUUx.jpg",
-    "backdrop_path": "/cAJDWfx0V82FzDwQl6y3QlGOuQY.jpg",
-    "vote_average": 7,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "217553",
     "title": "The Trauma Code: Heroes on Call",
     "overview": "To create a top-tier trauma center, a war-seasoned doctor arrives — bringing his blunt but skilled ways to transform his team into life-saving mavericks.",
@@ -117,6 +100,23 @@
     "genre_ids": [
       18,
       35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "263048",
+    "title": "Sniper Butterfly",
+    "overview": "A captivating romance unfolds between a confident, cat-like woman and a bold, loyal younger man. As they navigate their differences, they find mutual healing and redemption, leading to a passionate, fate-driven love story full of tension and desire.",
+    "release_date": "2025-12-04",
+    "poster_path": "/zTipHjHW9iAstGCL6RsSSfSrUUx.jpg",
+    "backdrop_path": "/cAJDWfx0V82FzDwQl6y3QlGOuQY.jpg",
+    "vote_average": 7,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -469,7 +469,7 @@
     "release_date": "2011-10-02",
     "poster_path": "/i2EEr2uBvRlAwJ8d8zTG2Y19mIa.jpg",
     "backdrop_path": "/bFKKyCI89Xq98Gul8cGox8K3sZa.jpg",
-    "vote_average": 8.7,
+    "vote_average": 8.667,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -518,13 +518,31 @@
     "is_local": true
   },
   {
+    "id": "232948",
+    "title": "Best Choice Ever",
+    "overview": "Mai Chenghuan, a post-95 girl born into an ordinary family in Shanghai, agrees to marry her boyfriend, Xin Jialiang, under her mother’s urging. However, the economic gap between them creates an imbalance in their relationship, ultimately leading to its end. Mai Chenghuan then gains her grandmother's approval and is entrusted with the heavy responsibility of managing a hotel. Through cooperation, Mai Chenghuan and the professional hotel manager Yao Zhiming become working partners and go hand in hand. Mai Chenghuan transitions from being under her family's control to achieving self-fulfillment, forging her own path.",
+    "release_date": "2024-04-09",
+    "poster_path": "/kHosEyMUhgrAKu3TsuBIepP5vCN.jpg",
+    "backdrop_path": "/fcRgG6OsmAqbjAFLt55Bc41KEoO.jpg",
+    "vote_average": 6.636,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18,
+      10751
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "30984",
     "title": "Bleach",
     "overview": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
     "release_date": "2004-10-05",
     "poster_path": "/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
     "backdrop_path": "/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
-    "vote_average": 8.345,
+    "vote_average": 8.347,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -547,24 +565,6 @@
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "232948",
-    "title": "Best Choice Ever",
-    "overview": "Mai Chenghuan, a post-95 girl born into an ordinary family in Shanghai, agrees to marry her boyfriend, Xin Jialiang, under her mother’s urging. However, the economic gap between them creates an imbalance in their relationship, ultimately leading to its end. Mai Chenghuan then gains her grandmother's approval and is entrusted with the heavy responsibility of managing a hotel. Through cooperation, Mai Chenghuan and the professional hotel manager Yao Zhiming become working partners and go hand in hand. Mai Chenghuan transitions from being under her family's control to achieving self-fulfillment, forging her own path.",
-    "release_date": "2024-04-09",
-    "poster_path": "/kHosEyMUhgrAKu3TsuBIepP5vCN.jpg",
-    "backdrop_path": "/fcRgG6OsmAqbjAFLt55Bc41KEoO.jpg",
-    "vote_average": 6.636,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18,
-      10751
-    ],
     "video_url": "",
     "subtitle_file": null,
     "is_local": true
@@ -639,20 +639,19 @@
     "is_local": true
   },
   {
-    "id": "1311031",
-    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-    "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-    "release_date": "2025-07-18",
-    "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
-    "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "vote_average": 8.8,
-    "media_type": "movie",
+    "id": "85937",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
+    "release_date": "2019-04-06",
+    "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
+    "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
+    "vote_average": 8.6,
+    "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
       16,
-      28,
-      14,
-      18
+      10759,
+      10765
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1019,25 +1018,6 @@
     "is_local": true
   },
   {
-    "id": "1429",
-    "title": "Attack on Titan",
-    "overview": "100 years ago, the last remnants of humanity were forced to retreat behind the towering walls of a fortified city to escape the massive, man-eating Titans that roamed the land outside their fortress. Only the members of the Scouting Legion dared to stray beyond the safety of the walls – but even those brave warriors seldom returned alive. Those within the city clung to the illusion of a peaceful existence until the day that dream was shattered, and their slim chance at survival was reduced to one horrifying choice: kill – or be devoured!",
-    "release_date": "2013-04-07",
-    "poster_path": "/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
-    "backdrop_path": "/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg",
-    "vote_average": 8.691,
-    "media_type": "tv",
-    "original_language": "ja",
-    "genre_ids": [
-      16,
-      10765,
-      10759
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "61833",
     "title": "Expedition Unknown",
     "overview": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
@@ -1050,6 +1030,25 @@
     "genre_ids": [
       99,
       10764,
+      10759
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "1429",
+    "title": "Attack on Titan",
+    "overview": "100 years ago, the last remnants of humanity were forced to retreat behind the towering walls of a fortified city to escape the massive, man-eating Titans that roamed the land outside their fortress. Only the members of the Scouting Legion dared to stray beyond the safety of the walls – but even those brave warriors seldom returned alive. Those within the city clung to the illusion of a peaceful existence until the day that dream was shattered, and their slim chance at survival was reduced to one horrifying choice: kill – or be devoured!",
+    "release_date": "2013-04-07",
+    "poster_path": "/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
+    "backdrop_path": "/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg",
+    "vote_average": 8.691,
+    "media_type": "tv",
+    "original_language": "ja",
+    "genre_ids": [
+      16,
+      10765,
       10759
     ],
     "video_url": "",
@@ -1199,7 +1198,7 @@
     "release_date": "2010-03-18",
     "poster_path": "/8F0r5ng9Fp60OhzQfR5v33fppq.jpg",
     "backdrop_path": "/ppf18IfACeWmkObqyjrhmNiL6G4.jpg",
-    "vote_average": 6.835,
+    "vote_average": 6.836,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -1341,7 +1340,7 @@
     "title": "Beyond the Bar",
     "overview": "A young, rookie lawyer with a strong sense of justice joins a top law firm — navigating the complex legal world under a cold, demanding mentor.",
     "release_date": "2025-08-02",
-    "poster_path": "/9ZR2antTSNi7eeIeM0E0Ual6pFH.jpg",
+    "poster_path": "/nN6mZZxJBPZXBjLxnjgpnoRvswk.jpg",
     "backdrop_path": "/9MEzfTNfnTvCLHXfRu7a5TSJCsx.jpg",
     "vote_average": 8.1,
     "media_type": "tv",
@@ -1677,23 +1676,6 @@
     "is_local": true
   },
   {
-    "id": "276257",
-    "title": "Secret Relationships",
-    "overview": "Trapped in an escalating love square, a salaryman must navigate his tumultuous feelings for a colleague, a former tutor, and an heir.",
-    "release_date": "2025-02-26",
-    "poster_path": "/IQDPoMU2U1gBEtQ7Dpp35Y6IaK.jpg",
-    "backdrop_path": "/moJ8lgBeDMWHgDrPSmOvEH72HnA.jpg",
-    "vote_average": 7.8,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "104925",
     "title": "2gether: The Series",
     "overview": "The fictional boy band goes behind the scenes of the world of pop music.",
@@ -1705,6 +1687,23 @@
     "original_language": "en",
     "genre_ids": [
       35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "276257",
+    "title": "Secret Relationships",
+    "overview": "Trapped in an escalating love square, a salaryman must navigate his tumultuous feelings for a colleague, a former tutor, and an heir.",
+    "release_date": "2025-02-26",
+    "poster_path": "/IQDPoMU2U1gBEtQ7Dpp35Y6IaK.jpg",
+    "backdrop_path": "/moJ8lgBeDMWHgDrPSmOvEH72HnA.jpg",
+    "vote_average": 7.8,
+    "media_type": "tv",
+    "original_language": "ko",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1959,15 +1958,15 @@
     "is_local": true
   },
   {
-    "id": "241506",
+    "id": "96462",
     "title": "It's Okay to Not Be Okay",
-    "overview": "An author with severe antisocial tendencies learns to confront her deep emotional wounds when she meets a stranger who challenges her cold facade.",
-    "release_date": "2025-07-21",
-    "poster_path": "/7rQ7E7u0y8VJgnUeDT6oF1J32Gu.jpg",
-    "backdrop_path": "/dNAp924hXUYxaGxGJRLlB0dvu8e.jpg",
-    "vote_average": 9.7,
+    "overview": "Desperate to escape from his emotional baggage and the heavy responsibility he’s had all his life, a psychiatric ward worker begins to heal with help from the unexpected – a woman who writes fairy tales but doesn’t believe in them.",
+    "release_date": "2020-06-20",
+    "poster_path": "/8XSJfLeImX8NszDUFnK1lbseCi8.jpg",
+    "backdrop_path": "/2PwRiIWNJFcKIQtIdTChq0IeSlx.jpg",
+    "vote_average": 8.5,
     "media_type": "tv",
-    "original_language": "tl",
+    "original_language": "ko",
     "genre_ids": [
       18,
       35
@@ -2212,23 +2211,6 @@
     "is_local": true
   },
   {
-    "id": "262741",
-    "title": "Youthful Glory",
-    "overview": "When General Jiang Xu returns to the capital after eight years to investigate military corruption, he enters a strategic marriage with a strong-willed noblewoman, Ming Tan. As they navigate political intrigue and work to protect their families, an unexpected romance gradually blossoms between them.",
-    "release_date": "2025-05-19",
-    "poster_path": "/qnvUc7dlsvRj807HbmkReWYJ77t.jpg",
-    "backdrop_path": "/tLewxYU1m43DS2Man8GRtHYQExI.jpg",
-    "vote_average": 9,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "67915",
     "title": "Guardian: The Lonely and Great God",
     "overview": "In his quest for a bride to break his immortal curse, a 939-year-old guardian of souls meets a grim reaper and a sprightly student with a tragic past.",
@@ -2242,6 +2224,23 @@
       18,
       10765,
       35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "262741",
+    "title": "Youthful Glory",
+    "overview": "When General Jiang Xu returns to the capital after eight years to investigate military corruption, he enters a strategic marriage with a strong-willed noblewoman, Ming Tan. As they navigate political intrigue and work to protect their families, an unexpected romance gradually blossoms between them.",
+    "release_date": "2025-05-19",
+    "poster_path": "/qnvUc7dlsvRj807HbmkReWYJ77t.jpg",
+    "backdrop_path": "/tLewxYU1m43DS2Man8GRtHYQExI.jpg",
+    "vote_average": 9,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2490,7 +2489,7 @@
     "release_date": "2026-04-24",
     "poster_path": "/2CfTNVaR8kZQkWtWWE3Cntaiq33.jpg",
     "backdrop_path": "/5BzfcAW5ZI2m7QypeJBbYNjBuR0.jpg",
-    "vote_average": 7.939,
+    "vote_average": 7.9,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3667,7 +3666,7 @@
     "release_date": "2017-09-29",
     "poster_path": "/1Zio9w1tAd3r5Gu4d9AzTSx2hnT.jpg",
     "backdrop_path": "/uM6WJodeCyTp7h7NhE4rgd0RbRZ.jpg",
-    "vote_average": 7.575,
+    "vote_average": 7.574,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
@@ -4599,19 +4598,18 @@
     "is_local": true
   },
   {
-    "id": "58929",
-    "title": "Head over Heels",
-    "overview": "A man's budding romance with a beautiful woman is sabotaged by his evil twin, but they get another chance at love when they're reunited years later.",
-    "release_date": "2013-07-01",
-    "poster_path": "/hW372TcfVVEwkEVhrnSAFfRpVkS.jpg",
-    "backdrop_path": "/fBvbUM0zePYp8J4EqPfmQXh1Cv8.jpg",
-    "vote_average": 7.3,
+    "id": "258025",
+    "title": "Head Over Heels",
+    "overview": "A teenage shaman determined to change fate sets out to save a mysterious boy destined to die. As danger looms, their fated encounter sparks a powerful first love that defies darkness and reclaims hope.",
+    "release_date": "2025-06-23",
+    "poster_path": "/kL42DhVhqjO3NxlB0oNg2Z4TAWP.jpg",
+    "backdrop_path": "/jpxN1QHRSG660Ql62EHZvZzeaCA.jpg",
+    "vote_average": 8.7,
     "media_type": "tv",
-    "original_language": "es",
+    "original_language": "ko",
     "genre_ids": [
+      10765,
       18,
-      10749,
-      10766,
       35
     ],
     "video_url": "",
@@ -4801,7 +4799,7 @@
     "release_date": "1999-10-20",
     "poster_path": "/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
     "backdrop_path": "/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
-    "vote_average": 8.8,
+    "vote_average": 8.752,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -4902,6 +4900,26 @@
     "is_local": true
   },
   {
+    "id": "1311031",
+    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
+    "release_date": "2025-07-18",
+    "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+    "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+    "vote_average": 8.8,
+    "media_type": "movie",
+    "original_language": "ja",
+    "genre_ids": [
+      16,
+      28,
+      14,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "1653208",
     "title": "The Great Grand Superhero: Aliens Ka Aagman",
     "overview": "Follows a grandfather and grandson whose relationship transforms through the child's imagination when they encounter aliens.",
@@ -4946,7 +4964,7 @@
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "vote_average": 7.603,
+    "vote_average": 7.596,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -4984,7 +5002,7 @@
     "release_date": "2026-10-30",
     "poster_path": "/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
     "backdrop_path": "/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
-    "vote_average": 5.25,
+    "vote_average": 5.2,
     "media_type": "movie",
     "original_language": "te",
     "genre_ids": [
@@ -5003,7 +5021,7 @@
     "release_date": "2026-12-15",
     "poster_path": "/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 7.826,
+    "vote_average": 7.829,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5022,7 +5040,7 @@
     "release_date": "2026-10-16",
     "poster_path": "/xDmIlymL7XAmWQGlhppFlYhYGD8.jpg",
     "backdrop_path": "/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
-    "vote_average": 8.857,
+    "vote_average": 8.9,
     "media_type": "movie",
     "original_language": "hi",
     "genre_ids": [
@@ -5040,7 +5058,7 @@
     "release_date": "2026-11-24",
     "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
     "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-    "vote_average": 7.312,
+    "vote_average": 7.3,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5071,6 +5089,44 @@
     "is_local": true
   },
   {
+    "id": "241506",
+    "title": "It's Okay to Not Be Okay",
+    "overview": "An author with severe antisocial tendencies learns to confront her deep emotional wounds when she meets a stranger who challenges her cold facade.",
+    "release_date": "2025-07-21",
+    "poster_path": "/7rQ7E7u0y8VJgnUeDT6oF1J32Gu.jpg",
+    "backdrop_path": "/dNAp924hXUYxaGxGJRLlB0dvu8e.jpg",
+    "vote_average": 9.7,
+    "media_type": "tv",
+    "original_language": "tl",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "58929",
+    "title": "Head over Heels",
+    "overview": "A man's budding romance with a beautiful woman is sabotaged by his evil twin, but they get another chance at love when they're reunited years later.",
+    "release_date": "2013-07-01",
+    "poster_path": "/hW372TcfVVEwkEVhrnSAFfRpVkS.jpg",
+    "backdrop_path": "/fBvbUM0zePYp8J4EqPfmQXh1Cv8.jpg",
+    "vote_average": 7.3,
+    "media_type": "tv",
+    "original_language": "es",
+    "genre_ids": [
+      18,
+      10749,
+      10766,
+      35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": 115785,
     "title": "Chi's Sweet Adventure",
     "poster_path": "/4YgPy8H4YFxSYDmxNrFKndU2MAS.jpg",
@@ -5087,25 +5143,6 @@
     "is_local": false,
     "video_url": "",
     "subtitle_file": null
-  },
-  {
-    "id": "85937",
-    "title": "Demon Slayer: Kimetsu no Yaiba",
-    "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
-    "release_date": "2019-04-06",
-    "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
-    "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
-    "vote_average": 8.63,
-    "media_type": "tv",
-    "original_language": "ja",
-    "genre_ids": [
-      16,
-      10759,
-      10765
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
   },
   {
     "id": "311022",
@@ -17921,24 +17958,6 @@
     "subtitle_file": null
   },
   {
-    "id": "96462",
-    "title": "It's Okay to Not Be Okay",
-    "overview": "Desperate to escape from his emotional baggage and the heavy responsibility he’s had all his life, a psychiatric ward worker begins to heal with help from the unexpected – a woman who writes fairy tales but doesn’t believe in them.",
-    "release_date": "2020-06-20",
-    "poster_path": "/8XSJfLeImX8NszDUFnK1lbseCi8.jpg",
-    "backdrop_path": "/4IzdfRrxgbvtnE0ZBNEjlcFcxgc.jpg",
-    "vote_average": 8.5,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18,
-      35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": 1119090,
     "title": "I Am Frankelda",
     "poster_path": "/vzIiLrWRxVvQ3Ym3KtGdPqcWoSk.jpg",
@@ -24488,25 +24507,6 @@
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "258025",
-    "title": "Head Over Heels",
-    "overview": "A teenage shaman determined to change fate sets out to save a mysterious boy destined to die. As danger looms, their fated encounter sparks a powerful first love that defies darkness and reclaims hope.",
-    "release_date": "2025-06-23",
-    "poster_path": "/kL42DhVhqjO3NxlB0oNg2Z4TAWP.jpg",
-    "backdrop_path": "/jpxN1QHRSG660Ql62EHZvZzeaCA.jpg",
-    "vote_average": 8.6,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      10765,
-      18,
-      35
-    ],
     "video_url": "",
     "subtitle_file": null,
     "is_local": true
