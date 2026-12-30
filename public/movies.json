@@ -1,23 +1,5 @@
 [
   {
-    "id": 115785,
-    "title": "Chi's Sweet Adventure",
-    "poster_path": "/4YgPy8H4YFxSYDmxNrFKndU2MAS.jpg",
-    "overview": "Chi is a sweet playful kitten who’s always full of energy. She lives with the loving Yamada family. Her daily routine is to drink milk, take naps, and go walk in the park.",
-    "vote_average": 6.5,
-    "release_date": "2016-10-02",
-    "genre_ids": [
-      16,
-      10762,
-      35
-    ],
-    "original_language": "ja",
-    "media_type": "tv",
-    "is_local": false,
-    "video_url": "",
-    "subtitle_file": null
-  },
-  {
     "id": "241613",
     "title": "The On1y One",
     "overview": "When their parents marry, two high school students become stepbrothers and navigate their relationship, turning from enemies into something more special.",
@@ -93,13 +75,30 @@
     "release_date": "2022-10-03",
     "poster_path": "/agyQFkNKBExKYiIealedXNDIDqn.jpg",
     "backdrop_path": "/43FSu75gWQfCQjyM9YB6zGOCNZ8.jpg",
-    "vote_average": 6.491,
+    "vote_average": 6.5,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
       18,
       9648,
       35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "263048",
+    "title": "Sniper Butterfly",
+    "overview": "A captivating romance unfolds between a confident, cat-like woman and a bold, loyal younger man. As they navigate their differences, they find mutual healing and redemption, leading to a passionate, fate-driven love story full of tension and desire.",
+    "release_date": "2025-12-04",
+    "poster_path": "/zTipHjHW9iAstGCL6RsSSfSrUUx.jpg",
+    "backdrop_path": "/cAJDWfx0V82FzDwQl6y3QlGOuQY.jpg",
+    "vote_average": 7,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -129,31 +128,14 @@
     "overview": "A high schooler who hears people's hidden memories through sound gets tangled in a dark, obsessive romance with a seemingly perfect idol trainee.",
     "release_date": "2026-10-23",
     "poster_path": "/g93FD4IwGc5ZokStoc8cYC8fu55.jpg",
-    "backdrop_path": "/x3mRg4Vg9PAJri91BdkkU2CyVEz.jpg",
-    "vote_average": 7.625,
+    "backdrop_path": "/bGveCIHFN2FZrn4OcXsHZiQrrgr.jpg",
+    "vote_average": 7.6,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
       18,
       9648,
       35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "263048",
-    "title": "Sniper Butterfly",
-    "overview": "A captivating romance unfolds between a confident, cat-like woman and a bold, loyal younger man. As they navigate their differences, they find mutual healing and redemption, leading to a passionate, fate-driven love story full of tension and desire.",
-    "release_date": "2025-12-04",
-    "poster_path": "/zTipHjHW9iAstGCL6RsSSfSrUUx.jpg",
-    "backdrop_path": "/cAJDWfx0V82FzDwQl6y3QlGOuQY.jpg",
-    "vote_average": 7,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -426,6 +408,23 @@
     "is_local": true
   },
   {
+    "id": "290342",
+    "title": "The Love Never Sets",
+    "overview": "After surviving trauma and leaving school, Ice returns to confront his past—only to be cast in an intimate film with the boy he never forgave.",
+    "release_date": "2025-10-14",
+    "poster_path": "/6VhRK8tPqqKmGEJ2l3SUtZJ2RHc.jpg",
+    "backdrop_path": "/mjpcyWcCAJC3O0g5le8LPNO0uu2.jpg",
+    "vote_average": 6.909,
+    "media_type": "tv",
+    "original_language": "th",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "237411",
     "title": "The Sign",
     "overview": "Two men join a high-stakes special ops team to solve supernatural crimes, while a hidden connection from their past lives complicates everything.",
@@ -440,23 +439,6 @@
       18,
       10759,
       10765
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "290342",
-    "title": "The Love Never Sets",
-    "overview": "After surviving trauma and leaving school, Ice returns to confront his past—only to be cast in an intimate film with the boy he never forgave.",
-    "release_date": "2025-10-14",
-    "poster_path": "/6VhRK8tPqqKmGEJ2l3SUtZJ2RHc.jpg",
-    "backdrop_path": "/mjpcyWcCAJC3O0g5le8LPNO0uu2.jpg",
-    "vote_average": 6.909,
-    "media_type": "tv",
-    "original_language": "th",
-    "genre_ids": [
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -657,19 +639,20 @@
     "is_local": true
   },
   {
-    "id": "85937",
-    "title": "Demon Slayer: Kimetsu no Yaiba",
-    "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
-    "release_date": "2019-04-06",
-    "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
-    "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
-    "vote_average": 8.63,
-    "media_type": "tv",
+    "id": "1311031",
+    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
+    "release_date": "2025-07-18",
+    "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+    "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+    "vote_average": 8.8,
+    "media_type": "movie",
     "original_language": "ja",
     "genre_ids": [
       16,
-      10759,
-      10765
+      28,
+      14,
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1694,23 +1677,6 @@
     "is_local": true
   },
   {
-    "id": "104925",
-    "title": "2gether: The Series",
-    "overview": "The fictional boy band goes behind the scenes of the world of pop music.",
-    "release_date": "2000-08-15",
-    "poster_path": "/ag8sOpxOJXKPGKtMnmSGPm76h0g.jpg",
-    "backdrop_path": "",
-    "vote_average": 9,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "276257",
     "title": "Secret Relationships",
     "overview": "Trapped in an escalating love square, a salaryman must navigate his tumultuous feelings for a colleague, a former tutor, and an heir.",
@@ -1722,6 +1688,23 @@
     "original_language": "ko",
     "genre_ids": [
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "104925",
+    "title": "2gether: The Series",
+    "overview": "The fictional boy band goes behind the scenes of the world of pop music.",
+    "release_date": "2000-08-15",
+    "poster_path": "/ag8sOpxOJXKPGKtMnmSGPm76h0g.jpg",
+    "backdrop_path": "",
+    "vote_average": 9,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [
+      35
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1823,7 +1806,7 @@
     "release_date": "2021-08-28",
     "poster_path": "/en6lrlJ1DhyvkeZEqrk3R6EJz1p.jpg",
     "backdrop_path": "/2avhn5tACIdOp9F5EhNytbChJib.jpg",
-    "vote_average": 8.2,
+    "vote_average": 8.204,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -2748,7 +2731,7 @@
     "release_date": "2026-03-13",
     "poster_path": "/87poJu88dlaReAe67HD6TUec1Cr.jpg",
     "backdrop_path": "/16pflahAoYrX0fEYR44qab9OX65.jpg",
-    "vote_average": 8.066,
+    "vote_average": 8.115,
     "media_type": "tv",
     "original_language": "cn",
     "genre_ids": [
@@ -2950,7 +2933,7 @@
     "release_date": "2026-05-15",
     "poster_path": "/jj7AYkz2OLRDL1wfJmjTXyWQ5I4.jpg",
     "backdrop_path": "/y2u7d8evmnTivi3LaVql01Sfea4.jpg",
-    "vote_average": 8.7,
+    "vote_average": 8.677,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3160,23 +3143,6 @@
     "is_local": true
   },
   {
-    "id": "319037",
-    "title": "A Winter Sun Wakes the Wind in Spring Hills' Dream",
-    "overview": "Seeking refuge in the mountains, a famous actor falls for a tea farmer, where love blooms between two vastly different worlds.",
-    "release_date": "2026-06-12",
-    "poster_path": "/scklOeyOFJYQehCm3hrssdYIISd.jpg",
-    "backdrop_path": "/nP7hng2CDtqjEOG7yr1m4ssQlZ0.jpg",
-    "vote_average": 8,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "235355",
     "title": "Resident Playbook",
     "overview": "First-year OBGYN residents at Yulje Medical Center navigate the chaos of their work and personal lives, all in their quest to become exceptional doctors.",
@@ -3186,6 +3152,23 @@
     "vote_average": 8.1,
     "media_type": "tv",
     "original_language": "ko",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "319037",
+    "title": "A Winter Sun Wakes the Wind in Spring Hills' Dream",
+    "overview": "Seeking refuge in the mountains, a famous actor falls for a tea farmer, where love blooms between two vastly different worlds.",
+    "release_date": "2026-06-12",
+    "poster_path": "/scklOeyOFJYQehCm3hrssdYIISd.jpg",
+    "backdrop_path": "/nP7hng2CDtqjEOG7yr1m4ssQlZ0.jpg",
+    "vote_average": 8,
+    "media_type": "tv",
+    "original_language": "zh",
     "genre_ids": [
       18
     ],
@@ -3684,7 +3667,7 @@
     "release_date": "2017-09-29",
     "poster_path": "/1Zio9w1tAd3r5Gu4d9AzTSx2hnT.jpg",
     "backdrop_path": "/uM6WJodeCyTp7h7NhE4rgd0RbRZ.jpg",
-    "vote_average": 7.6,
+    "vote_average": 7.575,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
@@ -3881,7 +3864,7 @@
     "release_date": "2026-10-09",
     "poster_path": "/nDDVzQfv95PGwj9nV2fJvUrkcvU.jpg",
     "backdrop_path": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
-    "vote_average": 8.534,
+    "vote_average": 8.529,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4818,7 +4801,7 @@
     "release_date": "1999-10-20",
     "poster_path": "/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
     "backdrop_path": "/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
-    "vote_average": 8.752,
+    "vote_average": 8.8,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -4837,7 +4820,7 @@
     "release_date": "2025-12-12",
     "poster_path": "/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg",
     "backdrop_path": "/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg",
-    "vote_average": 8.442,
+    "vote_average": 8.417,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4902,38 +4885,17 @@
     "is_local": true
   },
   {
-    "id": "311022",
-    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
-    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
-    "release_date": "2026-01-14",
-    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
-    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
-    "vote_average": 7,
+    "id": "903440",
+    "title": "Hank Williams: Kate Smith TV Shows",
+    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
+    "release_date": "1952-01-01",
+    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
+    "backdrop_path": "",
+    "vote_average": 0,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
-      99
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "1311031",
-    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-    "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-    "release_date": "2025-07-18",
-    "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
-    "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "vote_average": 8.781,
-    "media_type": "movie",
-    "original_language": "ja",
-    "genre_ids": [
-      16,
-      28,
-      14,
-      18,
-      27
+      10402
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5041,7 +5003,7 @@
     "release_date": "2026-12-15",
     "poster_path": "/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 7.9,
+    "vote_average": 7.826,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5078,7 +5040,7 @@
     "release_date": "2026-11-24",
     "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
     "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-    "vote_average": 7.314,
+    "vote_average": 7.312,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5092,17 +5054,71 @@
   {
     "id": "1519780",
     "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-    "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+    "overview": "With the stress of the holidays fast approaching, the Heffley family — to Greg’s dismay — makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it’s cracked up to be. Can their trip be saved, or will their island getaway end in disaster?",
     "release_date": "2026-12-04",
     "poster_path": "/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
     "backdrop_path": "/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
-    "vote_average": 6.652,
+    "vote_average": 6.7,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
       16,
       35,
       10751
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": 115785,
+    "title": "Chi's Sweet Adventure",
+    "poster_path": "/4YgPy8H4YFxSYDmxNrFKndU2MAS.jpg",
+    "overview": "Chi is a sweet playful kitten who’s always full of energy. She lives with the loving Yamada family. Her daily routine is to drink milk, take naps, and go walk in the park.",
+    "vote_average": 6.5,
+    "release_date": "2016-10-02",
+    "genre_ids": [
+      16,
+      10762,
+      35
+    ],
+    "original_language": "ja",
+    "media_type": "tv",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": "85937",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
+    "release_date": "2019-04-06",
+    "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
+    "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
+    "vote_average": 8.63,
+    "media_type": "tv",
+    "original_language": "ja",
+    "genre_ids": [
+      16,
+      10759,
+      10765
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "311022",
+    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
+    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
+    "release_date": "2026-01-14",
+    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
+    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
+    "vote_average": 7,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [
+      99
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5232,23 +5248,6 @@
     "is_local": false,
     "video_url": "",
     "subtitle_file": null
-  },
-  {
-    "id": "903440",
-    "title": "Hank Williams: Kate Smith TV Shows",
-    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
-    "release_date": "1952-01-01",
-    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
-    "backdrop_path": "",
-    "vote_average": 0,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      10402
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
   },
   {
     "id": 1002088,
