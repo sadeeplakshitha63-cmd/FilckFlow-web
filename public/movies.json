@@ -1,5 +1,75 @@
 [
   {
+    "id": 1046090,
+    "title": "The Pig, the Snake and the Pigeon",
+    "poster_path": "/9FhZ9VC999qeOWH2ytbangUMMt4.jpg",
+    "overview": "The arrogant, third most-wanted criminal in Taiwan, decides to get rid of the top two competitors and crowns himself the most-wanted criminal before dying.",
+    "vote_average": 7.331,
+    "release_date": "2023-10-06",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "original_language": "zh",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 1433568,
+    "title": "The Rope Curse 4: Kuntilanak",
+    "poster_path": "/neNMjp52L4KzW0zzmKRsMxbqztL.jpg",
+    "overview": "When a forbidden Indonesian exorcism is broadcast live online, it unleashes a legendary demonic entity across Asia, forcing the grieving son of a Taiwanese victim to trace the curse back to its ancient, blood-soaked roots in rural Indonesia before it consumes everyone in its digital wake.",
+    "vote_average": 4.3,
+    "release_date": "2026-08-27",
+    "genre_ids": [
+      53,
+      9648,
+      27
+    ],
+    "original_language": "zh",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 283647,
+    "title": "Screwballs",
+    "poster_path": "/fDR7bSOSCz6N6ouytg9LHtkEQTM.jpg",
+    "overview": "Five siblings face endless missions in this pure entertainment variety show. With a few screws loose, they embrace chaos in their search for sanity.",
+    "vote_average": 7.7,
+    "release_date": "2025-02-23",
+    "genre_ids": [
+      10764,
+      35
+    ],
+    "original_language": "ko",
+    "media_type": "tv",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": 283645,
+    "title": "K-foodie meets J-foodie",
+    "poster_path": "/99JldizwZEvXelt6p5igcKTm0pK.jpg",
+    "overview": "Korea's top foodie Sung Si-kyung joins Japan's beloved Yutaka Matsushige on a tasty adventure as they explore culinary gems across Korea and Japan.",
+    "vote_average": 6.2,
+    "release_date": "2025-02-27",
+    "genre_ids": [
+      10764,
+      10767
+    ],
+    "original_language": "ko",
+    "media_type": "tv",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
     "id": "241613",
     "title": "The On1y One",
     "overview": "When their parents marry, two high school students become stepbrothers and navigate their relationship, turning from enemies into something more special.",
@@ -409,23 +479,6 @@
     "is_local": true
   },
   {
-    "id": "290342",
-    "title": "The Love Never Sets",
-    "overview": "After surviving trauma and leaving school, Ice returns to confront his past—only to be cast in an intimate film with the boy he never forgave.",
-    "release_date": "2025-10-14",
-    "poster_path": "/6VhRK8tPqqKmGEJ2l3SUtZJ2RHc.jpg",
-    "backdrop_path": "/mjpcyWcCAJC3O0g5le8LPNO0uu2.jpg",
-    "vote_average": 6.909,
-    "media_type": "tv",
-    "original_language": "th",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "237411",
     "title": "The Sign",
     "overview": "Two men join a high-stakes special ops team to solve supernatural crimes, while a hidden connection from their past lives complicates everything.",
@@ -440,6 +493,23 @@
       18,
       10759,
       10765
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "290342",
+    "title": "The Love Never Sets",
+    "overview": "After surviving trauma and leaving school, Ice returns to confront his past—only to be cast in an intimate film with the boy he never forgave.",
+    "release_date": "2025-10-14",
+    "poster_path": "/6VhRK8tPqqKmGEJ2l3SUtZJ2RHc.jpg",
+    "backdrop_path": "/mjpcyWcCAJC3O0g5le8LPNO0uu2.jpg",
+    "vote_average": 6.909,
+    "media_type": "tv",
+    "original_language": "th",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -589,30 +659,13 @@
     "is_local": true
   },
   {
-    "id": "247207",
-    "title": "Ski into Love",
-    "overview": "After a scandal threatens her career, manga artist Wei Zhi escapes to a ski resort, where she meets instructor Shan Chong and begins to heal.",
-    "release_date": "2025-03-11",
-    "poster_path": "/t8OKl6AmOe9DkNe3dIIVPK2HJVP.jpg",
-    "backdrop_path": "/iZLtHdy8supE79NsAXERN5Vju1K.jpg",
-    "vote_average": 7.154,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "78501",
     "title": "Sweet Punishment: I'm the Guard's Personal Pet",
     "overview": "The story is set in a prison in the near future. It revolves around Hina Saotome, imprisoned despite her innocence, and the elegant yet sadistic guard Aki Myoujin. Hina's heart and body are at the mercy of Myoujin's \"heartless yet sweet domination\" from physical examinations to lovers' prison visits.",
     "release_date": "2018-04-02",
     "poster_path": "/rbETzzJLGIB2Bg6NwNekWTKfM6d.jpg",
     "backdrop_path": "/q3m3giqWWspCQyVUd1QLX2eVDff.jpg",
-    "vote_average": 7.1,
+    "vote_average": 7.24,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -632,6 +685,23 @@
     "vote_average": 7.5,
     "media_type": "tv",
     "original_language": "th",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "247207",
+    "title": "Ski into Love",
+    "overview": "After a scandal threatens her career, manga artist Wei Zhi escapes to a ski resort, where she meets instructor Shan Chong and begins to heal.",
+    "release_date": "2025-03-11",
+    "poster_path": "/t8OKl6AmOe9DkNe3dIIVPK2HJVP.jpg",
+    "backdrop_path": "/iZLtHdy8supE79NsAXERN5Vju1K.jpg",
+    "vote_average": 7.154,
+    "media_type": "tv",
+    "original_language": "zh",
     "genre_ids": [
       18
     ],
@@ -1193,6 +1263,24 @@
     "is_local": true
   },
   {
+    "id": "214873",
+    "title": "My School President",
+    "overview": "The president of a high school council plans to cancel an after-school music club. But will his crush on the club’s leader stop him in his tracks?",
+    "release_date": "2022-12-02",
+    "poster_path": "/zK3cdksy41NaIvXWVVxltBM45aX.jpg",
+    "backdrop_path": "/AnjNSXeiyceOpFTc4gFOo2isvqX.jpg",
+    "vote_average": 8.1,
+    "media_type": "tv",
+    "original_language": "th",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "42188",
     "title": "Never Let Me Go",
     "overview": "As children, Kathy, Ruth, and Tommy spend their childhood at an idyllic and secluded English boarding school. As they grow into adults, they must come to terms with the complexity and strength of their love for one another while also preparing for the haunting reality awaiting them.",
@@ -1206,41 +1294,6 @@
       18,
       10749,
       878
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "230250",
-    "title": "Love Me, Love My Voice",
-    "overview": "The story revolves around Gu Sheng, a music-loving senior college student who perseveres in pursuing her dreams while silently maintaining another hidden identity as a low-profile figure in the traditional music circle known as \"Sheng Sheng Man\". She yearns for an opportunity to collaborate with her crush, a renowned figure in the voice-acting community called \"Qiang Qing Ci\". By a stroke of serendipity, she crosses paths with Mo Qingcheng, who is actually \"Qiang Qing Ci\", during an event. With the help of Gu's best friend, their distance gradually closes. Subsequently, Mo Qingcheng uses delectable cuisine and his captivating voice, slowly initiating a plan to win her heart. By the time Gu Sheng realizes it, she has already fallen into the sweet trap set by Mo Qingcheng.",
-    "release_date": "2023-11-30",
-    "poster_path": "/xhL22LrmlKQXUvBH7dTEAghcDbI.jpg",
-    "backdrop_path": "/1bKX5u5J038G9WUUiFyHOiFvR9R.jpg",
-    "vote_average": 7.879,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "214873",
-    "title": "My School President",
-    "overview": "The president of a high school council plans to cancel an after-school music club. But will his crush on the club’s leader stop him in his tracks?",
-    "release_date": "2022-12-02",
-    "poster_path": "/zK3cdksy41NaIvXWVVxltBM45aX.jpg",
-    "backdrop_path": "/AnjNSXeiyceOpFTc4gFOo2isvqX.jpg",
-    "vote_average": 8.1,
-    "media_type": "tv",
-    "original_language": "th",
-    "genre_ids": [
-      35,
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1261,6 +1314,23 @@
       10759,
       35,
       9648
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "230250",
+    "title": "Love Me, Love My Voice",
+    "overview": "The story revolves around Gu Sheng, a music-loving senior college student who perseveres in pursuing her dreams while silently maintaining another hidden identity as a low-profile figure in the traditional music circle known as \"Sheng Sheng Man\". She yearns for an opportunity to collaborate with her crush, a renowned figure in the voice-acting community called \"Qiang Qing Ci\". By a stroke of serendipity, she crosses paths with Mo Qingcheng, who is actually \"Qiang Qing Ci\", during an event. With the help of Gu's best friend, their distance gradually closes. Subsequently, Mo Qingcheng uses delectable cuisine and his captivating voice, slowly initiating a plan to win her heart. By the time Gu Sheng realizes it, she has already fallen into the sweet trap set by Mo Qingcheng.",
+    "release_date": "2023-11-30",
+    "poster_path": "/xhL22LrmlKQXUvBH7dTEAghcDbI.jpg",
+    "backdrop_path": "/1bKX5u5J038G9WUUiFyHOiFvR9R.jpg",
+    "vote_average": 7.879,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1302,23 +1372,6 @@
     "is_local": true
   },
   {
-    "id": "253357",
-    "title": "See Your Love",
-    "overview": "On the run from danger and responsibility, Zi-xiang finds safety—and romance—with Shao-peng, while chaos brews around them.",
-    "release_date": "2024-10-23",
-    "poster_path": "/6MeNDoSU3NNSn3mwsflaRG2Z7cW.jpg",
-    "backdrop_path": "/nqsLn20V85UnFChnCUb5Ehz0UnT.jpg",
-    "vote_average": 8.7,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "127493",
     "title": "You Are My Glory",
     "overview": "A famous celebrity is about to lose her lucrative video game brand deal. Will her former crush help her become a gaming champion – and might this lead them to romance?",
@@ -1330,6 +1383,23 @@
     "original_language": "zh",
     "genre_ids": [
       35,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "253357",
+    "title": "See Your Love",
+    "overview": "On the run from danger and responsibility, Zi-xiang finds safety—and romance—with Shao-peng, while chaos brews around them.",
+    "release_date": "2024-10-23",
+    "poster_path": "/6MeNDoSU3NNSn3mwsflaRG2Z7cW.jpg",
+    "backdrop_path": "/nqsLn20V85UnFChnCUb5Ehz0UnT.jpg",
+    "vote_average": 8.7,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
       18
     ],
     "video_url": "",
@@ -1609,7 +1679,7 @@
     "release_date": "2024-05-29",
     "poster_path": "/bK5kGsWq9vGALbDgPmNiLFNFVI1.jpg",
     "backdrop_path": "/d5XO4xMMYukfDgcuAe4IBQ7MBmY.jpg",
-    "vote_average": 8.492,
+    "vote_average": 8.5,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -1692,16 +1762,17 @@
     "is_local": true
   },
   {
-    "id": "104925",
+    "id": "99631",
     "title": "2gether: The Series",
-    "overview": "The fictional boy band goes behind the scenes of the world of pop music.",
-    "release_date": "2000-08-15",
-    "poster_path": "/ag8sOpxOJXKPGKtMnmSGPm76h0g.jpg",
-    "backdrop_path": "",
-    "vote_average": 9,
+    "overview": "To evade an admirer, a college student plays up a relationship with a pretend boyfriend until the act turns to reality.",
+    "release_date": "2020-02-21",
+    "poster_path": "/akc09R4tIDHclb8vvLqX6wNWLXt.jpg",
+    "backdrop_path": "/3HtMvQbI9VFjiuAkTeXkyGXY1o1.jpg",
+    "vote_average": 7.9,
     "media_type": "tv",
-    "original_language": "en",
+    "original_language": "th",
     "genre_ids": [
+      18,
       35
     ],
     "video_url": "",
@@ -2196,7 +2267,7 @@
     "release_date": "2022-04-28",
     "poster_path": "/ehRRWs1EfeYiX4ysLLapWeKG4Pq.jpg",
     "backdrop_path": "/9fOsc3Hmvy6G5Hw8tTOGRFGWp73.jpg",
-    "vote_average": 8.6,
+    "vote_average": 8.609,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -2270,7 +2341,7 @@
     "release_date": "2020-11-28",
     "poster_path": "/tKU34QiJUfVipcuhAs5S3TdCpAF.jpg",
     "backdrop_path": "/jNyK0FF7t7oaU4wMpRkEnEIOVlW.jpg",
-    "vote_average": 8.3,
+    "vote_average": 8.329,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -2336,24 +2407,6 @@
     "is_local": true
   },
   {
-    "id": "124003",
-    "title": "Perfect World",
-    "overview": "Born into a unique world where villages fight to gain power and control, the main character, Shi Hao, is a genius blessed by the heavens born under the poorest of conditions. His clan, however, has a mysterious past. To rise up and become the genius he is meant to be, the clan goes through every effort to aid his cultivation as they battle through fanatical monsters and engage in power struggles with other clans. His journey will bring him through unknown lands until he is able to become a person that can truly shake the world.",
-    "release_date": "2021-04-23",
-    "poster_path": "/qy60bm9admmgpkmcPeW4BvRjjVm.jpg",
-    "backdrop_path": "/4p7aGtF4eZLtCFVLdTKAqLb9UMf.jpg",
-    "vote_average": 8,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      16,
-      10759
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "247453",
     "title": "Everyone Loves Me",
     "overview": "On the day Yue Qianling resigned, she coincidentally crossed paths with her secret crush, Gu Xun, who had just joined as the head of the 9th Business Unit. She didn't hesitate to return to the company to boldly pursue Gu Xun, but he remained indifferent. He even harshly rejected her confession in front of the entire school. Little did she know, Gu Xun had long fallen for his fearless online friend \"Sticky Dough Twist\". Who would have expected that his online friend turned out to be Yue Qianling herself? Upon discovering the truth, Gu Xun had no choice but to embark on a humorous and heartwarming \"reverse pursuit\" journey.",
@@ -2385,6 +2438,24 @@
       35,
       10765,
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "124003",
+    "title": "Perfect World",
+    "overview": "Born into a unique world where villages fight to gain power and control, the main character, Shi Hao, is a genius blessed by the heavens born under the poorest of conditions. His clan, however, has a mysterious past. To rise up and become the genius he is meant to be, the clan goes through every effort to aid his cultivation as they battle through fanatical monsters and engage in power struggles with other clans. His journey will bring him through unknown lands until he is able to become a person that can truly shake the world.",
+    "release_date": "2021-04-23",
+    "poster_path": "/qy60bm9admmgpkmcPeW4BvRjjVm.jpg",
+    "backdrop_path": "/4p7aGtF4eZLtCFVLdTKAqLb9UMf.jpg",
+    "vote_average": 8,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      16,
+      10759
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -2803,7 +2874,7 @@
     "release_date": "2023-06-24",
     "poster_path": "/pzemNbETZKXRzjvBwc1hydqbEeK.jpg",
     "backdrop_path": "/w2DBa4lRn97uvZkshoCX8XVvieZ.jpg",
-    "vote_average": 7.9,
+    "vote_average": 7.912,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -3338,18 +3409,17 @@
     "is_local": true
   },
   {
-    "id": "218755",
+    "id": "87969",
     "title": "The World Between Us",
-    "overview": "The World Between Us is a romance drama series that proves that true love bridges gaps, regardless of how deep or how wide.\n\nThe series follows the story of Luisito \"Louie\" Asuncion (Alden Richards) and Emilia \"Lia\" Libradilla (Jasmine Curtis Smith). Louie and Lia grew up together at the home of the Libdradillas, they will both feel that they are destined for each other but there are people who are keen on keeping them apart.\n\nJoining Louie and Lia in proving the power of true love is Kapuso versatile actor Tom Rodriguez in an off-beat role, portraying the character of Lia's older brother, Bryan.\n\nUnder the direction of critically acclaimed director, Dominic Zapata, let The World Between Us shows that no matter how deep our divide is, true love can bridge it all.",
-    "release_date": "2021-07-05",
-    "poster_path": "/t4h4o4PjpfGPLxExfZRoWRsIHyS.jpg",
-    "backdrop_path": "/rSMIte1yr1oyxcMEAWsAc6vg24W.jpg",
-    "vote_average": 0,
+    "overview": "A ten-part hour-long series that follows the aftermath of a mass-shooting where all parties involved - the killer, the victims, the victims’ families, the media and the defense teams, whose fates are all intertwined.",
+    "release_date": "2019-03-24",
+    "poster_path": "/79SrWiXdxuEmhpXY2MD2e6HPLKs.jpg",
+    "backdrop_path": "/xqj7weNzGm9DteG09bqpKsbpzwY.jpg",
+    "vote_average": 8.6,
     "media_type": "tv",
-    "original_language": "tl",
+    "original_language": "zh",
     "genre_ids": [
-      18,
-      80
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -3454,7 +3524,7 @@
     "release_date": "2025-11-05",
     "poster_path": "/nOj4nsomFyAVJgpp68L0xq3cREc.jpg",
     "backdrop_path": "/ngP3rIU1KY7ek0r6hSJFnVsrh9g.jpg",
-    "vote_average": 8.4,
+    "vote_average": 8.441,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3794,7 +3864,7 @@
     "release_date": "2026-01-16",
     "poster_path": "/iaFykXvbKC24mbXWdhOZZk9rnO0.jpg",
     "backdrop_path": "/svnZYhAboLrwHEtkKRm2mIdjocB.jpg",
-    "vote_average": 8.444,
+    "vote_average": 8.4,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4158,7 +4228,7 @@
     "release_date": "2025-10-08",
     "poster_path": "/1eOek63acPohNgvXog4uYnJT6fh.jpg",
     "backdrop_path": "/lAJCsUD3f6KhwdtbnevSAI1E9EU.jpg",
-    "vote_average": 8.9,
+    "vote_average": 8.948,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4907,7 +4977,7 @@
     "release_date": "2025-07-18",
     "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "vote_average": 8.781,
+    "vote_average": 8.78,
     "media_type": "movie",
     "original_language": "ja",
     "genre_ids": [
@@ -4946,7 +5016,7 @@
     "release_date": "2026-08-06",
     "poster_path": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
     "backdrop_path": "/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
-    "vote_average": 6.199,
+    "vote_average": 6.203,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -4965,7 +5035,7 @@
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "vote_average": 7.6,
+    "vote_average": 7.595,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5022,7 +5092,7 @@
     "release_date": "2026-12-15",
     "poster_path": "/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 7.963,
+    "vote_average": 8,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5059,7 +5129,7 @@
     "release_date": "2026-11-24",
     "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
     "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-    "vote_average": 7.246,
+    "vote_average": 7.25,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5084,6 +5154,41 @@
       16,
       35,
       10751
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "104925",
+    "title": "2gether: The Series",
+    "overview": "The fictional boy band goes behind the scenes of the world of pop music.",
+    "release_date": "2000-08-15",
+    "poster_path": "/ag8sOpxOJXKPGKtMnmSGPm76h0g.jpg",
+    "backdrop_path": "",
+    "vote_average": 9,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [
+      35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "218755",
+    "title": "The World Between Us",
+    "overview": "The World Between Us is a romance drama series that proves that true love bridges gaps, regardless of how deep or how wide.\n\nThe series follows the story of Luisito \"Louie\" Asuncion (Alden Richards) and Emilia \"Lia\" Libradilla (Jasmine Curtis Smith). Louie and Lia grew up together at the home of the Libdradillas, they will both feel that they are destined for each other but there are people who are keen on keeping them apart.\n\nJoining Louie and Lia in proving the power of true love is Kapuso versatile actor Tom Rodriguez in an off-beat role, portraying the character of Lia's older brother, Bryan.\n\nUnder the direction of critically acclaimed director, Dominic Zapata, let The World Between Us shows that no matter how deep our divide is, true love can bridge it all.",
+    "release_date": "2021-07-05",
+    "poster_path": "/t4h4o4PjpfGPLxExfZRoWRsIHyS.jpg",
+    "backdrop_path": "/rSMIte1yr1oyxcMEAWsAc6vg24W.jpg",
+    "vote_average": 0,
+    "media_type": "tv",
+    "original_language": "tl",
+    "genre_ids": [
+      18,
+      80
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5155,24 +5260,6 @@
       10749,
       35,
       18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "99631",
-    "title": "2gether: The Series",
-    "overview": "To evade an admirer, a college student plays up a relationship with a pretend boyfriend until the act turns to reality.",
-    "release_date": "2020-02-21",
-    "poster_path": "/akc09R4tIDHclb8vvLqX6wNWLXt.jpg",
-    "backdrop_path": "/3HtMvQbI9VFjiuAkTeXkyGXY1o1.jpg",
-    "vote_average": 7.9,
-    "media_type": "tv",
-    "original_language": "th",
-    "genre_ids": [
-      18,
-      35
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -21287,23 +21374,6 @@
     "is_local": false,
     "video_url": "",
     "subtitle_file": null
-  },
-  {
-    "id": "87969",
-    "title": "The World Between Us",
-    "overview": "A ten-part hour-long series that follows the aftermath of a mass-shooting where all parties involved - the killer, the victims, the victims’ families, the media and the defense teams, whose fates are all intertwined.",
-    "release_date": "2019-03-24",
-    "poster_path": "/79SrWiXdxuEmhpXY2MD2e6HPLKs.jpg",
-    "backdrop_path": "/xqj7weNzGm9DteG09bqpKsbpzwY.jpg",
-    "vote_average": 8.8,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
   },
   {
     "id": 244623,
