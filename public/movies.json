@@ -1,5 +1,22 @@
 [
   {
+    "id": 1607127,
+    "title": "One Last Shot",
+    "poster_path": "/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg",
+    "overview": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
+    "vote_average": 7.208,
+    "release_date": "2026-09-22",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "original_language": "en",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
     "id": "241613",
     "title": "The On1y One",
     "overview": "When their parents marry, two high school students become stepbrothers and navigate their relationship, turning from enemies into something more special.",
@@ -123,6 +140,24 @@
     "is_local": true
   },
   {
+    "id": "275593",
+    "title": "Ms. Incognito",
+    "overview": "A bodyguard hides in a village as a kindergarten teacher to avoid her boss' enemies – but faces a new challenge in a skeptical strawberry farmer!",
+    "release_date": "2025-09-29",
+    "poster_path": "/doszeGOrPOZsbPZy324EKbQw4xC.jpg",
+    "backdrop_path": "/aAjm3w7Gnjw7HDe5UQ0BbTec7S2.jpg",
+    "vote_average": 7.885,
+    "media_type": "tv",
+    "original_language": "ko",
+    "genre_ids": [
+      80,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "322051",
     "title": "The Sound of Sugar Cubes",
     "overview": "A high schooler who hears people's hidden memories through sound gets tangled in a dark, obsessive romance with a seemingly perfect idol trainee.",
@@ -136,24 +171,6 @@
       18,
       9648,
       35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "275593",
-    "title": "Ms. Incognito",
-    "overview": "A bodyguard hides in a village as a kindergarten teacher to avoid her boss' enemies – but faces a new challenge in a skeptical strawberry farmer!",
-    "release_date": "2025-09-29",
-    "poster_path": "/doszeGOrPOZsbPZy324EKbQw4xC.jpg",
-    "backdrop_path": "/aAjm3w7Gnjw7HDe5UQ0BbTec7S2.jpg",
-    "vote_average": 7.885,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      80,
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -542,7 +559,7 @@
     "release_date": "2004-10-05",
     "poster_path": "/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
     "backdrop_path": "/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
-    "vote_average": 8.3,
+    "vote_average": 8.348,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -588,23 +605,6 @@
     "is_local": true
   },
   {
-    "id": "78501",
-    "title": "Sweet Punishment: I'm the Guard's Personal Pet",
-    "overview": "The story is set in a prison in the near future. It revolves around Hina Saotome, imprisoned despite her innocence, and the elegant yet sadistic guard Aki Myoujin. Hina's heart and body are at the mercy of Myoujin's \"heartless yet sweet domination\" from physical examinations to lovers' prison visits.",
-    "release_date": "2018-04-02",
-    "poster_path": "/rbETzzJLGIB2Bg6NwNekWTKfM6d.jpg",
-    "backdrop_path": "/q3m3giqWWspCQyVUd1QLX2eVDff.jpg",
-    "vote_average": 7.24,
-    "media_type": "tv",
-    "original_language": "ja",
-    "genre_ids": [
-      16
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "278157",
     "title": "My Romance Scammer",
     "overview": "After marrying a con artist for love, a billionaire heir must navigate a messy prenuptial trap while his cousin falls for another scammer.",
@@ -633,6 +633,42 @@
     "original_language": "zh",
     "genre_ids": [
       18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "78501",
+    "title": "Sweet Punishment: I'm the Guard's Personal Pet",
+    "overview": "The story is set in a prison in the near future. It revolves around Hina Saotome, imprisoned despite her innocence, and the elegant yet sadistic guard Aki Myoujin. Hina's heart and body are at the mercy of Myoujin's \"heartless yet sweet domination\" from physical examinations to lovers' prison visits.",
+    "release_date": "2018-04-02",
+    "poster_path": "/rbETzzJLGIB2Bg6NwNekWTKfM6d.jpg",
+    "backdrop_path": "/5Akyn19AM9flDDUN7pMUdzA9dWD.jpg",
+    "vote_average": 7.3,
+    "media_type": "tv",
+    "original_language": "ja",
+    "genre_ids": [
+      16
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "85937",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
+    "release_date": "2019-04-06",
+    "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
+    "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
+    "vote_average": 8.629,
+    "media_type": "tv",
+    "original_language": "ja",
+    "genre_ids": [
+      16,
+      10759,
+      10765
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -671,25 +707,6 @@
       18,
       10765,
       35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "85937",
-    "title": "Demon Slayer: Kimetsu no Yaiba",
-    "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
-    "release_date": "2019-04-06",
-    "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
-    "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
-    "vote_average": 8.629,
-    "media_type": "tv",
-    "original_language": "ja",
-    "genre_ids": [
-      16,
-      10759,
-      10765
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1229,6 +1246,23 @@
     "is_local": true
   },
   {
+    "id": "230250",
+    "title": "Love Me, Love My Voice",
+    "overview": "The story revolves around Gu Sheng, a music-loving senior college student who perseveres in pursuing her dreams while silently maintaining another hidden identity as a low-profile figure in the traditional music circle known as \"Sheng Sheng Man\". She yearns for an opportunity to collaborate with her crush, a renowned figure in the voice-acting community called \"Qiang Qing Ci\". By a stroke of serendipity, she crosses paths with Mo Qingcheng, who is actually \"Qiang Qing Ci\", during an event. With the help of Gu's best friend, their distance gradually closes. Subsequently, Mo Qingcheng uses delectable cuisine and his captivating voice, slowly initiating a plan to win her heart. By the time Gu Sheng realizes it, she has already fallen into the sweet trap set by Mo Qingcheng.",
+    "release_date": "2023-11-30",
+    "poster_path": "/xhL22LrmlKQXUvBH7dTEAghcDbI.jpg",
+    "backdrop_path": "/1bKX5u5J038G9WUUiFyHOiFvR9R.jpg",
+    "vote_average": 7.879,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "233912",
     "title": "Guardians of the Dafeng",
     "overview": "Xu Qi’an, a recent police academy graduate, awakens in a strange world filled with Confucians, Taoists, Buddhists, demons, and warlocks. Facing imminent exile to a remote frontier town, he seizes the chance to change his fate by joining a powerful organization of guardians.",
@@ -1243,23 +1277,6 @@
       10759,
       35,
       9648
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "230250",
-    "title": "Love Me, Love My Voice",
-    "overview": "The story revolves around Gu Sheng, a music-loving senior college student who perseveres in pursuing her dreams while silently maintaining another hidden identity as a low-profile figure in the traditional music circle known as \"Sheng Sheng Man\". She yearns for an opportunity to collaborate with her crush, a renowned figure in the voice-acting community called \"Qiang Qing Ci\". By a stroke of serendipity, she crosses paths with Mo Qingcheng, who is actually \"Qiang Qing Ci\", during an event. With the help of Gu's best friend, their distance gradually closes. Subsequently, Mo Qingcheng uses delectable cuisine and his captivating voice, slowly initiating a plan to win her heart. By the time Gu Sheng realizes it, she has already fallen into the sweet trap set by Mo Qingcheng.",
-    "release_date": "2023-11-30",
-    "poster_path": "/xhL22LrmlKQXUvBH7dTEAghcDbI.jpg",
-    "backdrop_path": "/1bKX5u5J038G9WUUiFyHOiFvR9R.jpg",
-    "vote_average": 7.879,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1301,6 +1318,23 @@
     "is_local": true
   },
   {
+    "id": "253357",
+    "title": "See Your Love",
+    "overview": "On the run from danger and responsibility, Zi-xiang finds safety—and romance—with Shao-peng, while chaos brews around them.",
+    "release_date": "2024-10-23",
+    "poster_path": "/6MeNDoSU3NNSn3mwsflaRG2Z7cW.jpg",
+    "backdrop_path": "/nqsLn20V85UnFChnCUb5Ehz0UnT.jpg",
+    "vote_average": 8.7,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "127493",
     "title": "You Are My Glory",
     "overview": "A famous celebrity is about to lose her lucrative video game brand deal. Will her former crush help her become a gaming champion – and might this lead them to romance?",
@@ -1312,23 +1346,6 @@
     "original_language": "zh",
     "genre_ids": [
       35,
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "253357",
-    "title": "See Your Love",
-    "overview": "On the run from danger and responsibility, Zi-xiang finds safety—and romance—with Shao-peng, while chaos brews around them.",
-    "release_date": "2024-10-23",
-    "poster_path": "/6MeNDoSU3NNSn3mwsflaRG2Z7cW.jpg",
-    "backdrop_path": "/nqsLn20V85UnFChnCUb5Ehz0UnT.jpg",
-    "vote_average": 8.7,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
       18
     ],
     "video_url": "",
@@ -1547,6 +1564,25 @@
     "is_local": true
   },
   {
+    "id": "1234811",
+    "title": "Our Little Secret",
+    "overview": "After discovering their significant others are siblings, two resentful exes must spend Christmas under one roof — while hiding their romantic history.",
+    "release_date": "2024-11-27",
+    "poster_path": "/gkydRYX3VTqMIjJGDT7kXJ6SrfZ.jpg",
+    "backdrop_path": "/aJkOBOdbzUc788VDGJp3nEAlC3I.jpg",
+    "vote_average": 6.2,
+    "media_type": "movie",
+    "original_language": "en",
+    "genre_ids": [
+      10749,
+      35,
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "281010",
     "title": "Phantom Lawyer",
     "overview": "A timid lawyer who suddenly gains the ability to see ghosts teams up with a cold, elite attorney, and together they take on supernatural clients whose unfinished business reveals buried truths.",
@@ -1561,23 +1597,6 @@
       10765,
       9648,
       35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "130822",
-    "title": "Our Secret",
-    "overview": "Zhou Siyue, a rebellious genius, and Ding Xian, a strong-willed and charming “Cinderella,” start off as unlikely seatmates. But through daily interactions, they slowly come to understand and support each other, forming a bond that stands the test of time.",
-    "release_date": "2021-08-10",
-    "poster_path": "/3JF71OaoUMDmd84HTdLpUFGL67h.jpg",
-    "backdrop_path": "/vE8OPTULzuyvgrM0yoFbn2VYisq.jpg",
-    "vote_average": 7.722,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -1662,7 +1681,7 @@
     "release_date": "2024-12-20",
     "poster_path": "/73FWssGQ7eKrWIrPMJ0MBoQ0T45.jpg",
     "backdrop_path": "/hEI6PtKQFR5ihOE9bwZfDqESW2.jpg",
-    "vote_average": 8.278,
+    "vote_average": 8.25,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -1945,7 +1964,7 @@
     "release_date": "2025-10-27",
     "poster_path": "/wNb7PxdshRHLkJiDgfOuDB0IamA.jpg",
     "backdrop_path": "/eJKWvkgJE6Rdtr9qibK2Dmw9PPQ.jpg",
-    "vote_average": 8.459,
+    "vote_average": 8.5,
     "media_type": "tv",
     "original_language": "th",
     "genre_ids": [
@@ -3319,23 +3338,6 @@
     "is_local": true
   },
   {
-    "id": "87969",
-    "title": "The World Between Us",
-    "overview": "A ten-part hour-long series that follows the aftermath of a mass-shooting where all parties involved - the killer, the victims, the victims’ families, the media and the defense teams, whose fates are all intertwined.",
-    "release_date": "2019-03-24",
-    "poster_path": "/79SrWiXdxuEmhpXY2MD2e6HPLKs.jpg",
-    "backdrop_path": "/xqj7weNzGm9DteG09bqpKsbpzwY.jpg",
-    "vote_average": 8.6,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "240975",
     "title": "Knock Out",
     "overview": "After losing everything, Keen finds refuge in a Muay Thai gym and forms a bond with Than, a silent fighter carrying deep scars.",
@@ -3348,6 +3350,23 @@
     "genre_ids": [
       18,
       10759
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "87969",
+    "title": "The World Between Us",
+    "overview": "A ten-part hour-long series that follows the aftermath of a mass-shooting where all parties involved - the killer, the victims, the victims’ families, the media and the defense teams, whose fates are all intertwined.",
+    "release_date": "2019-03-24",
+    "poster_path": "/79SrWiXdxuEmhpXY2MD2e6HPLKs.jpg",
+    "backdrop_path": "/xqj7weNzGm9DteG09bqpKsbpzwY.jpg",
+    "vote_average": 8.6,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -3378,7 +3397,7 @@
     "release_date": "2023-12-04",
     "poster_path": "/ah8TT3algh20oiQUWUgxbqX35bn.jpg",
     "backdrop_path": "/w5ICY18bp2i8vvXeHYL2jkuSvoD.jpg",
-    "vote_average": 7.817,
+    "vote_average": 7.76,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3452,7 +3471,7 @@
     "release_date": "2025-11-05",
     "poster_path": "/nOj4nsomFyAVJgpp68L0xq3cREc.jpg",
     "backdrop_path": "/ngP3rIU1KY7ek0r6hSJFnVsrh9g.jpg",
-    "vote_average": 8.441,
+    "vote_average": 8.451,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3558,7 +3577,7 @@
     "release_date": "2026-06-09",
     "poster_path": "/ygvVoUa6S88aT3vPMi1WVUt2meo.jpg",
     "backdrop_path": "/gxkcHgZJfyGZOtVPdfGOtFnmwHT.jpg",
-    "vote_average": 7.6,
+    "vote_average": 7.706,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -3757,7 +3776,7 @@
     "release_date": "2026-05-08",
     "poster_path": "/udcrxC8tceOSAZ41jKtLCc47j6F.jpg",
     "backdrop_path": "/b5lBe5DfYd8Io7rCmo6ykLATgDz.jpg",
-    "vote_average": 7.536,
+    "vote_average": 7.5,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -3822,23 +3841,6 @@
     "is_local": true
   },
   {
-    "id": "270431",
-    "title": "When I Meet the Moon",
-    "overview": "Shy and socially anxious Yun Li enrolls in graduate school to prove her independence and unexpectedly reunites with her high school crush, the brilliant Fu Shize. Determined to win his heart, she steps out of her comfort zone and pursues him. Their love flourishes, but past traumas and personal differences drive them apart. When Yun Li moves abroad, Fu Shize is forced to confront his deeply suppressed trauma. Fu Shize, now a renowned researcher, is determined to win Yun Li back when she returns. Through growth and perseverance, they find their way back to each other.",
-    "release_date": "2026-11-05",
-    "poster_path": "/fhbttPIgdiS6lXlPA1LSeiwSGvI.jpg",
-    "backdrop_path": "/Agg3jHAbPAnKdTEfBcESa6hefdW.jpg",
-    "vote_average": 7.6,
-    "media_type": "tv",
-    "original_language": "zh",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "134331",
     "title": "Lighter and Princess",
     "overview": "Li Xun, a top scorer and talented programmer, is uninterested in typical college life, causing friction with his classmates. Zhu Yun, a friendly and obedient young woman, is conflicted by Li Xun's disruptive nature, yet feels drawn to him. As they start to grow closer, a life-altering incident threatens to tear them apart.",
@@ -3856,13 +3858,30 @@
     "is_local": true
   },
   {
+    "id": "270431",
+    "title": "When I Meet the Moon",
+    "overview": "Shy and socially anxious Yun Li enrolls in graduate school to prove her independence and unexpectedly reunites with her high school crush, the brilliant Fu Shize. Determined to win his heart, she steps out of her comfort zone and pursues him. Their love flourishes, but past traumas and personal differences drive them apart. When Yun Li moves abroad, Fu Shize is forced to confront his deeply suppressed trauma. Fu Shize, now a renowned researcher, is determined to win Yun Li back when she returns. Through growth and perseverance, they find their way back to each other.",
+    "release_date": "2026-11-05",
+    "poster_path": "/fhbttPIgdiS6lXlPA1LSeiwSGvI.jpg",
+    "backdrop_path": "/Agg3jHAbPAnKdTEfBcESa6hefdW.jpg",
+    "vote_average": 7.769,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "293610",
     "title": "Doctor X: Mafia in White",
     "overview": "In a hospital dominated by ego and corruption, an enigmatic but brilliant surgeon arrives — taking on seemingly impossible cases amid fierce opposition.",
     "release_date": "2026-10-09",
     "poster_path": "/nDDVzQfv95PGwj9nV2fJvUrkcvU.jpg",
     "backdrop_path": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
-    "vote_average": 8.529,
+    "vote_average": 8.534,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -3916,7 +3935,7 @@
     "release_date": "2026-07-09",
     "poster_path": "/x7ENbberEtM1sOrTJbfK8RubvB.jpg",
     "backdrop_path": "/q7aDczLPQxb8rDAz5FzPwmFzDFo.jpg",
-    "vote_average": 8.6,
+    "vote_average": 8.706,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4514,7 +4533,7 @@
     "release_date": "2026-08-26",
     "poster_path": "/lGFngmJWMO4HTPcI0sUGKBAFqMe.jpg",
     "backdrop_path": "/oUFUvEMCBP80e4eYsfVfxC8n7ih.jpg",
-    "vote_average": 8.2,
+    "vote_average": 8.231,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4549,7 +4568,7 @@
     "release_date": "2023-06-13",
     "poster_path": "/mjCChwZcEZ9902tUAG1hWZlfOHm.jpg",
     "backdrop_path": "/3nWfjIBUyYUCABI7Fsl1AhNhDAr.jpg",
-    "vote_average": 8.802,
+    "vote_average": 8.8,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4658,7 +4677,7 @@
     "release_date": "2025-12-22",
     "poster_path": "/cFBlFzOwh4C8wpuR4sYBIitvNiw.jpg",
     "backdrop_path": "/kiEtIq7Up7vpbAYvPTJPKHiJE1t.jpg",
-    "vote_average": 7.7,
+    "vote_average": 7.709,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4708,7 +4727,7 @@
     "release_date": "2021-06-23",
     "poster_path": "/tUZIA55rA44TazA11urdbHRtYJK.jpg",
     "backdrop_path": "/l3QyCntq6m4E7WTCLsq4DC7NLW1.jpg",
-    "vote_average": 7.912,
+    "vote_average": 7.9,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4779,7 +4798,7 @@
     "release_date": "2026-03-06",
     "poster_path": "/g2CSCJuWm7IcpuRjxySQvZcJYnp.jpg",
     "backdrop_path": "/yiUZ8Ck86FF3obLztVvSQqeBi0Y.jpg",
-    "vote_average": 8.1,
+    "vote_average": 8.133,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4798,7 +4817,7 @@
     "release_date": "1999-10-20",
     "poster_path": "/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
     "backdrop_path": "/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
-    "vote_average": 8.752,
+    "vote_average": 8.8,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -4835,7 +4854,7 @@
     "release_date": "2025-02-18",
     "poster_path": "/ywkwBd65CMvC33DDVFOQqr4mrVQ.jpg",
     "backdrop_path": "/lO2CqipALTHkRblLIRDKgtMgwxX.jpg",
-    "vote_average": 8.035,
+    "vote_average": 8,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -4882,17 +4901,17 @@
     "is_local": true
   },
   {
-    "id": "903440",
-    "title": "Hank Williams: Kate Smith TV Shows",
-    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
-    "release_date": "1952-01-01",
-    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
-    "backdrop_path": "",
-    "vote_average": 0,
+    "id": "311022",
+    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
+    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
+    "release_date": "2026-01-14",
+    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
+    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
+    "vote_average": 7,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
-      10402
+      99
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -4944,7 +4963,7 @@
     "release_date": "2026-08-06",
     "poster_path": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
     "backdrop_path": "/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
-    "vote_average": 6.203,
+    "vote_average": 6.208,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -4963,7 +4982,7 @@
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "vote_average": 7.594,
+    "vote_average": 7.592,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5020,7 +5039,7 @@
     "release_date": "2026-12-15",
     "poster_path": "/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 8.012,
+    "vote_average": 8.079,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5082,6 +5101,40 @@
       16,
       35,
       10751
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "130822",
+    "title": "Our Secret",
+    "overview": "Zhou Siyue, a rebellious genius, and Ding Xian, a strong-willed and charming “Cinderella,” start off as unlikely seatmates. But through daily interactions, they slowly come to understand and support each other, forming a bond that stands the test of time.",
+    "release_date": "2021-08-10",
+    "poster_path": "/3JF71OaoUMDmd84HTdLpUFGL67h.jpg",
+    "backdrop_path": "/vE8OPTULzuyvgrM0yoFbn2VYisq.jpg",
+    "vote_average": 7.722,
+    "media_type": "tv",
+    "original_language": "zh",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "903440",
+    "title": "Hank Williams: Kate Smith TV Shows",
+    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
+    "release_date": "1952-01-01",
+    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
+    "backdrop_path": "",
+    "vote_average": 0,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [
+      10402
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5212,23 +5265,6 @@
     "is_local": true
   },
   {
-    "id": "311022",
-    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
-    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
-    "release_date": "2026-01-14",
-    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
-    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
-    "vote_average": 7,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      99
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": 969681,
     "title": "Spider-Man: Brand New Day",
     "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -5245,25 +5281,6 @@
     "is_local": false,
     "video_url": "",
     "subtitle_file": null
-  },
-  {
-    "id": "1234811",
-    "title": "Our Little Secret",
-    "overview": "After discovering their significant others are siblings, two resentful exes must spend Christmas under one roof — while hiding their romantic history.",
-    "release_date": "2024-11-27",
-    "poster_path": "/gkydRYX3VTqMIjJGDT7kXJ6SrfZ.jpg",
-    "backdrop_path": "/aJkOBOdbzUc788VDGJp3nEAlC3I.jpg",
-    "vote_average": 6.192,
-    "media_type": "movie",
-    "original_language": "en",
-    "genre_ids": [
-      10749,
-      35,
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
   },
   {
     "id": "279580",
