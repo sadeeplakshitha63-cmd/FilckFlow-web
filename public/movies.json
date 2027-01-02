@@ -1,16 +1,17 @@
 [
   {
-    "id": 1202167,
-    "title": "Nakhrewaalii",
-    "poster_path": "/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
-    "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
-    "vote_average": 4,
-    "release_date": "2026-10-30",
+    "id": 249037,
+    "title": "The Twin",
+    "poster_path": "/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+    "overview": "After a tragic accident, a desperate man turns to his estranged twin brother and sister-in-law for help, only to set off a devastating chain of events.",
+    "vote_average": 7.2,
+    "release_date": "2027-01-01",
     "genre_ids": [
-      10749
+      80,
+      18
     ],
-    "original_language": "hi",
-    "media_type": "movie",
+    "original_language": "en",
+    "media_type": "tv",
     "is_local": false,
     "video_url": "",
     "subtitle_file": null
@@ -157,6 +158,23 @@
     "is_local": true
   },
   {
+    "id": "227192",
+    "title": "Pyramid Game",
+    "overview": "Every last Thursday of the month at an all-girls high school, the students of Class 2–5 cast their votes in a popularity poll. The results classify them into Grades A, B, C, D, and F. If they fall into Grade F, they become legitimate victims of school violence.",
+    "release_date": "2024-02-29",
+    "poster_path": "/pBUERwWNCuO36CPxiVFsoQCPu7W.jpg",
+    "backdrop_path": "/dCZ1lUvyItP8z9phfmu871xlFIf.jpg",
+    "vote_average": 8.1,
+    "media_type": "tv",
+    "original_language": "ko",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
     "id": "322051",
     "title": "The Sound of Sugar Cubes",
     "overview": "A high schooler who hears people's hidden memories through sound gets tangled in a dark, obsessive romance with a seemingly perfect idol trainee.",
@@ -170,23 +188,6 @@
       18,
       9648,
       35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "227192",
-    "title": "Pyramid Game",
-    "overview": "Every last Thursday of the month at an all-girls high school, the students of Class 2–5 cast their votes in a popularity poll. The results classify them into Grades A, B, C, D, and F. If they fall into Grade F, they become legitimate victims of school violence.",
-    "release_date": "2024-02-29",
-    "poster_path": "/pBUERwWNCuO36CPxiVFsoQCPu7W.jpg",
-    "backdrop_path": "/dCZ1lUvyItP8z9phfmu871xlFIf.jpg",
-    "vote_average": 8.1,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -273,7 +274,7 @@
     "release_date": "2025-05-18",
     "poster_path": "/6Nn2qwv2GrQ1cHkrgwCeSdEbbw8.jpg",
     "backdrop_path": "/1SLimeCtDZhk9CCKj4qr435yvPT.jpg",
-    "vote_average": 7,
+    "vote_average": 7.081,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -424,20 +425,19 @@
     "is_local": true
   },
   {
-    "id": "237411",
-    "title": "The Sign",
-    "overview": "Two men join a high-stakes special ops team to solve supernatural crimes, while a hidden connection from their past lives complicates everything.",
-    "release_date": "2023-11-25",
-    "poster_path": "/bqAjpdhw3vMNgyMwOJ0C29q9Vb5.jpg",
-    "backdrop_path": "/zvrmkaqCWwIGX6zBgGIGZHG3AaH.jpg",
-    "vote_average": 8.593,
-    "media_type": "tv",
-    "original_language": "th",
+    "id": "11082",
+    "title": "The Seventh Sign",
+    "overview": "Abby is a pregnant woman with a curious new boarder in the apartment over her garage. Turns out he's heaven-sent and is speeding along the Apocalypse by bloodying rivers, egging on plagues and following scripture word for word.",
+    "release_date": "1988-04-01",
+    "poster_path": "/vAgVzkPmfe2pcgzkpoz8cZ9i9wm.jpg",
+    "backdrop_path": "/9f7JNJc7bvUgGN96RkHZYUSuk4a.jpg",
+    "vote_average": 6.007,
+    "media_type": "movie",
+    "original_language": "en",
     "genre_ids": [
-      9648,
+      27,
       18,
-      10759,
-      10765
+      53
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -735,7 +735,7 @@
     "release_date": "2025-01-25",
     "poster_path": "/pAPupcfdOmTu1T0IS6cy3cmNYp1.jpg",
     "backdrop_path": "/pg4xOroBDlxIhRK1m5xFyLgXrVD.jpg",
-    "vote_average": 8.1,
+    "vote_average": 8.152,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -821,7 +821,7 @@
     "release_date": "2022-11-10",
     "poster_path": "/2LSRCKg68ktB5sBtFbOkXwDQTan.jpg",
     "backdrop_path": "/ytMqU90MI12y8YHS4tqtFGYIWMl.jpg",
-    "vote_average": 7.1,
+    "vote_average": 7.161,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -858,7 +858,7 @@
     "release_date": "2002-10-03",
     "poster_path": "/xppeysfvDKVx775MFuH8Z9BlpMk.jpg",
     "backdrop_path": "/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
-    "vote_average": 8.4,
+    "vote_average": 8.36,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -906,24 +906,6 @@
     "is_local": true
   },
   {
-    "id": "219651",
-    "title": "Welcome to Samdal-ri",
-    "overview": "After suffering a fall from grace, a photographer returns to her hometown and bumps into her childhood friend — rekindling an unfinished romance.",
-    "release_date": "2023-12-02",
-    "poster_path": "/98IvA2i0PsTY8CThoHByCKOEAjz.jpg",
-    "backdrop_path": "/jPTwLNzWGvJzbxjVbpqGaF5kB1k.jpg",
-    "vote_average": 8.1,
-    "media_type": "tv",
-    "original_language": "ko",
-    "genre_ids": [
-      18,
-      35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "215001",
     "title": "Destined with You",
     "overview": "A lawyer bound by a centuries-old curse becomes entangled with a civil servant who holds the key to his freedom — igniting an unexpected romance.",
@@ -936,6 +918,24 @@
     "genre_ids": [
       18,
       10765,
+      35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "219651",
+    "title": "Welcome to Samdal-ri",
+    "overview": "After suffering a fall from grace, a photographer returns to her hometown and bumps into her childhood friend — rekindling an unfinished romance.",
+    "release_date": "2023-12-02",
+    "poster_path": "/98IvA2i0PsTY8CThoHByCKOEAjz.jpg",
+    "backdrop_path": "/jPTwLNzWGvJzbxjVbpqGaF5kB1k.jpg",
+    "vote_average": 8.1,
+    "media_type": "tv",
+    "original_language": "ko",
+    "genre_ids": [
+      18,
       35
     ],
     "video_url": "",
@@ -1300,23 +1300,6 @@
     "is_local": true
   },
   {
-    "id": "305105",
-    "title": "Peach Lover",
-    "overview": "A dedicated fan wins the chance to co-star with his favorite adult content creator, only for their work to turn into a real relationship.",
-    "release_date": "2026-01-20",
-    "poster_path": "/9Oz2MUYYp0iTRlpTKgQCovA7cGp.jpg",
-    "backdrop_path": "/qF8p3X7uIDjrzteXzyDBvKajEJ0.jpg",
-    "vote_average": 6.885,
-    "media_type": "tv",
-    "original_language": "th",
-    "genre_ids": [
-      18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
     "id": "253357",
     "title": "See Your Love",
     "overview": "On the run from danger and responsibility, Zi-xiang finds safety—and romance—with Shao-peng, while chaos brews around them.",
@@ -1326,6 +1309,23 @@
     "vote_average": 8.7,
     "media_type": "tv",
     "original_language": "zh",
+    "genre_ids": [
+      18
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "305105",
+    "title": "Peach Lover",
+    "overview": "A dedicated fan wins the chance to co-star with his favorite adult content creator, only for their work to turn into a real relationship.",
+    "release_date": "2026-01-20",
+    "poster_path": "/9Oz2MUYYp0iTRlpTKgQCovA7cGp.jpg",
+    "backdrop_path": "/qF8p3X7uIDjrzteXzyDBvKajEJ0.jpg",
+    "vote_average": 6.885,
+    "media_type": "tv",
+    "original_language": "th",
     "genre_ids": [
       18
     ],
@@ -1498,7 +1498,7 @@
     "release_date": "2025-10-03",
     "poster_path": "/opop2u7Jav6lMNL8fSBTzOeFBDz.jpg",
     "backdrop_path": "/2ds9EWX7cwGfZiRjYqhyw7SbzsW.jpg",
-    "vote_average": 7.943,
+    "vote_average": 7.956,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -1707,17 +1707,16 @@
     "is_local": true
   },
   {
-    "id": "99631",
+    "id": "104925",
     "title": "2gether: The Series",
-    "overview": "To evade an admirer, a college student plays up a relationship with a pretend boyfriend until the act turns to reality.",
-    "release_date": "2020-02-21",
-    "poster_path": "/akc09R4tIDHclb8vvLqX6wNWLXt.jpg",
-    "backdrop_path": "/3HtMvQbI9VFjiuAkTeXkyGXY1o1.jpg",
-    "vote_average": 7.9,
+    "overview": "The fictional boy band goes behind the scenes of the world of pop music.",
+    "release_date": "2000-08-15",
+    "poster_path": "/ag8sOpxOJXKPGKtMnmSGPm76h0g.jpg",
+    "backdrop_path": "",
+    "vote_average": 9,
     "media_type": "tv",
-    "original_language": "th",
+    "original_language": "en",
     "genre_ids": [
-      18,
       35
     ],
     "video_url": "",
@@ -1908,7 +1907,7 @@
     "release_date": "2026-07-11",
     "poster_path": "/hgxhWV6xPdo3bQBX8Gdy0E0tiJq.jpg",
     "backdrop_path": "/eZTq2kkhZ9AQtQ1H5SD7h1Q0PIc.jpg",
-    "vote_average": 6.538,
+    "vote_average": 6.923,
     "media_type": "tv",
     "original_language": "zh",
     "genre_ids": [
@@ -2015,7 +2014,7 @@
     "release_date": "2024-01-27",
     "poster_path": "/iOWmbZEbhvrYyWm6O4W3oHf2S9B.jpg",
     "backdrop_path": "/8bF9oiu4L5jOmuob5lBxcCwaea2.jpg",
-    "vote_average": 8.1,
+    "vote_average": 8.064,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -2305,7 +2304,7 @@
     "release_date": "2022-06-29",
     "poster_path": "/zuNOQVI4rEaqwknrfQUVKtlKE2C.jpg",
     "backdrop_path": "/tmgtlnBnoFvk52xZBO7Z0pTmN9b.jpg",
-    "vote_average": 8.5,
+    "vote_average": 8.484,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -2857,7 +2856,7 @@
     "release_date": "2018-06-06",
     "poster_path": "/w6muIYgrx1XZFombs3N8owfgLwf.jpg",
     "backdrop_path": "/kKlzA0owtx63wxpiYxgzSXrx6yz.jpg",
-    "vote_average": 8.3,
+    "vote_average": 8.32,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4386,7 +4385,7 @@
     "release_date": "2025-08-23",
     "poster_path": "/exUXEOierAwZ597010TLQka9TFy.jpg",
     "backdrop_path": "/ttbmzTZHTzqDK4JniKonMrsQath.jpg",
-    "vote_average": 8.6,
+    "vote_average": 8.61,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4620,7 +4619,7 @@
     "release_date": "2025-06-23",
     "poster_path": "/kL42DhVhqjO3NxlB0oNg2Z4TAWP.jpg",
     "backdrop_path": "/jpxN1QHRSG660Ql62EHZvZzeaCA.jpg",
-    "vote_average": 8.7,
+    "vote_average": 8.648,
     "media_type": "tv",
     "original_language": "ko",
     "genre_ids": [
@@ -4815,7 +4814,7 @@
     "release_date": "1999-10-20",
     "poster_path": "/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
     "backdrop_path": "/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
-    "vote_average": 8.8,
+    "vote_average": 8.752,
     "media_type": "tv",
     "original_language": "ja",
     "genre_ids": [
@@ -4899,17 +4898,17 @@
     "is_local": true
   },
   {
-    "id": "903440",
-    "title": "Hank Williams: Kate Smith TV Shows",
-    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
-    "release_date": "1952-01-01",
-    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
-    "backdrop_path": "",
-    "vote_average": 0,
+    "id": "311022",
+    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
+    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
+    "release_date": "2026-01-14",
+    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
+    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
+    "vote_average": 7,
     "media_type": "tv",
     "original_language": "en",
     "genre_ids": [
-      10402
+      99
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -4961,7 +4960,7 @@
     "release_date": "2026-08-06",
     "poster_path": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
     "backdrop_path": "/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
-    "vote_average": 6.2,
+    "vote_average": 6.216,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -4980,7 +4979,7 @@
     "release_date": "2026-11-18",
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "vote_average": 7.584,
+    "vote_average": 7.554,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5037,7 +5036,7 @@
     "release_date": "2026-12-15",
     "poster_path": "/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 8.141,
+    "vote_average": 8.153,
     "media_type": "movie",
     "original_language": "en",
     "genre_ids": [
@@ -5099,6 +5098,77 @@
       16,
       35,
       10751
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": 1202167,
+    "title": "Nakhrewaalii",
+    "poster_path": "/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
+    "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
+    "vote_average": 4,
+    "release_date": "2026-10-30",
+    "genre_ids": [
+      10749
+    ],
+    "original_language": "hi",
+    "media_type": "movie",
+    "is_local": false,
+    "video_url": "",
+    "subtitle_file": null
+  },
+  {
+    "id": "237411",
+    "title": "The Sign",
+    "overview": "Two men join a high-stakes special ops team to solve supernatural crimes, while a hidden connection from their past lives complicates everything.",
+    "release_date": "2023-11-25",
+    "poster_path": "/bqAjpdhw3vMNgyMwOJ0C29q9Vb5.jpg",
+    "backdrop_path": "/zvrmkaqCWwIGX6zBgGIGZHG3AaH.jpg",
+    "vote_average": 8.593,
+    "media_type": "tv",
+    "original_language": "th",
+    "genre_ids": [
+      9648,
+      18,
+      10759,
+      10765
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "99631",
+    "title": "2gether: The Series",
+    "overview": "To evade an admirer, a college student plays up a relationship with a pretend boyfriend until the act turns to reality.",
+    "release_date": "2020-02-21",
+    "poster_path": "/akc09R4tIDHclb8vvLqX6wNWLXt.jpg",
+    "backdrop_path": "/3HtMvQbI9VFjiuAkTeXkyGXY1o1.jpg",
+    "vote_average": 7.9,
+    "media_type": "tv",
+    "original_language": "th",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "video_url": "",
+    "subtitle_file": null,
+    "is_local": true
+  },
+  {
+    "id": "903440",
+    "title": "Hank Williams: Kate Smith TV Shows",
+    "overview": "Hank Williams made two appearances on the Kate Smith TV Show in 1952, on 03/26/1952 and on 04/23/1952. The recordings from these two episodes provide us with with the only known available video of the legendary Hank Williams performing. Other guests on the show include Roy Acuff, June Carter and Anita Carter. Performances include Hey, Good Lookin', Cold Cold Heart, I Saw the Light, I Can't Help It (If I'm Still in Love With You) and Glory Bound Train.",
+    "release_date": "1952-01-01",
+    "poster_path": "/a2mbgTKUoBvuPIgtvdvGL1u7dY.jpg",
+    "backdrop_path": "",
+    "vote_average": 0,
+    "media_type": "tv",
+    "original_language": "en",
+    "genre_ids": [
+      10402
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -5240,40 +5310,6 @@
       10749,
       35,
       18
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "104925",
-    "title": "2gether: The Series",
-    "overview": "The fictional boy band goes behind the scenes of the world of pop music.",
-    "release_date": "2000-08-15",
-    "poster_path": "/ag8sOpxOJXKPGKtMnmSGPm76h0g.jpg",
-    "backdrop_path": "",
-    "vote_average": 9,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      35
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
-  },
-  {
-    "id": "311022",
-    "title": "Dirty Talk: When Daytime Talk Shows Ruled TV",
-    "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
-    "release_date": "2026-01-14",
-    "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
-    "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
-    "vote_average": 7,
-    "media_type": "tv",
-    "original_language": "en",
-    "genre_ids": [
-      99
     ],
     "video_url": "",
     "subtitle_file": null,
@@ -10013,25 +10049,6 @@
     "is_local": false,
     "video_url": "",
     "subtitle_file": null
-  },
-  {
-    "id": "11082",
-    "title": "The Seventh Sign",
-    "overview": "Abby is a pregnant woman with a curious new boarder in the apartment over her garage. Turns out he's heaven-sent and is speeding along the Apocalypse by bloodying rivers, egging on plagues and following scripture word for word.",
-    "release_date": "1988-04-01",
-    "poster_path": "/vAgVzkPmfe2pcgzkpoz8cZ9i9wm.jpg",
-    "backdrop_path": "/9f7JNJc7bvUgGN96RkHZYUSuk4a.jpg",
-    "vote_average": 6,
-    "media_type": "movie",
-    "original_language": "en",
-    "genre_ids": [
-      27,
-      18,
-      53
-    ],
-    "video_url": "",
-    "subtitle_file": null,
-    "is_local": true
   },
   {
     "id": 283371,
